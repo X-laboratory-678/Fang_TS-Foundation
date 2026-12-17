@@ -150,7 +150,7 @@ def block_bootstrap_dev(y, p_ctrl, p_arm, sids, dates, block: int = 3, n_boot: i
 
 def run_package_smoke_test() -> str:
     """Verify tsfoundation modules import, preserve affine invariance, and run forward/backward."""
-    sys.path.insert(0, str(REPO_ROOT))
+    sys.path.insert(0, str(REPO_ROOT / 'src'))
     from tsfoundation.features import apply_cpsc_shifts, extract_causal_features
 
     rng = np.random.default_rng(0)
@@ -168,6 +168,7 @@ def run_package_smoke_test() -> str:
 
     try:
         import torch
+        from tsfoundation import TSFoundationForecaster
         from tsfoundation.losses import quantile_trajectory_loss
         from tsfoundation.sbg_llm import MatchedTransformerForecaster
     except ImportError:
@@ -193,7 +194,13 @@ def run_package_smoke_test() -> str:
         pref_negatives=[torch.from_numpy(f1['neg_pers'])], pref_weight=0.15,
     )
     loss.backward()
-    return 'affine-invariant basis, CPSC shift causality, and torch forward/backward pass verified'
+
+    forecaster = TSFoundationForecaster(horizon=24, arch='no_llm', device='cpu')
+    quantiles, gates = forecaster.predict(x[:2], return_quantiles=True, return_gates=True)
+    assert quantiles.shape == (2, 24, 5) and gates.shape == (2, 24, 6)
+    assert np.all(quantiles[:, :, 0] <= quantiles[:, :, 2] + 1e-5)
+    assert np.all(quantiles[:, :, 2] <= quantiles[:, :, 4] + 1e-5)
+    return 'affine-invariant basis, CPSC shift causality, forecaster API, and torch backward pass verified'
 
 
 def main() -> None:

@@ -1,4 +1,8 @@
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
 generated_figures/
 .DS_Store
