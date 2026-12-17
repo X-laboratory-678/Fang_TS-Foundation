@@ -5,7 +5,7 @@ import numpy as np
 import torch
 
 from .adaptation import load_trainable_state, predict_quantiles
-from .features import BASIS_NAMES, extract_causal_features, format_prompt
+from .features import BASIS_NAMES, extract_causal_features
 from .losses import Q_MEDIAN_IDX
 from .sbg_llm import MatchedTransformerForecaster, SpectralBasisGatedLLM
 from .train_direct import load_llama_4bit, precompute_prompts
@@ -70,8 +70,8 @@ class TSFoundationForecaster:
     def predict(
         self,
         history: np.ndarray,
-        domains: Optional[Sequence[str]] = None,
-        series_ids: Optional[Sequence[str]] = None,
+        domains: Optional[Union[str, Sequence[str]]] = None,
+        series_ids: Optional[Union[str, Sequence[str]]] = None,
         metadata: Optional[Mapping[str, Mapping[str, str]]] = None,
         batch_size: int = 64,
         return_quantiles: bool = False,
@@ -81,8 +81,8 @@ class TSFoundationForecaster:
 
         Args:
             history: Array of shape ``(N, 96)`` or ``(96,)``.
-            domains: Optional domain labels of length ``N`` (used for domain prompts).
-            series_ids: Optional series identifiers of length ``N`` for metadata lookup.
+            domains: Optional domain label (single string or length-``N`` sequence).
+            series_ids: Optional series identifier (single string or length-``N`` sequence).
             metadata: Optional mapping ``series_id -> {variable, frequency, units}``.
             batch_size: Inference batch size.
             return_quantiles: If True, returns ``(N, H, 5)`` quantiles ``[0.1, 0.25, 0.5, 0.75, 0.9]``
@@ -98,8 +98,20 @@ class TSFoundationForecaster:
 
         feats = extract_causal_features(x, self.horizon)
         if self.tok is not None:
-            sids = np.asarray(series_ids if series_ids is not None else [f's{i}' for i in range(n)], dtype=str)
-            doms = np.asarray(domains if domains is not None else ['generic'] * n, dtype=str)
+            if isinstance(series_ids, str):
+                sids = np.full(n, series_ids, dtype=str)
+            elif series_ids is not None:
+                sids = np.asarray(series_ids, dtype=str)
+            else:
+                sids = np.asarray([f's{i}' for i in range(n)], dtype=str)
+
+            if isinstance(domains, str):
+                doms = np.full(n, domains, dtype=str)
+            elif domains is not None:
+                doms = np.asarray(domains, dtype=str)
+            else:
+                doms = np.full(n, 'generic', dtype=str)
+
             pids, pmask, pidx = precompute_prompts(
                 sids, doms, self.horizon, dict(metadata or {}), self.tok, blank=(self.prompt_mode == 'blank')
             )

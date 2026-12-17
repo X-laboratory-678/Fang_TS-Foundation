@@ -51,7 +51,7 @@ def test_high_level_forecaster_api():
     med = fc.predict(x)
     assert med.shape == (3, 24)
 
-    q_out, gates = fc.predict(x[0], return_quantiles=True, return_gates=True)
+    q_out, gates = fc.predict(x[0], domains='electricity', return_quantiles=True, return_gates=True)
     assert q_out.shape == (24, 5)
     assert gates.shape == (24, 6)
     summary = fc.summarize_gates(gates)

@@ -4,9 +4,8 @@ import hashlib
 import json
 import math
 import random
-import time
 from pathlib import Path
-from typing import Dict, Tuple
+from typing import Dict
 import numpy as np
 import torch
 
@@ -15,6 +14,9 @@ from .features import BASIS_NAMES, DOMAINS, apply_cpsc_shifts, extract_causal_fe
 from .losses import Q_MEDIAN_IDX, quantile_trajectory_loss
 from .sbg_llm import MatchedTransformerForecaster, SpectralBasisGatedLLM
 
+# Fixed validation-only per-domain scale constants (pooled Chronos-2 validation MAE;
+# zero test-set information) used to balance physical units across heterogeneous domains
+# when selecting the best Stage-1 checkpoint on the validation split.
 VAL_PROXY_REF = {
     3: {'electricity': 20.586, 'environment': 18.271, 'finance': 0.115, 'industrial': 0.838, 'mobility': 47.290, 'retail': 3.738},
     24: {'electricity': 27.695, 'environment': 45.198, 'finance': 0.273, 'industrial': 1.097, 'mobility': 62.563, 'retail': 2.959},
@@ -33,7 +35,8 @@ def load_llama_4bit(base_model_path: str):
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
     from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 
-    tok = AutoTokenizer.from_pretrained(base_model_path, local_files_only=True)
+    local_only = Path(base_model_path).is_dir()
+    tok = AutoTokenizer.from_pretrained(base_model_path, local_files_only=local_only)
     tok.padding_side = 'left'
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
@@ -45,7 +48,7 @@ def load_llama_4bit(base_model_path: str):
         bnb_4bit_use_double_quant=True,
     )
     backbone = AutoModelForCausalLM.from_pretrained(
-        base_model_path, quantization_config=qcfg, device_map={'': 0}, local_files_only=True
+        base_model_path, quantization_config=qcfg, device_map={'': 0}, local_files_only=local_only
     )
     # Non-reentrant checkpointing avoids hook conflicts under 4-bit LoRA.
     backbone = prepare_model_for_kbit_training(
@@ -243,7 +246,7 @@ def main() -> None:
         gates = {d: {bn: float(tg[tst['d'] == d, :, bi].mean()) for bi, bn in enumerate(BASIS_NAMES)} for d in DOMAINS}
         (args.output_dir / 'test_stage1_gates.json').write_text(json.dumps(gates, indent=2))
 
-    if not args.skip_stage2:
+    if not args.skip_stage2 and args.test_dir is not None:
         with np.load(args.data_dir / f'preference_train_h{args.horizon}.npz', allow_pickle=True) as f:
             pref = {k: f[k] for k in f.files}
         pref_f = extract_causal_features(pref['x'], args.horizon)
@@ -256,8 +259,6 @@ def main() -> None:
 
         for cap_k, n_ep, lr_h, lr_l, anc_w in ((50, 10, 8e-5, 2.5e-5, 0.20), (512, 10, 1e-4, 3e-5, 0.12)):
             for mode, pref_w in (('sft', 0.0), ('pref', 0.15)):
-                if args.test_dir is None:
-                    continue
                 tst_comb = np.zeros((len(tst['y']), args.horizon, 5), dtype=np.float32)
                 for dom in DOMAINS:
                     dm_all = np.flatnonzero(pref['d'].astype(str) == dom)

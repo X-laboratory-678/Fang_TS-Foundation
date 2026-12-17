@@ -1,5 +1,5 @@
 """Causal feature extraction, 6-basis spectral anchor construction, and CPSC shift augmentation."""
-from typing import Dict, Mapping, Optional
+from typing import Dict, Mapping
 import numpy as np
 
 DOMAINS = ('electricity', 'environment', 'finance', 'industrial', 'mobility', 'retail')
