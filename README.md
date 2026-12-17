@@ -1,206 +1,97 @@
-# TS-Foundation
+# TS-Foundation: Reproducibility Code and Evidence Release
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Package](https://img.shields.io/badge/package-tsfoundation-green.svg)](pyproject.toml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-clean%20research%20release-orange.svg)](#clean-release-scope)
+This repository contains the modular model implementation, data-reconstruction recipes, packaged raw predictions, and offline CPU verification suite for **TS-Foundation** (revised for Cell Press *Patterns*).
 
-TS-Foundation is a clean research implementation for instruction-based time-series forecasting. It reformulates forecasting as an instruction-following problem: historical numeric observations are serialized as text, the instruction describes the domain and prediction horizon, and the model produces the future sequence.
+## Scientific Summary
 
-The repository focuses on a two-stage workflow:
+We diagnose three structural failure modes in heterogeneous LLM time-series forecasting and evaluate targeted architectural and training mechanisms across six physical domains (electricity, air quality, foreign exchange, industrial sensors, urban mobility, retail) and seven external GIFT-Eval tasks:
 
-1. Mixed-domain supervised fine-tuning (SFT) with `instruction`, `input`, and `output` records.
-2. Target-domain preference alignment with direct preference optimization (DPO) using `instruction`, `input`, `chosen`, and `rejected` records.
+1. **Autoregressive Digit-Token Flatline Collapse** -> Addressed in token space by **Anchored Trajectory Preference Optimization (ATPO)** (causally verified against equal-step SFT, wall-clock time-matched SFT, and a flipped-pair placebo on Electricity H=24) and resolved structurally by a continuous multi-quantile residual readout (`0%` parse failure, `14–18 ms/window` inference).
+2. **Dynamical Regime Anchor Conflict & Stride-3 Phase Aliasing** -> Addressed by **SBG-LLM** (semantic-conditioned 6-basis spectral anchor gating over `[last, mean, lag7, lag24, med24, lag96]` in `tsfoundation/sbg_llm.py`) combined with **CPSC** (causal intra-window phase-shift consistency in `tsfoundation/features.py`).
+3. **Target-Domain Adaptation Overfit Collapse** -> Addressed by **IG-ATPA** (inner-guarded anchored trajectory-preference adaptation with an internal 80/20 interleaved holdout in `tsfoundation/adaptation.py`).
 
-This public version is designed for code inspection, format verification, dry-run demos, and adaptation to authorized datasets. It does not include large model weights, checkpoints, caches, logs, full private datasets, or machine-specific paths.
-
-## Why TS-Foundation
-
-Time-series forecasting systems often become domain-specific pipelines: one model for energy, another for finance, another for weather, and so on. TS-Foundation instead uses a unified instruction interface so heterogeneous forecasting tasks can share the same language-model training pipeline.
-
-The key idea is simple:
-
-- Treat each forecasting task as a text instruction plus serialized time-series evidence.
-- Mix multiple domains during SFT to learn transferable forecasting behavior.
-- Use target-domain DPO to prefer outputs that are more useful for the downstream domain.
-- Keep data formats explicit so new domains can be added without changing model code.
-
-## Clean Release Scope
-
-This repository contains a lightweight, reproducible version of the research workflow:
-
-- Synthetic sample SFT and DPO data.
-- Data loaders and serialization utilities.
-- Dry-run SFT and DPO pipelines that validate data and build training records.
-- Optional hooks for full Hugging Face, PEFT, TRL, and Datasets based training.
-- Deterministic evaluation utilities for quick local verification.
-- Unit tests for dataset parsing, metrics, and output format handling.
-
-The default demos do not load a large language model. They are intentionally CPU-friendly sanity checks.
+For full specifications of all 18 evaluated models and ablations (including reconciliation of the text-mode 8-bit LoRA `r=8` branch and the continuous 4-bit NF4 LoRA `r=16` branch), see [`docs/MODEL_REGISTRY.md`](docs/MODEL_REGISTRY.md). For a point-by-point mapping to every reviewer comment (`R1.1–R2.9`), see [`docs/REVIEWER_REPRODUCTION_MAP.md`](docs/REVIEWER_REPRODUCTION_MAP.md). For legacy-to-rebuilt table reconciliation, see [`docs/LEGACY_TO_REBUILT_MAP.md`](docs/LEGACY_TO_REBUILT_MAP.md).
 
 ## Repository Layout
 
 ```text
-configs/                  Demo configs for SFT, DPO, and evaluation
-data/                     Synthetic sample data and schema notes
-examples/                 Small local usage examples
-scripts/                  Shell entry points for demos and tests
-src/tsfoundation/data/    Dataset loading, collation, and serialization
-src/tsfoundation/training/ SFT, DPO, and PEFT training utilities
-src/tsfoundation/evaluation/ Inference helpers and forecasting metrics
-src/tsfoundation/utils/   Config and IO helpers
-tests/                    Basic dataset, metric, and inference tests
-pyproject.toml            Python package metadata
-requirements.txt          Minimal and optional dependencies
-LICENSE                   Apache-2.0 license
-NOTICE                    Third-party and release-scope notes
+.
+├── tsfoundation/                  # Core Python package (SBG-LLM, No-LLM ablation, CPSC, IG-ATPA)
+│   ├── features.py                # Scale-invariant 3-scale patches, 6-basis anchors, CPSC shifts
+│   ├── sbg_llm.py                 # SpectralBasisGatedLLM and MatchedTransformerForecaster
+│   ├── losses.py                  # Weighted pinball, first-difference trajectory, and margin losses
+│   ├── adaptation.py              # Inner-guarded Stage-2 adaptation (IG-ATPA)
+│   └── train_direct.py            # CLI training/evaluation entry point
+├── scripts/
+│   ├── verify_reproducibility.py  # Standalone 12-check offline CPU verifier (no GPU required)
+│   └── plot_figures.py            # Optional manuscript figure generator (invoked via --plot)
+├── results/                       # Verified CSV summary tables (main test, bootstrap CIs, gates, ATPO, LODO, GIFT-Eval)
+├── evidence/                      # Packaged raw prediction arrays and control rollouts (< 41 MB/file)
+│   ├── direct_predictions_evidence.zip
+│   └── benchmark_controls_evidence.zip
+├── archives/                      # Original audited text-mode code, recipes, and chronological replay archives
+│   ├── TSF_source_recipe.zip
+│   ├── TSF_code.zip
+│   ├── TSF_chronological_replay.zip
+│   ├── TSF_review_tables.zip
+│   ├── TSF_experiments.zip
+│   ├── TSF_trajectory_audit.zip
+│   ├── TSF_training_signal.zip
+│   └── TSF_main_reference.zip
+├── docs/                          # Model registry, reviewer reproduction map, legacy table map
+├── EXTERNAL_WEIGHTS_SHA256SUMS    # SHA-256 digests for external Zenodo/HF adapter archives (> 100 MB)
+└── SHA256SUMS                     # SHA-256 manifest for all files in this release
 ```
 
-## Installation
+## Quickstart Verification (CPU Only, ~35 s)
+
+Requirements: Python 3.10+, `numpy`, `pandas`, `torch` (CPU build suffices for package smoke test).
 
 ```bash
-git clone https://github.com/X-laboratory-678/Fang_TS-Foundation.git
-cd Fang_TS-Foundation
-
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-pip install -e .
+sha256sum -c SHA256SUMS
+python3 -I -B scripts/verify_reproducibility.py
 ```
 
-For full model fine-tuning, also install the optional dependencies listed in `requirements.txt`, such as `torch`, `transformers`, `datasets`, `peft`, `trl`, and `accelerate`.
+This standalone script uses no external paths and performs 12 checks from raw packaged predictions:
+- Cryptographic integrity (`SHA256SUMS`) and `tsfoundation` module unit tests (affine basis invariance, CPSC shift causality, forward/backward pass).
+- Unified causal `MASE_s` denominator audit across 72 baseline cells (`max |diff| < 1e-15`).
+- Flagship `TS-Foundation-Direct` 3-seed and ensemble recomputation (`H=3: 0.5347 ± 0.0034 / 0.5246`; `H=24: 0.8437 ± 0.0143 / 0.8264`).
+- 10,000-resample paired bootstrap CIs against `Chronos-2`, `Moirai-2`, `TimesFM-2.5`, 3-seed `No-LLM` (`6/6` matched seed x horizon wins), and `No-CPSC`.
+- Stage-2 `IG-ATPA` (`4/4` wins over matched SFT) and 6-basis spectral gate interpretability (`electricity lag96`: Domain `0.559` vs Blank `0.378`; matched seed-47 Domain > Blank on `6/6` domains).
+- Text-mode ATPO 3-seed and flipped-pair placebo `F11` (`+21.00 kW`, `24/25` days), H=3 multi-seed (`0` failures), complete 6/6-domain LODO & permutation diagnostics, and 7-task GIFT-Eval (`1,078` windows).
+- Full CPU replay of the original chronological split, table, and trajectory audits (`audit_calendar.py`, `rescore.py`, `check_tables.py`, `audit.py`).
 
-## Quick Start
-
-Run the test suite:
+To additionally regenerate manuscript figures from `results/*.csv` (requires `matplotlib`):
 
 ```bash
-bash scripts/run_all_tests.sh
+python3 -I -B scripts/verify_reproducibility.py --plot
 ```
 
-Run the SFT dry-run demo:
+## Training from Scratch (Single 24 GB GPU)
+
+Obtain `meta-llama/Meta-Llama-3-8B-Instruct` under the Meta Llama 3 Community License and reconstruct datasets using `archives/TSF_source_recipe.zip`. Then run:
 
 ```bash
-bash scripts/run_demo_sft.sh
+python3 -m tsfoundation.train_direct \
+  --data_dir /path/to/prepared_splits \
+  --test_dir /path/to/joined_test \
+  --output_dir runs/direct_h24_s11 \
+  --base_model /path/to/Meta-Llama-3-8B-Instruct \
+  --horizon 24 --arch llama --prompt domain --cpsc --epochs 6 --batch_size 32 --seed 11
 ```
 
-Run the DPO dry-run demo:
+For the matched `No-LLM` ablation, pass `--arch no_llm` (no `--base_model` required). For the `Blank-Prompt` ablation, pass `--prompt blank`.
 
-```bash
-bash scripts/run_demo_dpo.sh
-```
+## Dataset and External Model Provenance
 
-Run the evaluation demo:
-
-```bash
-bash scripts/run_demo_eval.sh
-```
-
-The dry-run commands validate data, construct model-ready text records, and write outputs under `outputs/`.
-
-## Demo Outputs
-
-After running the demo scripts, the following files are generated:
-
-```text
-outputs/demo_sft/sft_preview.jsonl
-outputs/demo_sft/sft_manifest.json
-outputs/demo_dpo/dpo_preview.jsonl
-outputs/demo_dpo/dpo_manifest.json
-outputs/demo_eval/prediction_results.json
-outputs/demo_eval/evaluation_metrics.json
-```
-
-These files are useful for checking whether your data has been converted into the expected training or evaluation format before launching expensive model training.
-
-## Data Format
-
-### SFT
-
-SFT data uses Alpaca-style `instruction`, `input`, and `output` fields:
-
-```json
-{
-  "instruction": "As an energy demand forecaster, predict the next 3 values.",
-  "input": "[102.4, 105.1, 103.8, 108.2]",
-  "output": "[109.0, 110.5, 111.2]"
-}
-```
-
-### DPO
-
-DPO data uses `instruction`, `input`, `chosen`, and `rejected` fields:
-
-```json
-{
-  "instruction": "As a target-domain forecaster, predict the next 3 values.",
-  "input": "[31.1, 31.4, 31.8, 32.0]",
-  "chosen": "[32.2, 32.5, 32.9]",
-  "rejected": "[31.7, 31.8, 31.9]"
-}
-```
-
-The sample files in `data/` are synthetic and intentionally small. Replace them with authorized datasets that follow the same schemas.
-
-## Full Training Workflow
-
-To run real SFT or DPO instead of dry-run validation:
-
-1. Prepare authorized SFT data in the `instruction/input/output` schema.
-2. Edit `configs/demo_sft.yaml` with your data paths, base model path, LoRA settings, learning rate, and output directory.
-3. Set `dry_run: false` in the SFT config.
-4. Run `bash scripts/run_demo_sft.sh`.
-5. Prepare target-domain DPO data in the `instruction/input/chosen/rejected` schema.
-6. Edit `configs/demo_dpo.yaml` with the SFT adapter or checkpoint path.
-7. Set `dry_run: false` in the DPO config.
-8. Run `bash scripts/run_demo_dpo.sh`.
-9. Evaluate with `configs/demo_eval.yaml` or a custom evaluation config.
-
-The full-training path expects valid local model paths and the optional training dependencies.
-
-## Examples
-
-The `examples/` directory contains small Python entry points for local experimentation:
-
-```bash
-PYTHONPATH=src python examples/quick_start.py
-PYTHONPATH=src python examples/predict_from_json.py
-```
-
-Use these examples when you want to inspect serialization and prediction behavior without editing the training scripts.
-
-## Relationship to Upstream Tools
-
-The internal research workspace used a modified LLaMA-Factory-style training environment. This clean release does not vendor the full upstream framework. Instead, it preserves the relevant SFT and DPO data conventions and provides a compact implementation around Hugging Face, PEFT, TRL, and Datasets for optional full training.
-
-See `NOTICE` for release-scope and third-party component notes.
-
-## Notes on Weights and Datasets
-
-No base model weights or trained checkpoints are included. Users must provide their own authorized instruction model and any adapters or checkpoints used for continued training.
-
-Only synthetic samples are included for demonstration. Restricted industrial, commercial, or private datasets should not be committed to the public repository.
-
-## Roadmap
-
-- Add more domain-specific serialization templates.
-- Add richer benchmark reporting utilities.
-- Add additional evaluation backends for model-based inference.
-- Add reproducible experiment configs for public datasets when redistribution permits.
-
-## Citation
-
-If you use this repository, please cite the TS-Foundation project. Replace the placeholder below with the final bibliographic entry when available.
-
-```bibtex
-@article{tsfoundation2026,
-  title = {TS-Foundation: Instruction-Based Time-Series Forecasting},
-  author = {TS-Foundation Authors},
-  year = {2026}
-}
-```
-
-## License
-
-This repository is released under the Apache License 2.0. See `LICENSE` and `NOTICE`.
+| Dataset / Model | Source / Identifier | Scope |
+| :--- | :--- | :--- |
+| ElectricityLoadDiagrams20112014 | UCI (`10.24432/C58C86`) | 12 series, 15 min |
+| Beijing Multi-Site Air Quality | UCI (`10.24432/C5RK5G`) | 6 series, 1 hour |
+| ECB Euro Foreign Exchange Rates | European Central Bank (`ecb.europa.eu`) | 7 series, daily |
+| MetroPT-3 | UCI (`10.24432/C5VW3R`) | 4 series, 5 min |
+| Bike Sharing Dataset | UCI (`10.24432/C5W894`) | 1 series, 1 hour |
+| Online Retail II | UCI (`10.24432/C5CG6D`) | 12 series, daily |
+| GIFT-Eval (7 tasks) | `Salesforce/GiftEval` (rev `30841734`) | 262 series, 1,078 windows |
+| Base LLM | `meta-llama/Meta-Llama-3-8B-Instruct` | Obtained directly from Meta/HF |
+| TSFM Baselines | `amazon/chronos-2` (`29ec3766`), `Salesforce/moirai-2.0-R-small` (`30f43ff0`), `google/timesfm-2.5-200m-transformers` (`5a9806b9`) | Zero-shot & target-adaptation controls |
