@@ -140,7 +140,10 @@ def applications():
         ax.text(.025,.925,'History',transform=ax.transAxes,fontsize=7.7,color=muted)
         ax.text(.54,.925,'Forecast',transform=ax.transAxes,fontsize=7.7,color=muted)
         txt(f,xx+.266,.363,'Step relative to forecast origin',7.7,ink,ha='center')
-        txt(f,xx+.266,.307,f"{['MT_244','Capital Bikeshare'][j]}   /   origin {ta['origin']}   /   {[6,24][j]} h ahead",7.65,muted,ha='center')
+        sid=ta['series']
+        start=data('split_timestamps').query("series_id==@sid and phase=='sft'").iloc[0]
+        stamp=pd.Timestamp(start.target_start)+pd.to_timedelta((int(ta['origin'])-int(start.start_index))*[15,60][j],unit='m')
+        txt(f,xx+.266,.307,f"From {stamp.strftime('%d %b %Y, %H:%M')}   /   {[6,24][j]} h ahead",7.65,muted,ha='center')
         rule(f,xx+.002,.266,.463)
         txt(f,xx+.004,.217,['All 12 meters   ·   500 origins per horizon','Bicycle rentals   ·   136 origins at 24 steps, 500 at 3'][j],8.5,navy,True)
         ours=metrics.loc[d,'TSF'];peer=metrics.loc[d,'Chronos-2']

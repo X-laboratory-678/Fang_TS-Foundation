@@ -267,7 +267,7 @@ def diagram2():
     pan(4,92,'B','Learning the shared predictor')
     for x0,w,c,ttl,lines in [
         (6,118,cream,'Stage 0', ['96,000 synthetic windows','Eight process families','One initial state per H']),
-        (138,117,pale,'Stage 1', ['Six domains with shifts','25% synthetic replay','Seeds 11, 29 and 47']),
+        (138,117,pale,'Stage 1', ['Six domains with shifts','25% synthetic replay','Three training seeds']),
         (269,124,lightbg,'Training objective', ['Weighted pinball loss','+ 0.20 D + 0.0001 R','+ two weight penalties']),
         (407,113,mint,'Model selection',['Validation MASE','One state per seed','Average three forecasts'])]:
         box(x0,106,w,68,c,'none',3)
@@ -326,7 +326,7 @@ def f5():
     seeds=[11,29,47]
     for j,h in enumerate((3,24)):
         left=5+263*j
-        q=ax(left+38,42,197,57)
+        q=ax(left+11,42,229,57)
         marklegend(left+34,27,'TS-Foundation',blue,'o','None',7.45)
         marklegend(left+135,27,'Small encoder',gray,'s','None',7.45)
         pairs=np.array([[ov.loc[(h,f'{k}_{s}'),'mase']for k in ('direct','small')]for s in seeds])
@@ -335,11 +335,13 @@ def f5():
             q.plot([full,small],[i,i],color='#ACBFD4',lw=1.4)
             q.plot(full,i,'o',color=blue,ms=4.6)
             q.plot(small,i,'s',color=gray,ms=4.1)
+            q.text((full+small)*.5,i,f'{100*(1.-full/small):.1f}% lower',ha='center',va='center',
+                   size=7.3,color=teal,weight='bold',bbox=dict(facecolor='white',edgecolor='none',pad=2.0))
             for n,clr,sign in [(full,blue,-1),(small,mid,1)]:
                 q.annotate(f'{n:.4f}',(n,i),xytext=(sign*5,0),textcoords='offset points',va='center',
                            ha='left' if sign>0 else 'right',size=7.3,color=clr,weight='bold'if sign<0 else 'normal')
-        q.set(yticks=range(3),yticklabels=[f'Run {i}' for i in (1,2,3)],ylim=(2.45,-.45),
-              xlim=(pairs.min()-.25*span,pairs.max()+.25*span))
+        q.set(yticks=[],ylim=(2.45,-.45),
+              xlim=(pairs.min()-.24*span,pairs.max()+.24*span))
         q.spines['left'].set_visible(False)
         q.tick_params(axis='y',length=0,labelsize=7.45)
         q.xaxis.set_major_locator(MaxNLocator(5))
@@ -356,7 +358,7 @@ def f5():
     means=scores.mean(axis=1,skipna=False)
     spread=scores.std(axis=1,ddof=1,skipna=False)
     xp=[9,194,253,312,429,509]
-    for i,(x_,t)in enumerate(zip(xp,['Model or control','Run 1','Run 2','Run 3','Mean ± SD','Change'])):
+    for i,(x_,t)in enumerate(zip(xp,['Model or control','Minimum','Median','Maximum','Mean ± SD','Change'])):
         tx(x_,168,t,7.8,mid,True,'left'if i==0 else 'right')
     ln(5,175,515,175,muted,.5)
     for j,(k,name)in enumerate(methods):
@@ -364,14 +366,14 @@ def f5():
         if j==0:rect(5,yy-6.8,510,13.6,pale)
         c=blue if not j else ink
         tx(xp[0],yy,name,8.05,c,j==0,'left')
-        for i,col in enumerate(seeds):
-            val=scores.loc[k,col]
-            tx(xp[i+1],yy,f'{val:.4f}' if np.isfinite(val) else '–',8.15,c,val==scores[col].min(),'right')
+        order_stats=np.sort(scores.to_numpy(),axis=1)
+        for i,val in enumerate(order_stats[j]):
+            tx(xp[i+1],yy,f'{val:.4f}',8.15,c,val==order_stats[:,i].min(),'right')
         avg=means[k]
         tx(xp[-2],yy,f'{avg:.4f} ± {spread[k]:.4f}' if np.isfinite(avg) else '–',8.15,c,avg==means.min(),'right')
         tx(xp[-1],yy,f'{avg-means.direct:+.4f}' if j and np.isfinite(avg) else '–',8.15,c,False,'right')
     ln(5,232,515,232,muted,.5)
-    tx(8,245,'Change is the difference in six-domain MASE from TS-Foundation. Bold marks the lowest error. Each prior used 96,000 windows.',7.45,mid,ha='left')
+    tx(8,245,'Three fits per method, each with 96,000 synthetic windows. Change is the control mean minus the TS-Foundation mean.',7.45,mid,ha='left')
     out('fig5')
 
 
