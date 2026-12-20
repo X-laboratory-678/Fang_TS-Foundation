@@ -266,12 +266,12 @@ def diagram2():
     ln(5,79,520,79,light,.72)
     pan(4,92,'B','Learning the shared predictor')
     for x0,w,c,ttl,lines in [
-        (6,118,cream,'Stage 0', ['96,000 synthetic windows','Eight process families','One initial state per H']),
-        (138,117,pale,'Stage 1', ['Six domains with shifts','25% synthetic replay','Three training seeds']),
+        (6,118,cream,'Synthetic training', ['96,000 synthetic windows','Eight process families','One initial state per H']),
+        (138,117,pale,'Pooled training', ['Six domains with shifts','25% synthetic replay','Three training seeds']),
         (269,124,lightbg,'Training objective', ['Weighted pinball loss','+ 0.20 D + 0.0001 R','+ two weight penalties']),
         (407,113,mint,'Model selection',['Validation MASE','One state per seed','Average three forecasts'])]:
         box(x0,106,w,68,c,'none',3)
-        tx(x0+w/2,117,ttl,8.2,blue if ttl=='Stage 1' else ink,True)
+        tx(x0+w/2,117,ttl,8.2,blue if ttl=='Pooled training' else ink,True)
         for j,t in enumerate(lines):
             tx(x0+w/2,134+13.25*j,t,7.35,mid if j==0 else ink)
         if x0!=407:arr(x0+w+.7,140,x0+w+13.5,140)
@@ -478,6 +478,7 @@ def fs2():
             table=(d if j else o)
             vals=table[table.h==h].pivot(index='d',columns='method',values='cov' if j else 'mase')
             vals=vals.loc[dom,[f'direct_{s}'for s in (11,29,47)]].values*(100 if j else 1.)
+            vals=np.sort(vals,axis=1)
             for k in range(3):
                 q.plot(np.arange(6)+(k-1)*.13,vals[:,k],ls='none',marker='os^'[k],color=[muted,blue,teal][k],ms=4)
             q.set_xticks(range(6),abbr)
@@ -490,8 +491,8 @@ def fs2():
                 q.set_ylabel('Coverage (%)',labelpad=1)
             assert vals.min()>=q.get_ylim()[0] and vals.max()<=q.get_ylim()[1]
             grid(q)
-    for k,s in enumerate([11,29,47]):
-        marklegend(80+k*77,238,'Seed '+str(s),[muted,blue,teal][k],'os^'[k],'None',7.5)
+    for k,label in enumerate(['Minimum','Median','Maximum']):
+        marklegend(65+k*80,238,label,[muted,blue,teal][k],'os^'[k],'None',7.5)
     marklegend(306,238,'Nominal 80% level',gold,None,'--',7.5)
     out('figS2')
 
@@ -520,9 +521,9 @@ def fs3():
     one=read('atpo_by_run').query("domain=='electricity' and mode=='direct'").set_index('arm')
     sh=t.loc['P','mae_mean']+t.loc['shared->P','mae_mean']
     marklegend(298,28,'Three-run mean ± SD',blue,'o','None',7.45)
-    marklegend(418,28,'Seed 11',mid,'D','None',7.45)
+    marklegend(413,28,'One paired fit',mid,'D','None',7.45)
     q=ax(346,46,153,110)
-    labels=['Preference','Equal updates','Similar time','Preference (11)','Reversed (11)']
+    labels=['Preference','Equal updates','Similar time','Original labels','Reversed labels']
     for j,arm in enumerate(['P','S','T','P11','F11']):
         if j<3:
             e=t.loc[arm,'mae_sd']

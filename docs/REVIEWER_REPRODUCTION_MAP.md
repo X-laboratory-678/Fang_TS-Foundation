@@ -13,7 +13,8 @@ Run the [score reconstruction](../v8/README.md). The regenerated filenames below
 | History contributions | gates.csv, matched_examples.csv, matched_profile.csv, matched_halves.csv | Weight summaries and the performance of the illustrated series |
 | Calibration | stage2_readout_overall.csv, stage2_readout_by_seed.csv, cv_replay.csv, cv_support.csv | Earlier labels and the unchanged forecast option |
 | Paired controls | v25_run_table.csv, ablation_summary.csv, paired_ablation.csv | Synthetic budgets and differences at the same training seed |
-| Domain exclusion | lodo_v25.csv, lodo_v25_paired.csv, lodo_v25_by_unit.csv | One excluded domain per training fold |
+| Domain exclusion (Table S6A–C) | lodo_v25.csv, lodo_v25_paired.csv, lodo_v25_by_unit.csv, lodo_v25_series.csv | Numerical forecasters trained on five domains at 24 steps. Files beginning with lodo_short hold the shorter training schedule. |
+| Text transfer (Table S6D–I) | lodo.csv, lodo_units.csv, lodo_series.csv, exact_test_check.csv | Three-step text generation, ordering checks and the separate donor comparison |
 | Text-generating controls | pair_check.csv, atpo_by_run.csv, h3_controls.csv, h24_block_pairs.csv, exact_test_check.csv | Separate validation comparisons, preference ordering and descriptive similarity |
 | Earlier labels on new tasks | matched_earlier_data.csv, matched_external_tasks.csv, matched_external_intervals.csv, matched_target_update_runs.csv | Shared versus updated forecasts on the same 24-step tasks |
 | Additional estimators | matched_ranks.csv, matched_weights.csv, extension_weights.csv, matched_bias.csv | Base and equally augmented comparisons, with ties in denominators |
