@@ -1,0 +1,89 @@
+phase,d,variant,arm,unit,mae,pers,fail,n,series
+test,electricity,blank,K0,kW,109.23152071,33.327807257,0,500,12
+test,electricity,mixed,K0,kW,33.996157362,33.327807257,0,500,12
+test,electricity,mixed,full,kW,32.892851279,33.327807257,1,500,12
+test,electricity,mixed,truth50,kW,32.983261869,33.327807257,0,500,12
+test,industrial,blank,K0,A,1.7923600053,2.1562557015,0,125,1
+test,industrial,blank,K0,bar,1.2491537358,1.211275611,0,250,2
+test,industrial,blank,K0,degC,3.8197387705,3.8518065149,0,125,1
+test,industrial,mixed,K0,A,1.8260385128,2.1562557015,0,125,1
+test,industrial,mixed,K0,bar,0.89238508687,1.211275611,0,250,2
+test,industrial,mixed,K0,degC,3.1328957705,3.8518065149,0,125,1
+test,industrial,mixed,full,A,1.6979978171,2.1562557015,0,125,1
+test,industrial,mixed,full,bar,0.87146931669,1.211275611,0,250,2
+test,industrial,mixed,full,degC,3.0520137025,3.8518065149,0,125,1
+test,industrial,mixed,truth50,A,1.5887508374,2.1562557015,0,125,1
+test,industrial,mixed,truth50,bar,0.87942373399,1.211275611,0,250,2
+test,industrial,mixed,truth50,degC,3.0072237831,3.8518065149,0,125,1
+test,industrial,mixed,truth_matched,A,1.6536996997,2.1562557015,0,125,1
+test,industrial,mixed,truth_matched,bar,0.8748550732,1.211275611,0,250,2
+test,industrial,mixed,truth_matched,degC,3.0940697149,3.8518065149,0,125,1
+test,mobility,blank,K0,rentals/hour,405.44866667,140.576,0,500,1
+test,mobility,mixed,K0,rentals/hour,108.64,140.576,0,500,1
+test,mobility,mixed,full,rentals/hour,88.239333333,140.576,0,500,1
+test,mobility,mixed,truth50,rentals/hour,93.848,140.576,0,500,1
+test,retail,blank,K0,gross recorded units/day,20.896083366,7.7036230481,0,500,12
+test,retail,mixed,K0,gross recorded units/day,5.3313169441,7.7036230481,0,500,12
+test,retail,mixed,full,gross recorded units/day,5.1975900116,7.7036230481,0,500,12
+test,retail,mixed,truth50,gross recorded units/day,5.1975900116,7.7036230481,0,500,12
+test,retail,mixed,truth_matched,gross recorded units/day,5.2015582656,7.7036230481,0,500,12
+val,electricity,blank,K0,kW,99.3070695,27.941241355,0,300,12
+val,electricity,mixed,K0,kW,29.114118206,27.941241355,0,300,12
+val,electricity,mixed,full,kW,28.203917652,27.941241355,0,300,12
+val,electricity,mixed,truth50,kW,28.198155282,27.941241355,0,300,12
+val,environment,blank,K0,ug/m^3,99.72325926,18.957777778,0,300,6
+val,environment,mixed,K0,ug/m^3,23.905555556,18.957777778,0,300,6
+val,environment,mixed,full,ug/m^3,21.061111111,18.957777778,0,300,6
+val,environment,mixed,truth50,ug/m^3,21.198888889,18.957777778,0,300,6
+val,finance,blank,K0,AUD/EUR,0.03493255814,0.0081279069767,0,43,1
+val,finance,blank,K0,CAD/EUR,0.027762015504,0.0071736434109,0,43,1
+val,finance,blank,K0,CHF/EUR,0.01361627907,0.0028341085271,0,43,1
+val,finance,blank,K0,GBP/EUR,0.014302248062,0.0035520930233,0,43,1
+val,finance,blank,K0,JPY/EUR,4.4335659147,0.69224806202,0,43,1
+val,finance,blank,K0,SEK/EUR,0.11932015504,0.030504651163,0,43,1
+val,finance,blank,K0,USD/EUR,0.01999047619,0.0062873015873,0,42,1
+val,finance,mixed,K0,AUD/EUR,0.0091837209302,0.0081279069767,0,43,1
+val,finance,mixed,K0,CAD/EUR,0.0077379844961,0.0071736434109,0,43,1
+val,finance,mixed,K0,CHF/EUR,0.0029713178295,0.0028341085271,0,43,1
+val,finance,mixed,K0,GBP/EUR,0.0038418604651,0.0035520930233,0,43,1
+val,finance,mixed,K0,JPY/EUR,0.81108527132,0.69224806202,0,43,1
+val,finance,mixed,K0,SEK/EUR,0.033458139535,0.030504651163,0,43,1
+val,finance,mixed,K0,USD/EUR,0.0072182539683,0.0062873015873,0,42,1
+val,finance,mixed,full,AUD/EUR,0.0083201550388,0.0081279069767,0,43,1
+val,finance,mixed,full,CAD/EUR,0.0074937984496,0.0071736434109,0,43,1
+val,finance,mixed,full,CHF/EUR,0.0029945736434,0.0028341085271,0,43,1
+val,finance,mixed,full,GBP/EUR,0.0037948062016,0.0035520930233,0,43,1
+val,finance,mixed,full,JPY/EUR,0.79705426357,0.69224806202,0,43,1
+val,finance,mixed,full,SEK/EUR,0.031359689922,0.030504651163,0,43,1
+val,finance,mixed,full,USD/EUR,0.0067992063492,0.0062873015873,0,42,1
+val,finance,mixed,truth50,AUD/EUR,0.0085046511628,0.0081279069767,0,43,1
+val,finance,mixed,truth50,CAD/EUR,0.0074131782946,0.0071736434109,0,43,1
+val,finance,mixed,truth50,CHF/EUR,0.0030224806202,0.0028341085271,0,43,1
+val,finance,mixed,truth50,GBP/EUR,0.0037719379845,0.0035520930233,0,43,1
+val,finance,mixed,truth50,JPY/EUR,0.84968992248,0.69224806202,0,43,1
+val,finance,mixed,truth50,SEK/EUR,0.032569767442,0.030504651163,0,43,1
+val,finance,mixed,truth50,USD/EUR,0.0065714285714,0.0062873015873,0,42,1
+val,industrial,blank,K0,A,1.6980871248,1.8333133708,0,75,1
+val,industrial,blank,K0,bar,1.2683406534,1.122846297,0,150,2
+val,industrial,blank,K0,degC,3.5202667561,3.2278218891,0,75,1
+val,industrial,mixed,K0,A,1.6084470899,1.8333133708,0,75,1
+val,industrial,mixed,K0,bar,0.96379813433,1.122846297,0,150,2
+val,industrial,mixed,K0,degC,2.6130349253,3.2278218891,0,75,1
+val,industrial,mixed,full,A,1.4570702289,1.8333133708,0,75,1
+val,industrial,mixed,full,bar,0.86122196106,1.122846297,0,150,2
+val,industrial,mixed,full,degC,2.5166088647,3.2278218891,0,75,1
+val,industrial,mixed,truth50,A,1.3300830349,1.8333133708,0,75,1
+val,industrial,mixed,truth50,bar,0.83407091365,1.122846297,0,150,2
+val,industrial,mixed,truth50,degC,2.4338167713,3.2278218891,0,75,1
+val,industrial,mixed,truth_matched,A,1.3845170881,1.8333133708,0,75,1
+val,industrial,mixed,truth_matched,bar,0.85748854034,1.122846297,0,150,2
+val,industrial,mixed,truth_matched,degC,2.4555372872,3.2278218891,0,75,1
+val,mobility,blank,K0,rentals/hour,422.55888889,164.92444444,0,300,1
+val,mobility,mixed,K0,rentals/hour,132.81444444,164.92444444,0,300,1
+val,mobility,mixed,full,rentals/hour,105.49222222,164.92444444,0,300,1
+val,mobility,mixed,truth50,rentals/hour,110.41444444,164.92444444,0,300,1
+val,retail,blank,K0,gross recorded units/day,15.868888889,6.9766666667,0,300,12
+val,retail,mixed,K0,gross recorded units/day,3.71,6.9766666667,0,300,12
+val,retail,mixed,full,gross recorded units/day,3.6955555556,6.9766666667,0,300,12
+val,retail,mixed,truth50,gross recorded units/day,3.6955555556,6.9766666667,0,300,12
+val,retail,mixed,truth_matched,gross recorded units/day,3.6955555556,6.9766666667,0,300,12

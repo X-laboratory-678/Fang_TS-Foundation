@@ -1,0 +1,379 @@
+d,sid,unit,method,mae,mase,training,cov80
+electricity,electricity__MT_159,kW,Chronos-2,12.516080399,0.43419408214,context only,
+electricity,electricity__MT_163,kW,Chronos-2,209.93118884,0.76113217237,context only,
+electricity,electricity__MT_198,kW,Chronos-2,19.372544789,0.97229844892,context only,
+electricity,electricity__MT_203,kW,Chronos-2,28.338173427,0.76408612262,context only,
+electricity,electricity__MT_210,kW,Chronos-2,36.828142924,0.67903034592,context only,
+electricity,electricity__MT_225,kW,Chronos-2,12.516954271,0.48700588568,context only,
+electricity,electricity__MT_244,kW,Chronos-2,11.42773408,0.79595950858,context only,
+electricity,electricity__MT_264,kW,Chronos-2,14.841504309,0.83265664554,context only,
+electricity,electricity__MT_273,kW,Chronos-2,25.447532446,0.73703217766,context only,
+electricity,electricity__MT_278,kW,Chronos-2,4.5797738901,0.67352077124,context only,
+electricity,electricity__MT_304,kW,Chronos-2,4.5068376602,0.64217778479,context only,
+electricity,electricity__MT_327,kW,Chronos-2,35.259003284,0.80842644648,context only,
+electricity,electricity__MT_159,kW,Moirai-2,11.297675159,0.3919265089,context only,
+electricity,electricity__MT_163,kW,Moirai-2,211.96300564,0.76849878207,context only,
+electricity,electricity__MT_198,kW,Moirai-2,20.474947939,1.0276275182,context only,
+electricity,electricity__MT_203,kW,Moirai-2,31.503655837,0.84943746636,context only,
+electricity,electricity__MT_210,kW,Moirai-2,40.669439464,0.74985544628,context only,
+electricity,electricity__MT_225,kW,Moirai-2,15.067477182,0.58624086271,context only,
+electricity,electricity__MT_244,kW,Moirai-2,11.268358253,0.78485873353,context only,
+electricity,electricity__MT_264,kW,Moirai-2,15.49286597,0.86920015252,context only,
+electricity,electricity__MT_273,kW,Moirai-2,30.968580593,0.89693727445,context only,
+electricity,electricity__MT_278,kW,Moirai-2,4.8700100312,0.71620411637,context only,
+electricity,electricity__MT_304,kW,Moirai-2,4.7761921437,0.68055801469,context only,
+electricity,electricity__MT_327,kW,Moirai-2,37.066388495,0.84986658566,context only,
+electricity,electricity__MT_159,kW,TimesFM-2.5,13.622386911,0.47257284972,context only,
+electricity,electricity__MT_163,kW,TimesFM-2.5,203.13299828,0.73648446957,context only,
+electricity,electricity__MT_198,kW,TimesFM-2.5,24.629964629,1.2361657524,context only,
+electricity,electricity__MT_203,kW,TimesFM-2.5,49.625781028,1.3380668555,context only,
+electricity,electricity__MT_210,kW,TimesFM-2.5,49.354535893,0.90998961445,context only,
+electricity,electricity__MT_225,kW,TimesFM-2.5,16.249774986,0.63224134947,context only,
+electricity,electricity__MT_244,kW,TimesFM-2.5,12.407920557,0.86423102598,context only,
+electricity,electricity__MT_264,kW,TimesFM-2.5,19.99863686,1.1219885489,context only,
+electricity,electricity__MT_273,kW,TimesFM-2.5,40.795438869,1.181550754,context only,
+electricity,electricity__MT_278,kW,TimesFM-2.5,6.7557423864,0.99352783162,context only,
+electricity,electricity__MT_304,kW,TimesFM-2.5,5.7740083486,0.82273651067,context only,
+electricity,electricity__MT_327,kW,TimesFM-2.5,41.759996596,0.95748269971,context only,
+electricity,electricity__MT_159,kW,PatchTST,11.668808878,0.40480147128,context only,
+electricity,electricity__MT_163,kW,PatchTST,197.56480945,0.71629629419,context only,
+electricity,electricity__MT_198,kW,PatchTST,25.086579235,1.2590830138,context only,
+electricity,electricity__MT_203,kW,PatchTST,39.599786715,1.0677345724,context only,
+electricity,electricity__MT_210,kW,PatchTST,48.521415745,0.89462870245,context only,
+electricity,electricity__MT_225,kW,PatchTST,19.769397025,0.76918174339,context only,
+electricity,electricity__MT_244,kW,PatchTST,14.652706097,1.0205838412,context only,
+electricity,electricity__MT_264,kW,PatchTST,21.137624804,1.1858894758,context only,
+electricity,electricity__MT_273,kW,PatchTST,48.624465979,1.4083014188,context only,
+electricity,electricity__MT_278,kW,PatchTST,6.807512799,1.0011414058,context only,
+electricity,electricity__MT_304,kW,PatchTST,7.3588130563,1.0485548013,context only,
+electricity,electricity__MT_327,kW,PatchTST,48.141299209,1.1037946574,context only,
+electricity,electricity__MT_159,kW,DLinear,18.351342171,0.63662455943,context only,
+electricity,electricity__MT_163,kW,DLinear,193.52422571,0.70164664494,context only,
+electricity,electricity__MT_198,kW,DLinear,29.830709975,1.4971885911,context only,
+electricity,electricity__MT_203,kW,DLinear,71.088137164,1.9167593575,context only,
+electricity,electricity__MT_210,kW,DLinear,68.153076755,1.2565935616,context only,
+electricity,electricity__MT_225,kW,DLinear,29.796763761,1.1593235073,context only,
+electricity,electricity__MT_244,kW,DLinear,18.217892324,1.2689046245,context only,
+electricity,electricity__MT_264,kW,DLinear,26.062203301,1.4621743406,context only,
+electricity,electricity__MT_273,kW,DLinear,57.5135205,1.6657534615,context only,
+electricity,electricity__MT_278,kW,DLinear,10.151214595,1.4928802266,context only,
+electricity,electricity__MT_304,kW,DLinear,7.5573001634,1.0768371625,context only,
+electricity,electricity__MT_327,kW,DLinear,63.093345531,1.4466185761,context only,
+electricity,electricity__MT_159,kW,persistence,18.616461032,0.64582177109,context only,
+electricity,electricity__MT_163,kW,persistence,267.78856704,0.97090144105,context only,
+electricity,electricity__MT_198,kW,persistence,53.432090204,2.6817302008,context only,
+electricity,electricity__MT_203,kW,persistence,107.93437447,2.9102495931,context only,
+electricity,electricity__MT_210,kW,persistence,114.83839875,2.1173687142,context only,
+electricity,electricity__MT_225,kW,persistence,43.551142083,1.6944747152,context only,
+electricity,electricity__MT_244,kW,persistence,26.345135877,1.8349798183,context only,
+electricity,electricity__MT_264,kW,persistence,51.717355415,2.9015117862,context only,
+electricity,electricity__MT_273,kW,persistence,84.419785639,2.4450346445,context only,
+electricity,electricity__MT_278,kW,persistence,17.664486082,2.5978134674,context only,
+electricity,electricity__MT_304,kW,persistence,12.220794674,1.7413369293,context only,
+electricity,electricity__MT_327,kW,persistence,83.70013463,1.9190957233,context only,
+electricity,electricity__MT_159,kW,seasonal,18.237966004,0.63269143825,context only,
+electricity,electricity__MT_163,kW,seasonal,283.18383805,1.0267189503,context only,
+electricity,electricity__MT_198,kW,seasonal,24.502362973,1.2297614884,context only,
+electricity,electricity__MT_203,kW,seasonal,31.199863458,0.84124627006,context only,
+electricity,electricity__MT_210,kW,seasonal,47.731840367,0.88007066072,context only,
+electricity,electricity__MT_225,kW,seasonal,14.728319783,0.57304502881,context only,
+electricity,electricity__MT_244,kW,seasonal,12.004963055,0.83616440732,context only,
+electricity,electricity__MT_264,kW,seasonal,16.658444255,0.93459288392,context only,
+electricity,electricity__MT_273,kW,seasonal,27.674015479,0.80151739412,context only,
+electricity,electricity__MT_278,kW,seasonal,5.0169675814,0.73781631053,context only,
+electricity,electricity__MT_304,kW,seasonal,5.3731167935,0.7656136076,context only,
+electricity,electricity__MT_327,kW,seasonal,41.793878911,0.95825956114,context only,
+environment,environment__Aotizhongxin,ug/m^3,Chronos-2,39.510230727,0.62728838111,context only,
+environment,environment__Changping,ug/m^3,Chronos-2,38.251713438,0.64898135723,context only,
+environment,environment__Dongsi,ug/m^3,Chronos-2,48.278844462,0.73021872283,context only,
+environment,environment__Gucheng,ug/m^3,Chronos-2,47.050560404,0.77012667331,context only,
+environment,environment__Nongzhanguan,ug/m^3,Chronos-2,46.492525025,0.69471442935,context only,
+environment,environment__Wanliu,ug/m^3,Chronos-2,40.090112157,0.62244131117,context only,
+environment,environment__Aotizhongxin,ug/m^3,Moirai-2,39.456644159,0.62643760826,context only,
+environment,environment__Changping,ug/m^3,Moirai-2,38.182897284,0.64781381736,context only,
+environment,environment__Dongsi,ug/m^3,Moirai-2,48.123934067,0.72787569925,context only,
+environment,environment__Gucheng,ug/m^3,Moirai-2,45.548634137,0.74554304519,context only,
+environment,environment__Nongzhanguan,ug/m^3,Moirai-2,44.220613723,0.66076640087,context only,
+environment,environment__Wanliu,ug/m^3,Moirai-2,40.512634809,0.62900142137,context only,
+environment,environment__Aotizhongxin,ug/m^3,TimesFM-2.5,39.835069583,0.63244571976,context only,
+environment,environment__Changping,ug/m^3,TimesFM-2.5,38.566054409,0.65431448905,context only,
+environment,environment__Dongsi,ug/m^3,TimesFM-2.5,47.495664447,0.71837310563,context only,
+environment,environment__Gucheng,ug/m^3,TimesFM-2.5,45.459819372,0.74408931927,context only,
+environment,environment__Nongzhanguan,ug/m^3,TimesFM-2.5,45.811532841,0.68453870548,context only,
+environment,environment__Wanliu,ug/m^3,TimesFM-2.5,40.685638032,0.63168747903,context only,
+environment,environment__Aotizhongxin,ug/m^3,PatchTST,42.666100192,0.67739287839,context only,
+environment,environment__Changping,ug/m^3,PatchTST,37.138045521,0.63008678622,context only,
+environment,environment__Dongsi,ug/m^3,PatchTST,50.090202309,0.7576155553,context only,
+environment,environment__Gucheng,ug/m^3,PatchTST,51.012798525,0.83498084798,context only,
+environment,environment__Nongzhanguan,ug/m^3,PatchTST,46.087117451,0.68865662777,context only,
+environment,environment__Wanliu,ug/m^3,PatchTST,46.248160446,0.71805151142,context only,
+environment,environment__Aotizhongxin,ug/m^3,DLinear,46.13664505,0.73249335301,context only,
+environment,environment__Changping,ug/m^3,DLinear,43.217112409,0.73322467796,context only,
+environment,environment__Dongsi,ug/m^3,DLinear,53.937365326,0.81580399158,context only,
+environment,environment__Gucheng,ug/m^3,DLinear,55.44983633,0.90760657518,context only,
+environment,environment__Nongzhanguan,ug/m^3,DLinear,55.571837472,0.83038203102,context only,
+environment,environment__Wanliu,ug/m^3,DLinear,47.293637542,0.73428364696,context only,
+environment,environment__Aotizhongxin,ug/m^3,persistence,40.454861111,0.6422859059,context only,
+environment,environment__Changping,ug/m^3,persistence,37.843253968,0.64205140411,context only,
+environment,environment__Dongsi,ug/m^3,persistence,50.045180723,0.75693460269,context only,
+environment,environment__Gucheng,ug/m^3,persistence,45.598393574,0.74635751094,context only,
+environment,environment__Nongzhanguan,ug/m^3,persistence,44.670682731,0.6674915558,context only,
+environment,environment__Wanliu,ug/m^3,persistence,38.692771084,0.60074611596,context only,
+environment,environment__Aotizhongxin,ug/m^3,seasonal,55.288690476,0.87779677579,context only,
+environment,environment__Changping,ug/m^3,seasonal,50.912202381,0.8637801351,context only,
+environment,environment__Dongsi,ug/m^3,seasonal,65.320281124,0.98797087604,context only,
+environment,environment__Gucheng,ug/m^3,seasonal,64.121987952,1.0495529244,context only,
+environment,environment__Nongzhanguan,ug/m^3,seasonal,59.634036145,0.89108142369,context only,
+environment,environment__Wanliu,ug/m^3,seasonal,60.097389558,0.93307541291,context only,
+finance,finance__EUR_AUD,AUD/EUR,Chronos-2,0.01983698938,1.0197451154,context only,
+finance,finance__EUR_CAD,CAD/EUR,Chronos-2,0.014963390174,0.85922171714,context only,
+finance,finance__EUR_CHF,CHF/EUR,Chronos-2,0.0085619909625,1.0831648448,context only,
+finance,finance__EUR_GBP,GBP/EUR,Chronos-2,0.0068550254399,1.0802879569,context only,
+finance,finance__EUR_JPY,JPY/EUR,Chronos-2,2.0147461462,1.2111788972,context only,
+finance,finance__EUR_SEK,SEK/EUR,Chronos-2,0.13350019119,2.1063052957,context only,
+finance,finance__EUR_USD,USD/EUR,Chronos-2,0.014751470841,1.0536130562,context only,
+finance,finance__EUR_AUD,AUD/EUR,Moirai-2,0.019649467633,1.0101053268,context only,
+finance,finance__EUR_CAD,CAD/EUR,Moirai-2,0.014859168581,0.85323714714,context only,
+finance,finance__EUR_CHF,CHF/EUR,Moirai-2,0.0084494781335,1.0689310129,context only,
+finance,finance__EUR_GBP,GBP/EUR,Moirai-2,0.0066212729595,1.0434507501,context only,
+finance,finance__EUR_JPY,JPY/EUR,Moirai-2,2.0030284297,1.204134709,context only,
+finance,finance__EUR_SEK,SEK/EUR,Moirai-2,0.13551891218,2.1381557572,context only,
+finance,finance__EUR_USD,USD/EUR,Moirai-2,0.014360403976,1.0256813903,context only,
+finance,finance__EUR_AUD,AUD/EUR,TimesFM-2.5,0.02067115696,1.0626265375,context only,
+finance,finance__EUR_CAD,CAD/EUR,TimesFM-2.5,0.015528228165,0.89165561503,context only,
+finance,finance__EUR_CHF,CHF/EUR,TimesFM-2.5,0.0090893244595,1.1498770276,context only,
+finance,finance__EUR_GBP,GBP/EUR,TimesFM-2.5,0.0070632121451,1.1130962364,context only,
+finance,finance__EUR_JPY,JPY/EUR,TimesFM-2.5,2.0168650906,1.2124527156,context only,
+finance,finance__EUR_SEK,SEK/EUR,TimesFM-2.5,0.13198298825,2.0823675577,context only,
+finance,finance__EUR_USD,USD/EUR,TimesFM-2.5,0.015190922573,1.0850005759,context only,
+finance,finance__EUR_AUD,AUD/EUR,PatchTST,0.021902359582,1.1259180399,context only,
+finance,finance__EUR_CAD,CAD/EUR,PatchTST,0.018486154936,1.0615044855,context only,
+finance,finance__EUR_CHF,CHF/EUR,PatchTST,0.0087009558155,1.1007450834,context only,
+finance,finance__EUR_GBP,GBP/EUR,PatchTST,0.0079745372993,1.2567125654,context only,
+finance,finance__EUR_JPY,JPY/EUR,PatchTST,2.5638989562,1.5413059934,context only,
+finance,finance__EUR_SEK,SEK/EUR,PatchTST,0.14094235369,2.2237243506,context only,
+finance,finance__EUR_USD,USD/EUR,PatchTST,0.016596181896,1.1853701992,context only,
+finance,finance__EUR_AUD,AUD/EUR,DLinear,0.024563497194,1.2627171291,context only,
+finance,finance__EUR_CAD,CAD/EUR,DLinear,0.021813390956,1.2525596817,context only,
+finance,finance__EUR_CHF,CHF/EUR,DLinear,0.034368451013,4.3479020326,context only,
+finance,finance__EUR_GBP,GBP/EUR,DLinear,0.011258251482,1.774195238,context only,
+finance,finance__EUR_JPY,JPY/EUR,DLinear,2.8602658414,1.7194690428,context only,
+finance,finance__EUR_SEK,SEK/EUR,DLinear,0.16960676048,2.6759783233,context only,
+finance,finance__EUR_USD,USD/EUR,DLinear,0.020312357531,1.4507953361,context only,
+finance,finance__EUR_AUD,AUD/EUR,persistence,0.019837272727,1.0197596812,context only,
+finance,finance__EUR_CAD,CAD/EUR,persistence,0.013634772727,0.78293038539,context only,
+finance,finance__EUR_CHF,CHF/EUR,persistence,0.0082381818182,1.0422002277,context only,
+finance,finance__EUR_GBP,GBP/EUR,persistence,0.0061688181818,0.97214810486,context only,
+finance,finance__EUR_JPY,JPY/EUR,persistence,1.8851742424,1.1332858307,context only,
+finance,finance__EUR_SEK,SEK/EUR,persistence,0.13031689394,2.0560806795,context only,
+finance,finance__EUR_USD,USD/EUR,persistence,0.014160454545,1.0114001479,context only,
+finance,finance__EUR_AUD,AUD/EUR,seasonal,0.021796666667,1.1204847641,context only,
+finance,finance__EUR_CAD,CAD/EUR,seasonal,0.015016287879,0.86225918769,context only,
+finance,finance__EUR_CHF,CHF/EUR,seasonal,0.0089406060606,1.1310628823,context only,
+finance,finance__EUR_GBP,GBP/EUR,seasonal,0.0071954621212,1.1339375969,context only,
+finance,finance__EUR_JPY,JPY/EUR,seasonal,2.1077272727,1.2670751591,context only,
+finance,finance__EUR_SEK,SEK/EUR,seasonal,0.14195909091,2.239765968,context only,
+finance,finance__EUR_USD,USD/EUR,seasonal,0.014865757576,1.0617759029,context only,
+industrial,industrial__Motor_current,A,Chronos-2,1.2341360292,0.76185010695,context only,
+industrial,industrial__Oil_temperature,degC,Chronos-2,2.1986989842,0.65902392717,context only,
+industrial,industrial__TP2,bar,Chronos-2,1.0551006733,0.86857078665,context only,
+industrial,industrial__TP3,bar,Chronos-2,0.33967946472,0.64810130751,context only,
+industrial,industrial__Motor_current,A,Moirai-2,1.3304885229,0.82132990164,context only,
+industrial,industrial__Oil_temperature,degC,Moirai-2,2.3211598612,0.69572956476,context only,
+industrial,industrial__TP2,bar,Moirai-2,1.0910218728,0.89814152362,context only,
+industrial,industrial__TP3,bar,Moirai-2,0.34875759616,0.66542219225,context only,
+industrial,industrial__Motor_current,A,TimesFM-2.5,1.2889101096,0.79566294286,context only,
+industrial,industrial__Oil_temperature,degC,TimesFM-2.5,2.3020160789,0.68999153026,context only,
+industrial,industrial__TP2,bar,TimesFM-2.5,1.3447859546,1.1070429808,context only,
+industrial,industrial__TP3,bar,TimesFM-2.5,0.35489706576,0.67713617172,context only,
+industrial,industrial__Motor_current,A,PatchTST,1.543940178,0.95309671049,context only,
+industrial,industrial__Oil_temperature,degC,PatchTST,2.6999359254,0.80926147208,context only,
+industrial,industrial__TP2,bar,PatchTST,1.4601574994,1.2020181391,context only,
+industrial,industrial__TP3,bar,PatchTST,0.40282167165,0.76857531644,context only,
+industrial,industrial__Motor_current,A,DLinear,1.5737154097,0.97147739381,context only,
+industrial,industrial__Oil_temperature,degC,DLinear,2.7685330229,0.829822326,context only,
+industrial,industrial__TP2,bar,DLinear,1.4742700921,1.2136357847,context only,
+industrial,industrial__TP3,bar,DLinear,0.41465890017,0.79116050065,context only,
+industrial,industrial__Motor_current,A,persistence,1.8806164283,1.1609318529,context only,
+industrial,industrial__Oil_temperature,degC,persistence,3.3463416219,1.0030109684,context only,
+industrial,industrial__TP2,bar,persistence,1.5848935752,1.304702285,context only,
+industrial,industrial__TP3,bar,persistence,0.51558581636,0.98372694383,context only,
+industrial,industrial__Motor_current,A,seasonal,1.7730515257,1.0945304752,context only,
+industrial,industrial__Oil_temperature,degC,seasonal,3.2683156576,0.97962396641,context only,
+industrial,industrial__TP2,bar,seasonal,1.5405860874,1.2682278608,context only,
+industrial,industrial__TP3,bar,seasonal,0.4992595959,0.95257685699,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,Chronos-2,59.846030723,1.1708048755,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,Moirai-2,60.87887722,1.1910110896,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,TimesFM-2.5,69.392607529,1.357570456,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,PatchTST,120.82680871,2.3638095127,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,DLinear,127.61357623,2.4965832392,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,persistence,346.7411152,6.7835106739,context only,
+mobility,mobility__capital_bikeshare_total,rentals/hour,seasonal,79.459252451,1.5545104504,context only,
+retail,retail__20675,gross recorded units/day,Chronos-2,6.2441437791,0.50681166996,context only,
+retail,retail__21465,gross recorded units/day,Chronos-2,0.6794283775,0.24644596458,context only,
+retail,retail__22066,gross recorded units/day,Chronos-2,7.1669758558,1.3103258888,context only,
+retail,retail__22098,gross recorded units/day,Chronos-2,11.505521056,2.9044620796,context only,
+retail,retail__22277,gross recorded units/day,Chronos-2,1.5772867894,0.33429614623,context only,
+retail,retail__22451,gross recorded units/day,Chronos-2,0.00061486457064,0.00013336187811,context only,
+retail,retail__22594,gross recorded units/day,Chronos-2,9.2676909831,1.1592619682,context only,
+retail,retail__37447,gross recorded units/day,Chronos-2,1.8373558567,0.22943181101,context only,
+retail,retail__72741,gross recorded units/day,Chronos-2,17.51023227,0.41792734764,context only,
+retail,retail__84685,gross recorded units/day,Chronos-2,0.0014030398517,0.00071636167321,context only,
+retail,retail__85049G,gross recorded units/day,Chronos-2,4.9199930512,0.56775182803,context only,
+retail,retail__85067,gross recorded units/day,Chronos-2,2.6582026678e-09,1.1909274329e-09,context only,
+retail,retail__20675,gross recorded units/day,Moirai-2,6.2990918077,0.51127157721,context only,
+retail,retail__21465,gross recorded units/day,Moirai-2,0.67188552808,0.24370998113,context only,
+retail,retail__22066,gross recorded units/day,Moirai-2,7.1184330732,1.3014508952,context only,
+retail,retail__22098,gross recorded units/day,Moirai-2,11.508534576,2.9052228149,context only,
+retail,retail__22277,gross recorded units/day,Moirai-2,1.5819877951,0.33529249522,context only,
+retail,retail__22451,gross recorded units/day,Moirai-2,0.00067894273586,0.00014726019795,context only,
+retail,retail__22594,gross recorded units/day,Moirai-2,9.9199172726,1.2408465973,context only,
+retail,retail__37447,gross recorded units/day,Moirai-2,1.8169789414,0.22688733245,context only,
+retail,retail__72741,gross recorded units/day,Moirai-2,17.435583936,0.41614567052,context only,
+retail,retail__84685,gross recorded units/day,Moirai-2,0.00096869296957,0.00049459358954,context only,
+retail,retail__85049G,gross recorded units/day,Moirai-2,5.0654018339,0.5845315473,context only,
+retail,retail__85067,gross recorded units/day,Moirai-2,2.0898730089e-06,9.363044916e-07,context only,
+retail,retail__20675,gross recorded units/day,TimesFM-2.5,7.9892610676,0.64845571894,context only,
+retail,retail__21465,gross recorded units/day,TimesFM-2.5,1.1259245231,0.40840148032,context only,
+retail,retail__22066,gross recorded units/day,TimesFM-2.5,9.9072473794,1.8113250259,context only,
+retail,retail__22098,gross recorded units/day,TimesFM-2.5,14.620533985,3.6908182025,context only,
+retail,retail__22277,gross recorded units/day,TimesFM-2.5,2.3384343427,0.49561664641,context only,
+retail,retail__22451,gross recorded units/day,TimesFM-2.5,0.0058020947294,0.0012584531408,context only,
+retail,retail__22594,gross recorded units/day,TimesFM-2.5,9.7994553484,1.2257784506,context only,
+retail,retail__37447,gross recorded units/day,TimesFM-2.5,2.82882504,0.35323720748,context only,
+retail,retail__72741,gross recorded units/day,TimesFM-2.5,20.656068676,0.49301093563,context only,
+retail,retail__84685,gross recorded units/day,TimesFM-2.5,0.013449027824,0.0068667814841,context only,
+retail,retail__85049G,gross recorded units/day,TimesFM-2.5,6.4033578171,0.73892748798,context only,
+retail,retail__85067,gross recorded units/day,TimesFM-2.5,0,0,context only,
+retail,retail__20675,gross recorded units/day,PatchTST,9.6344016741,0.78198506862,context only,
+retail,retail__21465,gross recorded units/day,PatchTST,1.2649276089,0.45882143728,context only,
+retail,retail__22066,gross recorded units/day,PatchTST,11.821983015,2.1613928542,context only,
+retail,retail__22098,gross recorded units/day,PatchTST,18.132939338,4.5774923573,context only,
+retail,retail__22277,gross recorded units/day,PatchTST,2.2865547291,0.48462108428,context only,
+retail,retail__22451,gross recorded units/day,PatchTST,0.018546058654,0.0040225723384,context only,
+retail,retail__22594,gross recorded units/day,PatchTST,10.893298935,1.3626033914,context only,
+retail,retail__37447,gross recorded units/day,PatchTST,3.3442313839,0.41759633011,context only,
+retail,retail__72741,gross recorded units/day,PatchTST,28.070122578,0.6699666627,context only,
+retail,retail__84685,gross recorded units/day,PatchTST,0.030888638705,0.015771067999,context only,
+retail,retail__85049G,gross recorded units/day,PatchTST,6.5122860803,0.75149746926,context only,
+retail,retail__85067,gross recorded units/day,PatchTST,0.0018955268568,0.00084923356705,context only,
+retail,retail__20675,gross recorded units/day,DLinear,9.7085342861,0.78800211022,context only,
+retail,retail__21465,gross recorded units/day,DLinear,1.3718212654,0.49759448705,context only,
+retail,retail__22066,gross recorded units/day,DLinear,11.174812174,2.0430717208,context only,
+retail,retail__22098,gross recorded units/day,DLinear,16.954122872,4.2799110736,context only,
+retail,retail__22277,gross recorded units/day,DLinear,2.8147348476,0.59656558246,context only,
+retail,retail__22451,gross recorded units/day,DLinear,0.29671998069,0.064357479334,context only,
+retail,retail__22594,gross recorded units/day,DLinear,11.034789137,1.3803018893,context only,
+retail,retail__37447,gross recorded units/day,DLinear,3.5004407226,0.43710229099,context only,
+retail,retail__72741,gross recorded units/day,DLinear,27.080174988,0.64633898237,context only,
+retail,retail__84685,gross recorded units/day,DLinear,0.17798483287,0.0908751897,context only,
+retail,retail__85049G,gross recorded units/day,DLinear,6.733082121,0.77697664259,context only,
+retail,retail__85067,gross recorded units/day,DLinear,0.16168338032,0.072437356033,context only,
+retail,retail__20675,gross recorded units/day,persistence,11.868055556,0.96328163926,context only,
+retail,retail__21465,gross recorded units/day,persistence,1.7847222222,0.64736417279,context only,
+retail,retail__22066,gross recorded units/day,persistence,15.694444444,2.8693883277,context only,
+retail,retail__22098,gross recorded units/day,persistence,16.194444444,4.0881373005,context only,
+retail,retail__22277,gross recorded units/day,persistence,2.5555555556,0.54163413999,context only,
+retail,retail__22451,gross recorded units/day,persistence,0,0,context only,
+retail,retail__22594,gross recorded units/day,persistence,10.659722222,1.3333861245,context only,
+retail,retail__37447,gross recorded units/day,persistence,2.6736111111,0.33385554406,context only,
+retail,retail__72741,gross recorded units/day,persistence,18.541666667,0.44254521879,context only,
+retail,retail__84685,gross recorded units/day,persistence,0,0,context only,
+retail,retail__85049G,gross recorded units/day,persistence,7.2638888889,0.83823008536,context only,
+retail,retail__85067,gross recorded units/day,persistence,0,0,context only,
+retail,retail__20675,gross recorded units/day,seasonal,8.9236111111,0.72429309915,context only,
+retail,retail__21465,gross recorded units/day,seasonal,1.2152777778,0.44081217992,context only,
+retail,retail__22066,gross recorded units/day,seasonal,11.104166667,2.0301557239,context only,
+retail,retail__22098,gross recorded units/day,seasonal,14.409722222,3.6376007283,context only,
+retail,retail__22277,gross recorded units/day,seasonal,2.2638888889,0.4798172001,context only,
+retail,retail__22451,gross recorded units/day,seasonal,0,0,context only,
+retail,retail__22594,gross recorded units/day,seasonal,9.7986111111,1.225672848,context only,
+retail,retail__37447,gross recorded units/day,seasonal,3.2569444444,0.40669675367,context only,
+retail,retail__72741,gross recorded units/day,seasonal,28.979166667,0.69166337004,context only,
+retail,retail__84685,gross recorded units/day,seasonal,0,0,context only,
+retail,retail__85049G,gross recorded units/day,seasonal,6.3125,0.72844277973,context only,
+retail,retail__85067,gross recorded units/day,seasonal,0,0,context only,
+electricity,electricity__MT_159,kW,TSF_v25_LODO,13.438449059,0.46619188023,target excluded,0.63194444444
+electricity,electricity__MT_163,kW,TSF_v25_LODO,203.04223198,0.73615538482,target excluded,0.71626984127
+electricity,electricity__MT_198,kW,TSF_v25_LODO,20.435925624,1.0256690075,target excluded,0.80952380952
+electricity,electricity__MT_203,kW,TSF_v25_LODO,30.223522616,0.81492105577,target excluded,0.91765873016
+electricity,electricity__MT_210,kW,TSF_v25_LODO,44.774810488,0.82554950211,target excluded,0.86706349206
+electricity,electricity__MT_225,kW,TSF_v25_LODO,15.469837675,0.60189578355,target excluded,0.92361111111
+electricity,electricity__MT_244,kW,TSF_v25_LODO,11.96677552,0.83350458587,target excluded,0.82638888889
+electricity,electricity__MT_264,kW,TSF_v25_LODO,15.169062464,0.85103372306,target excluded,0.90376984127
+electricity,electricity__MT_273,kW,TSF_v25_LODO,35.096136986,1.0164829272,target excluded,0.84756097561
+electricity,electricity__MT_278,kW,TSF_v25_LODO,6.554706242,0.9639626124,target excluded,0.86077235772
+electricity,electricity__MT_304,kW,TSF_v25_LODO,5.4242017155,0.77289268098,target excluded,0.85467479675
+electricity,electricity__MT_327,kW,TSF_v25_LODO,38.947565318,0.89299863571,target excluded,0.87195121951
+electricity,electricity__MT_159,kW,Small_v25_LODO,17.239885816,0.59806713917,target excluded,0.72916666667
+electricity,electricity__MT_163,kW,Small_v25_LODO,225.22209371,0.8165712889,target excluded,0.79662698413
+electricity,electricity__MT_198,kW,Small_v25_LODO,38.005332584,1.9074688599,target excluded,0.80654761905
+electricity,electricity__MT_203,kW,Small_v25_LODO,51.935038537,1.4003316878,target excluded,0.96130952381
+electricity,electricity__MT_210,kW,Small_v25_LODO,96.401581967,1.7774341673,target excluded,0.81448412698
+electricity,electricity__MT_225,kW,Small_v25_LODO,25.734579066,1.001273249,target excluded,0.91170634921
+electricity,electricity__MT_244,kW,Small_v25_LODO,21.807180295,1.5189041318,target excluded,0.86607142857
+electricity,electricity__MT_264,kW,Small_v25_LODO,42.949395909,2.4096007508,target excluded,0.75198412698
+electricity,electricity__MT_273,kW,Small_v25_LODO,75.541194692,2.1878856563,target excluded,0.77947154472
+electricity,electricity__MT_278,kW,Small_v25_LODO,15.901012164,2.3384695911,target excluded,0.72154471545
+electricity,electricity__MT_304,kW,Small_v25_LODO,9.6138141925,1.3698691559,target excluded,0.87601626016
+electricity,electricity__MT_327,kW,Small_v25_LODO,67.961216618,1.5582302315,target excluded,0.9075203252
+environment,environment__Aotizhongxin,ug/m^3,TSF_v25_LODO,39.639658536,0.62934325549,target excluded,0.62450396825
+environment,environment__Changping,ug/m^3,TSF_v25_LODO,37.404803759,0.63461262592,target excluded,0.60615079365
+environment,environment__Dongsi,ug/m^3,TSF_v25_LODO,48.037942495,0.72657507458,target excluded,0.58032128514
+environment,environment__Gucheng,ug/m^3,TSF_v25_LODO,47.119678125,0.77125799672,target excluded,0.57981927711
+environment,environment__Nongzhanguan,ug/m^3,TSF_v25_LODO,44.29523272,0.66188139503,target excluded,0.56425702811
+environment,environment__Wanliu,ug/m^3,TSF_v25_LODO,38.881513795,0.60367654578,target excluded,0.57781124498
+environment,environment__Aotizhongxin,ug/m^3,Small_v25_LODO,44.211915397,0.70193517793,target excluded,0.63839285714
+environment,environment__Changping,ug/m^3,Small_v25_LODO,42.488653035,0.72086558315,target excluded,0.60763888889
+environment,environment__Dongsi,ug/m^3,Small_v25_LODO,55.516295174,0.83968534479,target excluded,0.57128514056
+environment,environment__Gucheng,ug/m^3,Small_v25_LODO,52.339532973,0.85669692486,target excluded,0.60542168675
+environment,environment__Nongzhanguan,ug/m^3,Small_v25_LODO,49.49715386,0.73961108759,target excluded,0.57781124498
+environment,environment__Wanliu,ug/m^3,Small_v25_LODO,43.43164155,0.67432208238,target excluded,0.62399598394
+finance,finance__EUR_AUD,AUD/EUR,TSF_v25_LODO,0.01969510711,1.0124514808,target excluded,0.8303030303
+finance,finance__EUR_CAD,CAD/EUR,TSF_v25_LODO,0.013861261932,0.79593575656,target excluded,0.82045454545
+finance,finance__EUR_CHF,CHF/EUR,TSF_v25_LODO,0.0083295604483,1.0537604034,target excluded,0.7696969697
+finance,finance__EUR_GBP,GBP/EUR,TSF_v25_LODO,0.0065060016994,1.0252850766,target excluded,0.87575757576
+finance,finance__EUR_JPY,JPY/EUR,TSF_v25_LODO,1.9384602747,1.1653191059,target excluded,0.77878787879
+finance,finance__EUR_SEK,SEK/EUR,TSF_v25_LODO,0.13032994148,2.0562865378,target excluded,0.71515151515
+finance,finance__EUR_USD,USD/EUR,TSF_v25_LODO,0.014170674643,1.012130111,target excluded,0.76666666667
+finance,finance__EUR_AUD,AUD/EUR,Small_v25_LODO,0.020983786183,1.0786976316,target excluded,0.68484848485
+finance,finance__EUR_CAD,CAD/EUR,Small_v25_LODO,0.016398598167,0.94163364799,target excluded,0.66666666667
+finance,finance__EUR_CHF,CHF/EUR,Small_v25_LODO,0.0090132468395,1.1402525601,target excluded,0.69393939394
+finance,finance__EUR_GBP,GBP/EUR,Small_v25_LODO,0.0075423679486,1.1886067138,target excluded,0.77196969697
+finance,finance__EUR_JPY,JPY/EUR,Small_v25_LODO,2.2105762979,1.3289035781,target excluded,0.66363636364
+finance,finance__EUR_SEK,SEK/EUR,Small_v25_LODO,0.15104974031,2.3831940995,target excluded,0.58863636364
+finance,finance__EUR_USD,USD/EUR,Small_v25_LODO,0.015129837128,1.0806375925,target excluded,0.65757575758
+industrial,industrial__Motor_current,A,TSF_v25_LODO,1.2626867252,0.77947486656,target excluded,0.869
+industrial,industrial__Oil_temperature,degC,TSF_v25_LODO,2.2895466607,0.68625402684,target excluded,0.89033333333
+industrial,industrial__TP2,bar,TSF_v25_LODO,1.231548452,1.0138245902,target excluded,0.85
+industrial,industrial__TP3,bar,TSF_v25_LODO,0.34027011876,0.64922826304,target excluded,0.90633333333
+industrial,industrial__Motor_current,A,Small_v25_LODO,1.3183992133,0.81386699517,target excluded,0.86733333333
+industrial,industrial__Oil_temperature,degC,Small_v25_LODO,2.3705246007,0.71052583504,target excluded,0.851
+industrial,industrial__TP2,bar,Small_v25_LODO,1.261933192,1.0388376512,target excluded,0.83033333333
+industrial,industrial__TP3,bar,Small_v25_LODO,0.35953679714,0.68598868206,target excluded,0.85966666667
+mobility,mobility__capital_bikeshare_total,rentals/hour,TSF_v25_LODO,109.82927373,2.1486579411,target excluded,0.72824754902
+mobility,mobility__capital_bikeshare_total,rentals/hour,Small_v25_LODO,119.66223308,2.3410262002,target excluded,0.80361519608
+retail,retail__20675,gross recorded units/day,TSF_v25_LODO,6.340277791,0.51461447541,target excluded,0.84027777778
+retail,retail__21465,gross recorded units/day,TSF_v25_LODO,0.65972222802,0.23929804263,target excluded,0.79166666667
+retail,retail__22066,gross recorded units/day,TSF_v25_LODO,7.0416667196,1.2874158346,target excluded,0.72916666667
+retail,retail__22098,gross recorded units/day,TSF_v25_LODO,11.513888899,2.906574464,target excluded,0.76388888889
+retail,retail__22277,gross recorded units/day,TSF_v25_LODO,1.5416666683,0.32674668263,target excluded,0.79861111111
+retail,retail__22451,gross recorded units/day,TSF_v25_LODO,0,0,target excluded,1
+retail,retail__22594,gross recorded units/day,TSF_v25_LODO,11.39583328,1.4254635962,target excluded,0.64583333333
+retail,retail__37447,gross recorded units/day,TSF_v25_LODO,1.798611126,0.2245937315,target excluded,0.75694444444
+retail,retail__72741,gross recorded units/day,TSF_v25_LODO,18.083333333,0.43160589877,target excluded,0.89583333333
+retail,retail__84685,gross recorded units/day,TSF_v25_LODO,1.2417634328e-09,6.3401743679e-10,target excluded,0.83333333333
+retail,retail__85049G,gross recorded units/day,TSF_v25_LODO,4.8615389698,0.56100640965,target excluded,0.875
+retail,retail__85067,gross recorded units/day,TSF_v25_LODO,0,0,target excluded,1
+retail,retail__20675,gross recorded units/day,Small_v25_LODO,6.340277791,0.51461447541,target excluded,0.85416666667
+retail,retail__21465,gross recorded units/day,Small_v25_LODO,0.65972222802,0.23929804263,target excluded,0.79166666667
+retail,retail__22066,gross recorded units/day,Small_v25_LODO,7.0416667196,1.2874158346,target excluded,0.74305555556
+retail,retail__22098,gross recorded units/day,Small_v25_LODO,11.513888899,2.906574464,target excluded,0.77777777778
+retail,retail__22277,gross recorded units/day,Small_v25_LODO,1.5416666683,0.32674668263,target excluded,0.84027777778
+retail,retail__22451,gross recorded units/day,Small_v25_LODO,0,0,target excluded,1
+retail,retail__22594,gross recorded units/day,Small_v25_LODO,11.207973742,1.4019649255,target excluded,0.72916666667
+retail,retail__37447,gross recorded units/day,Small_v25_LODO,1.798611126,0.2245937315,target excluded,0.75694444444
+retail,retail__72741,gross recorded units/day,Small_v25_LODO,18.083333333,0.43160589877,target excluded,0.88888888889
+retail,retail__84685,gross recorded units/day,Small_v25_LODO,1.2417634328e-09,6.3401743679e-10,target excluded,0.83333333333
+retail,retail__85049G,gross recorded units/day,Small_v25_LODO,4.8611111111,0.56095703609,target excluded,0.90972222222
+retail,retail__85067,gross recorded units/day,Small_v25_LODO,0,0,target excluded,1

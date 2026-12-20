@@ -1,0 +1,9 @@
+level,model,comparator,n,win,tie,loss
+task,TSF 512,Small 512,7,3,0,4
+task,TSF 512,Chronos-2 512,7,5,0,2
+task,TSF 512,Moirai-2 512,7,3,0,4
+task,TSF 512,TimesFM-2.5 512,7,5,0,2
+series,TSF 512,Small 512,262,108,0,154
+series,TSF 512,Chronos-2 512,262,123,0,139
+series,TSF 512,Moirai-2 512,262,114,0,148
+series,TSF 512,TimesFM-2.5 512,262,141,0,121

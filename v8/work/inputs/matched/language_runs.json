@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Time-LLM",
+    "seed": 11,
+    "h": 3,
+    "steps": 2600,
+    "executed": 4200,
+    "sha": "276f3803ab48ded7dac0a79d3da8d1f7a821c987f10d76ab295b4b53fd813eb2",
+    "n": 384,
+    "trainable": 140885995,
+    "training_origins": 15792,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "selection": "06a6df98e50394705a57a01866abec84bf3537c770800cd01c9db6a6fd43e52f",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.49550654846930886
+      },
+      {
+        "step": 400,
+        "score": 0.4722619615779271
+      },
+      {
+        "step": 600,
+        "score": 0.4425405479037976
+      },
+      {
+        "step": 800,
+        "score": 0.4727970950642553
+      },
+      {
+        "step": 1000,
+        "score": 0.43429967391307783
+      },
+      {
+        "step": 1200,
+        "score": 0.46111549484293063
+      },
+      {
+        "step": 1400,
+        "score": 0.43011326430289015
+      },
+      {
+        "step": 1600,
+        "score": 0.4047006455853806
+      },
+      {
+        "step": 1800,
+        "score": 0.42907592264558025
+      },
+      {
+        "step": 2000,
+        "score": 0.48447543331170206
+      },
+      {
+        "step": 2200,
+        "score": 0.43600410085833463
+      },
+      {
+        "step": 2400,
+        "score": 0.40294914844690516
+      },
+      {
+        "step": 2600,
+        "score": 0.3959700774465104
+      },
+      {
+        "step": 2800,
+        "score": 0.4256379988355132
+      },
+      {
+        "step": 3000,
+        "score": 0.43449772794717373
+      },
+      {
+        "step": 3200,
+        "score": 0.4303952984380761
+      },
+      {
+        "step": 3400,
+        "score": 0.3968948507178122
+      },
+      {
+        "step": 3600,
+        "score": 0.41463607425457577
+      },
+      {
+        "step": 3800,
+        "score": 0.4108269405577259
+      },
+      {
+        "step": 4000,
+        "score": 0.40365085158588926
+      },
+      {
+        "step": 4200,
+        "score": 0.41922592539773657
+      }
+    ],
+    "sec": 9363.137029354984,
+    "test_scored": false
+  },
+  {
+    "name": "Time-LLM",
+    "seed": 29,
+    "h": 3,
+    "steps": 2000,
+    "executed": 2200,
+    "sha": "18e0b1dce404f1a737119c1d2daab7339c3f839c3ca2c43b6b4100ee8c32fca3",
+    "n": 384,
+    "trainable": 140885995,
+    "training_origins": 15792,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "train_sha": "ec7e08beec99ed6e67e9b70affa6097bc528903dfe1b681d70b7198a209ceb00",
+    "selection": "06a6df98e50394705a57a01866abec84bf3537c770800cd01c9db6a6fd43e52f",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.4438307764211215
+      },
+      {
+        "step": 400,
+        "score": 0.44470524433952563
+      },
+      {
+        "step": 600,
+        "score": 0.4200068709474138
+      },
+      {
+        "step": 800,
+        "score": 0.46069028779388504
+      },
+      {
+        "step": 1000,
+        "score": 0.4326760512257954
+      },
+      {
+        "step": 1200,
+        "score": 0.4259026863011513
+      },
+      {
+        "step": 1400,
+        "score": 0.4258990626094589
+      },
+      {
+        "step": 1600,
+        "score": 0.4357540569612694
+      },
+      {
+        "step": 1800,
+        "score": 0.43611193465940623
+      },
+      {
+        "step": 2000,
+        "score": 0.41499156560320394
+      },
+      {
+        "step": 2200,
+        "score": 0.4243002485895731
+      }
+    ],
+    "sec": 4744.2,
+    "test_scored": false,
+    "stop": "time limit; 11 validation checks",
+    "last_reported_step": 2240
+  },
+  {
+    "name": "Time-LLM",
+    "seed": 47,
+    "h": 3,
+    "steps": 1800,
+    "executed": 2200,
+    "sha": "d53ca7807bcfe1e444e12de6a780150789a023ef42ff03f077b17c7d0e37d1ce",
+    "n": 384,
+    "trainable": 140885995,
+    "training_origins": 15792,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "train_sha": "ec7e08beec99ed6e67e9b70affa6097bc528903dfe1b681d70b7198a209ceb00",
+    "selection": "06a6df98e50394705a57a01866abec84bf3537c770800cd01c9db6a6fd43e52f",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.5104364973798868
+      },
+      {
+        "step": 400,
+        "score": 0.43709595645209404
+      },
+      {
+        "step": 600,
+        "score": 0.4425395119570785
+      },
+      {
+        "step": 800,
+        "score": 0.42502114953879344
+      },
+      {
+        "step": 1000,
+        "score": 0.4452019680061368
+      },
+      {
+        "step": 1200,
+        "score": 0.4220596384230697
+      },
+      {
+        "step": 1400,
+        "score": 0.42660335722465176
+      },
+      {
+        "step": 1600,
+        "score": 0.4477147613922123
+      },
+      {
+        "step": 1800,
+        "score": 0.4103688496646458
+      },
+      {
+        "step": 2000,
+        "score": 0.43248787685002626
+      },
+      {
+        "step": 2200,
+        "score": 0.4184802988483645
+      }
+    ],
+    "sec": 4708.0,
+    "test_scored": false,
+    "stop": "time limit; 11 validation checks",
+    "last_reported_step": 2260
+  },
+  {
+    "name": "Time-LLM",
+    "seed": 11,
+    "h": 24,
+    "steps": 1200,
+    "executed": 2800,
+    "sha": "8153bd1ffe6e96e50180cbb75384da3898f4379d06d2b0277ab69cb2f4f820fe",
+    "n": 368,
+    "trainable": 140918272,
+    "training_origins": 15385,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "selection": "7e332291392b118301691825d0eb2f1ece4343fd99494158d27203eeb73ce762",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.5842211699290996
+      },
+      {
+        "step": 400,
+        "score": 0.5507710550602868
+      },
+      {
+        "step": 600,
+        "score": 0.5602025228598737
+      },
+      {
+        "step": 800,
+        "score": 0.5659669508824576
+      },
+      {
+        "step": 1000,
+        "score": 0.5566064807644402
+      },
+      {
+        "step": 1200,
+        "score": 0.5186077240692516
+      },
+      {
+        "step": 1400,
+        "score": 0.5429347797594982
+      },
+      {
+        "step": 1600,
+        "score": 0.5611617723044718
+      },
+      {
+        "step": 1800,
+        "score": 0.5470860417939357
+      },
+      {
+        "step": 2000,
+        "score": 0.549183349037187
+      },
+      {
+        "step": 2200,
+        "score": 0.5488750663381049
+      },
+      {
+        "step": 2400,
+        "score": 0.5398374599824209
+      },
+      {
+        "step": 2600,
+        "score": 0.5396487022699413
+      },
+      {
+        "step": 2800,
+        "score": 0.5688764048710789
+      }
+    ],
+    "sec": 5965.128432798985,
+    "test_scored": false
+  },
+  {
+    "name": "Time-LLM",
+    "seed": 29,
+    "h": 24,
+    "steps": 1000,
+    "executed": 2200,
+    "sha": "b9988433646b38aff692f3976e17b0db8a925f2f72612bcd9544bc465fa08c72",
+    "n": 368,
+    "trainable": 140918272,
+    "training_origins": 15385,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "train_sha": "ec7e08beec99ed6e67e9b70affa6097bc528903dfe1b681d70b7198a209ceb00",
+    "selection": "7e332291392b118301691825d0eb2f1ece4343fd99494158d27203eeb73ce762",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.5774090629288791
+      },
+      {
+        "step": 400,
+        "score": 0.5768556543337229
+      },
+      {
+        "step": 600,
+        "score": 0.558426564582006
+      },
+      {
+        "step": 800,
+        "score": 0.5566255708102733
+      },
+      {
+        "step": 1000,
+        "score": 0.5279062523578348
+      },
+      {
+        "step": 1200,
+        "score": 0.5399334020771466
+      },
+      {
+        "step": 1400,
+        "score": 0.5397941334661308
+      },
+      {
+        "step": 1600,
+        "score": 0.5375239251371838
+      },
+      {
+        "step": 1800,
+        "score": 0.5531298478939944
+      },
+      {
+        "step": 2000,
+        "score": 0.5485287166941518
+      },
+      {
+        "step": 2200,
+        "score": 0.5490141751691308
+      }
+    ],
+    "sec": 4830.5,
+    "test_scored": false,
+    "stop": "time limit; 11 validation checks",
+    "last_reported_step": 2200
+  },
+  {
+    "name": "Time-LLM",
+    "seed": 47,
+    "h": 24,
+    "steps": 2200,
+    "executed": 2200,
+    "sha": "f43cb3d166f49facc4a22d0b01a199a6f531fef435bfe0a077ec924885428c54",
+    "n": 368,
+    "trainable": 140918272,
+    "training_origins": 15385,
+    "cfg": {
+      "learning_rate": 0.001
+    },
+    "train_sha": "ec7e08beec99ed6e67e9b70affa6097bc528903dfe1b681d70b7198a209ceb00",
+    "selection": "7e332291392b118301691825d0eb2f1ece4343fd99494158d27203eeb73ce762",
+    "implementation": "8b827754f9ba02d6fa43b02ceb49d7cee612e5c3785d131953c1ae0f00f5316b",
+    "trace": [
+      {
+        "step": 200,
+        "score": 0.6007962681372917
+      },
+      {
+        "step": 400,
+        "score": 0.5752435825776772
+      },
+      {
+        "step": 600,
+        "score": 0.5501006445514166
+      },
+      {
+        "step": 800,
+        "score": 0.5630738540277422
+      },
+      {
+        "step": 1000,
+        "score": 0.5783860028997959
+      },
+      {
+        "step": 1200,
+        "score": 0.5712891115354022
+      },
+      {
+        "step": 1400,
+        "score": 0.5632445636192907
+      },
+      {
+        "step": 1600,
+        "score": 0.5432215046494798
+      },
+      {
+        "step": 1800,
+        "score": 0.5437058306823102
+      },
+      {
+        "step": 2000,
+        "score": 0.5427068397742825
+      },
+      {
+        "step": 2200,
+        "score": 0.5283659253344991
+      }
+    ],
+    "sec": 4644.7,
+    "test_scored": false,
+    "stop": "time limit; 11 validation checks",
+    "last_reported_step": 2280
+  }
+]

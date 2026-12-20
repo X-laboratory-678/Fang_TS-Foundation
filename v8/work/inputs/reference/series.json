@@ -1,0 +1,254 @@
+{
+  "electricity__MT_273": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_244": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_159": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_264": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_210": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_198": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_163": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_225": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_304": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_278": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_203": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "electricity__MT_327": {
+    "variable": "electricity consumption",
+    "domain": "electricity",
+    "frequency": "15min",
+    "units": "kW"
+  },
+  "environment__Nongzhanguan": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "environment__Aotizhongxin": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "environment__Gucheng": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "environment__Wanliu": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "environment__Changping": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "environment__Dongsi": {
+    "variable": "PM2.5 concentration",
+    "domain": "environment",
+    "frequency": "1h",
+    "units": "ug/m^3"
+  },
+  "mobility__capital_bikeshare_total": {
+    "variable": "total bike rentals",
+    "domain": "mobility",
+    "frequency": "1h",
+    "units": "rentals/hour"
+  },
+  "retail__72741": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__22066": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__20675": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__85049G": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__37447": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__21465": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__85067": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__84685": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__22451": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__22098": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__22277": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "retail__22594": {
+    "variable": "daily gross recorded product sales",
+    "domain": "retail",
+    "frequency": "1D",
+    "units": "gross recorded units/day"
+  },
+  "industrial__TP3": {
+    "variable": "TP3",
+    "domain": "industrial",
+    "frequency": "5min",
+    "units": "bar"
+  },
+  "industrial__Oil_temperature": {
+    "variable": "Oil_temperature",
+    "domain": "industrial",
+    "frequency": "5min",
+    "units": "degC"
+  },
+  "industrial__TP2": {
+    "variable": "TP2",
+    "domain": "industrial",
+    "frequency": "5min",
+    "units": "bar"
+  },
+  "industrial__Motor_current": {
+    "variable": "Motor_current",
+    "domain": "industrial",
+    "frequency": "5min",
+    "units": "A"
+  },
+  "finance__EUR_CHF": {
+    "variable": "CHF per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_CAD": {
+    "variable": "CAD per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_SEK": {
+    "variable": "SEK per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_AUD": {
+    "variable": "AUD per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_JPY": {
+    "variable": "JPY per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_USD": {
+    "variable": "USD per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  },
+  "finance__EUR_GBP": {
+    "variable": "GBP per EUR reference rate",
+    "domain": "finance",
+    "frequency": "business_observation",
+    "units": "currency units per EUR"
+  }
+}

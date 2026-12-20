@@ -1,0 +1,1335 @@
+{
+  "version": "v2.5",
+  "horizon": 3,
+  "n_calibrator_params": 20,
+  "runs": {
+    "llama_v25_h3_s11": {
+      "shared": {
+        "macro6": 0.5185613114027127,
+        "macro5_nobike": 0.4901766150136096,
+        "eq42": 0.5187948282253596,
+        "cov80": 0.81,
+        "crossings": 0,
+        "dom_mase": {
+          "electricity": 0.5732236661934419,
+          "environment": 0.24351657279785202,
+          "finance": 0.4607628029410112,
+          "industrial": 0.5645981821509414,
+          "mobility": 0.6604847933482287,
+          "retail": 0.6087818509848014
+        },
+        "dom_mae": {
+          "electricity": 26.089434668442177,
+          "environment": 15.436173526348753,
+          "finance": 0.13596207336108174,
+          "industrial": 0.9348973061460083,
+          "mobility": 33.76087174097697,
+          "retail": 4.9989457676787605
+        }
+      },
+      "arms": {
+        "k50_sft": {
+          "score": {
+            "macro6": 0.5192027077894138,
+            "macro5_nobike": 0.49094629067765083,
+            "eq42": 0.5198943648882758,
+            "cov80": 0.8063333333333333,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5732236661934419,
+              "environment": 0.24351657279785202,
+              "finance": 0.4607628029410112,
+              "industrial": 0.5645981821509414,
+              "mobility": 0.6604847933482287,
+              "retail": 0.6126302293050078
+            },
+            "dom_mae": {
+              "electricity": 26.089434668442177,
+              "environment": 15.436173526348753,
+              "finance": 0.13596207336108174,
+              "industrial": 0.9348973061460083,
+              "mobility": 33.76087174097697,
+              "retail": 5.113096599817802
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5322129064845558,
+              "best_cv": 0.5322129064845558,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.3,
+              "base_cv": 0.1973156062043693,
+              "best_cv": 0.1961819393554252,
+              "rel_gain": 0.005745449489534656,
+              "t_stat": 0.49329876876211165,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.5557296875251015,
+              "best_cv": 0.5364161261213249,
+              "rel_gain": 0.03475351746959575,
+              "t_stat": 0.7817376760168046,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5826423948046312,
+              "best_cv": 0.5715834290114875,
+              "rel_gain": 0.018980709079455045,
+              "t_stat": 1.511619921473803,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.6302105420642153,
+              "best_cv": 0.6285699817327265,
+              "rel_gain": 0.0026031940470486203,
+              "t_stat": 0.2915092055564604,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.48186695184398215,
+              "best_cv": 0.4493852185483634,
+              "rel_gain": 0.06740809505885274,
+              "t_stat": 1.9645862059393657,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k50_igatpa": {
+          "score": {
+            "macro6": 0.519420934355039,
+            "macro5_nobike": 0.4912081625564012,
+            "eq42": 0.5202684675722048,
+            "cov80": 0.8054444444444444,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5732236661934419,
+              "environment": 0.24351657279785202,
+              "finance": 0.4607628029410112,
+              "industrial": 0.5645981821509414,
+              "mobility": 0.6604847933482287,
+              "retail": 0.6139395886987594
+            },
+            "dom_mae": {
+              "electricity": 26.089434668442177,
+              "environment": 15.436173526348753,
+              "finance": 0.13596207336108174,
+              "industrial": 0.9348973061460083,
+              "mobility": 33.76087174097697,
+              "retail": 5.127705445776697
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5322129064845558,
+              "best_cv": 0.5322129064845558,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.3,
+              "base_cv": 0.1973156062043693,
+              "best_cv": 0.196448723962133,
+              "rel_gain": 0.004393379007935277,
+              "t_stat": 0.40900883460037696,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.5557296875251015,
+              "best_cv": 0.5366058070774923,
+              "rel_gain": 0.034412198730602216,
+              "t_stat": 0.7314402830058878,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5826423948046312,
+              "best_cv": 0.5707061440613953,
+              "rel_gain": 0.020486409587888475,
+              "t_stat": 1.4631421085687897,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.6302105420642153,
+              "best_cv": 0.6275278568877604,
+              "rel_gain": 0.0042568078402306815,
+              "t_stat": 0.35611592763023225,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.48186695184398215,
+              "best_cv": 0.4372173885885069,
+              "rel_gain": 0.09265952579775961,
+              "t_stat": 2.122086838020473,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_sft": {
+          "score": {
+            "macro6": 0.517672910304709,
+            "macro5_nobike": 0.48911053369600505,
+            "eq42": 0.5182871704550718,
+            "cov80": 0.8142222222222222,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5732236661934419,
+              "environment": 0.24351657279785202,
+              "finance": 0.4607628029410112,
+              "industrial": 0.5592677755629191,
+              "mobility": 0.6604847933482287,
+              "retail": 0.6087818509848014
+            },
+            "dom_mae": {
+              "electricity": 26.089434668442177,
+              "environment": 15.436173526348753,
+              "finance": 0.13596207336108174,
+              "industrial": 0.9262822681250491,
+              "mobility": 33.76087174097697,
+              "retail": 4.9989457676787605
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5549981127744491,
+              "best_cv": 0.5549981127744491,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.1994825437162128,
+              "best_cv": 0.1994825437162128,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.49285899418416285,
+              "best_cv": 0.49184013292485496,
+              "rel_gain": 0.0020672469637982916,
+              "t_stat": 0.7099831434663393,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.5237579361138051,
+              "best_cv": 0.518637945773445,
+              "rel_gain": 0.009775489758397735,
+              "t_stat": 2.779212558778839,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.3,
+              "base_cv": 0.5395771626919541,
+              "best_cv": 0.5382961040574058,
+              "rel_gain": 0.0023741898714858393,
+              "t_stat": 0.9180920824371761,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.388296845160637,
+              "best_cv": 0.38820885574543745,
+              "rel_gain": 0.00022660347694339634,
+              "t_stat": 0.7554426549931154,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_igatpa": {
+          "score": {
+            "macro6": 0.5176788249253176,
+            "macro5_nobike": 0.4891176312407353,
+            "eq42": 0.5182905502382767,
+            "cov80": 0.8141111111111111,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5732236661934419,
+              "environment": 0.24351657279785202,
+              "finance": 0.4607628029410112,
+              "industrial": 0.5593032632865703,
+              "mobility": 0.6604847933482287,
+              "retail": 0.6087818509848014
+            },
+            "dom_mae": {
+              "electricity": 26.089434668442177,
+              "environment": 15.436173526348753,
+              "finance": 0.13596207336108174,
+              "industrial": 0.9264756276440644,
+              "mobility": 33.76087174097697,
+              "retail": 4.9989457676787605
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5549981127744491,
+              "best_cv": 0.5549981127744491,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.1994825437162128,
+              "best_cv": 0.1994825437162128,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.49285899418416285,
+              "best_cv": 0.491753767775899,
+              "rel_gain": 0.002242479941130677,
+              "t_stat": 0.7176859243119127,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.5237579361138051,
+              "best_cv": 0.5189725931593022,
+              "rel_gain": 0.009136554550388807,
+              "t_stat": 2.3668217720710296,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.5395771626919541,
+              "best_cv": 0.5384650731285984,
+              "rel_gain": 0.0020610389769046404,
+              "t_stat": 1.077655358612105,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.388296845160637,
+              "best_cv": 0.388296845160637,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        }
+      }
+    },
+    "llama_v25_h3_s29": {
+      "shared": {
+        "macro6": 0.5221144443107315,
+        "macro5_nobike": 0.4903615436431462,
+        "eq42": 0.5197930194140132,
+        "cov80": 0.8031111111111111,
+        "crossings": 0,
+        "dom_mase": {
+          "electricity": 0.5762463595077808,
+          "environment": 0.24942056795801607,
+          "finance": 0.4591364169551233,
+          "industrial": 0.559882407290645,
+          "mobility": 0.6808789476486582,
+          "retail": 0.6071219665041657
+        },
+        "dom_mae": {
+          "electricity": 26.315203453539173,
+          "environment": 15.805261636856386,
+          "finance": 0.13532030451748014,
+          "industrial": 0.9301777806119051,
+          "mobility": 34.80332485198974,
+          "retail": 5.016762526177644
+        }
+      },
+      "arms": {
+        "k50_sft": {
+          "score": {
+            "macro6": 0.524573207254972,
+            "macro5_nobike": 0.49331205917623483,
+            "eq42": 0.5222517823582538,
+            "cov80": 0.7978888888888889,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5762463595077808,
+              "environment": 0.24942056795801607,
+              "finance": 0.47388899462056644,
+              "industrial": 0.559882407290645,
+              "mobility": 0.6808789476486582,
+              "retail": 0.6071219665041657
+            },
+            "dom_mae": {
+              "electricity": 26.315203453539173,
+              "environment": 15.805261636856386,
+              "finance": 0.14142279849739217,
+              "industrial": 0.9301777806119051,
+              "mobility": 34.80332485198974,
+              "retail": 5.016762526177644
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.531504093193892,
+              "best_cv": 0.531504093193892,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.18350267031849102,
+              "best_cv": 0.18350267031849102,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": true,
+              "selected_anc": 0.3,
+              "base_cv": 0.4494228534187042,
+              "best_cv": 0.4173397324308284,
+              "rel_gain": 0.07138738215874751,
+              "t_stat": 1.9357288880508772,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.4232901918562213,
+              "best_cv": 0.42160341821760516,
+              "rel_gain": 0.003984910756422818,
+              "t_stat": 1.6935132009295288,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.5387725375563636,
+              "best_cv": 0.5372036549895891,
+              "rel_gain": 0.002911957194199651,
+              "t_stat": 0.18377764442208017,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.32024191889242853,
+              "best_cv": 0.2982205872957458,
+              "rel_gain": 0.06876467538304956,
+              "t_stat": 1.3342057822075155,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k50_igatpa": {
+          "score": {
+            "macro6": 0.5253187270277696,
+            "macro5_nobike": 0.4942066829035919,
+            "eq42": 0.5229973021310513,
+            "cov80": 0.7972222222222223,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5762463595077808,
+              "environment": 0.24942056795801607,
+              "finance": 0.47836211325735195,
+              "industrial": 0.559882407290645,
+              "mobility": 0.6808789476486582,
+              "retail": 0.6071219665041657
+            },
+            "dom_mae": {
+              "electricity": 26.315203453539173,
+              "environment": 15.805261636856386,
+              "finance": 0.14307973865257284,
+              "industrial": 0.9301777806119051,
+              "mobility": 34.80332485198974,
+              "retail": 5.016762526177644
+            }
+          },
+          "n_activated": 1,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.531504093193892,
+              "best_cv": 0.531504093193892,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.18350267031849102,
+              "best_cv": 0.18350267031849102,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": true,
+              "selected_anc": 0.3,
+              "base_cv": 0.4494228534187042,
+              "best_cv": 0.41706397021535113,
+              "rel_gain": 0.07200097404304884,
+              "t_stat": 1.7886661174599847,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.4232901918562213,
+              "best_cv": 0.421881165771661,
+              "rel_gain": 0.0033287473030768596,
+              "t_stat": 1.4423816992001441,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.5387725375563636,
+              "best_cv": 0.5371595478659396,
+              "rel_gain": 0.0029938231405405706,
+              "t_stat": 0.16527412637372377,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.32024191889242853,
+              "best_cv": 0.2982504960272265,
+              "rel_gain": 0.06867128120284943,
+              "t_stat": 1.240762145414638,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_sft": {
+          "score": {
+            "macro6": 0.5215552166629261,
+            "macro5_nobike": 0.48969047046577974,
+            "eq42": 0.519929528574367,
+            "cov80": 0.8014444444444444,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5762463595077808,
+              "environment": 0.24942056795801607,
+              "finance": 0.4591364169551233,
+              "industrial": 0.5541326853685389,
+              "mobility": 0.6808789476486582,
+              "retail": 0.6095163225394395
+            },
+            "dom_mae": {
+              "electricity": 26.315203453539173,
+              "environment": 15.805261636856386,
+              "finance": 0.13532030451748014,
+              "industrial": 0.9194822649636679,
+              "mobility": 34.80332485198974,
+              "retail": 5.059399959536798
+            }
+          },
+          "n_activated": 2,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5545301098650018,
+              "best_cv": 0.5542660973495326,
+              "rel_gain": 0.00047610131672296625,
+              "t_stat": 0.23337659070551145,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.18294949619705417,
+              "best_cv": 0.18294949619705417,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.49510840555523866,
+              "best_cv": 0.4945073769227575,
+              "rel_gain": 0.0012139334047604367,
+              "t_stat": 0.7337746729179169,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.45239867833949826,
+              "best_cv": 0.44152124021260725,
+              "rel_gain": 0.02404392109812519,
+              "t_stat": 6.325093276019063,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.5255408340344127,
+              "best_cv": 0.523490122182201,
+              "rel_gain": 0.003902098028175934,
+              "t_stat": 2.3093166355102674,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.3582014314594654,
+              "best_cv": 0.3548790897006955,
+              "rel_gain": 0.009275065555247238,
+              "t_stat": 2.811214664454153,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_igatpa": {
+          "score": {
+            "macro6": 0.5217105023551456,
+            "macro5_nobike": 0.4898768132964431,
+            "eq42": 0.5200592601578136,
+            "cov80": 0.8002222222222222,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5762463595077808,
+              "environment": 0.24942056795801607,
+              "finance": 0.4591364169551233,
+              "industrial": 0.5548491657854203,
+              "mobility": 0.6808789476486582,
+              "retail": 0.6097315562758752
+            },
+            "dom_mae": {
+              "electricity": 26.315203453539173,
+              "environment": 15.805261636856386,
+              "finance": 0.13532030451748014,
+              "industrial": 0.9206694446832996,
+              "mobility": 34.80332485198974,
+              "retail": 5.063006336622879
+            }
+          },
+          "n_activated": 2,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5545301098650018,
+              "best_cv": 0.5540951421742587,
+              "rel_gain": 0.0007843896715527834,
+              "t_stat": 0.353735812623244,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.18294949619705417,
+              "best_cv": 0.18293503602715552,
+              "rel_gain": 7.903913483899204e-05,
+              "t_stat": 0.13683310874746762,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.49510840555523866,
+              "best_cv": 0.49462299779771063,
+              "rel_gain": 0.0009804070221422997,
+              "t_stat": 0.5572573453328252,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.45239867833949826,
+              "best_cv": 0.4406856614092372,
+              "rel_gain": 0.025890917659735366,
+              "t_stat": 6.2183999654408515,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.5255408340344127,
+              "best_cv": 0.5231855787703381,
+              "rel_gain": 0.004481583754384949,
+              "t_stat": 1.8916399454625636,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.3582014314594654,
+              "best_cv": 0.35520821830560917,
+              "rel_gain": 0.008356228900762982,
+              "t_stat": 2.46800087554105,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        }
+      }
+    },
+    "llama_v25_h3_s47": {
+      "shared": {
+        "macro6": 0.5231115044511436,
+        "macro5_nobike": 0.49052868342336897,
+        "eq42": 0.5196755695935631,
+        "cov80": 0.7993333333333333,
+        "crossings": 0,
+        "dom_mase": {
+          "electricity": 0.5754399630199246,
+          "environment": 0.25024937130376707,
+          "finance": 0.46051810440289004,
+          "industrial": 0.5609107427781812,
+          "mobility": 0.6860256095900168,
+          "retail": 0.6055252356120818
+        },
+        "dom_mae": {
+          "electricity": 26.166074054303348,
+          "environment": 15.859890370179889,
+          "finance": 0.13694387170407404,
+          "industrial": 0.9250495138572649,
+          "mobility": 35.0663979695638,
+          "retail": 4.989609709349054
+        }
+      },
+      "arms": {
+        "k50_sft": {
+          "score": {
+            "macro6": 0.5231115044511436,
+            "macro5_nobike": 0.49052868342336897,
+            "eq42": 0.5196755695935631,
+            "cov80": 0.7993333333333333,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5754399630199246,
+              "environment": 0.25024937130376707,
+              "finance": 0.46051810440289004,
+              "industrial": 0.5609107427781812,
+              "mobility": 0.6860256095900168,
+              "retail": 0.6055252356120818
+            },
+            "dom_mae": {
+              "electricity": 26.166074054303348,
+              "environment": 15.859890370179889,
+              "finance": 0.13694387170407404,
+              "industrial": 0.9250495138572649,
+              "mobility": 35.0663979695638,
+              "retail": 4.989609709349054
+            }
+          },
+          "n_activated": 0,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5211616957825149,
+              "best_cv": 0.5211616957825149,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.1,
+              "base_cv": 0.20166914944354494,
+              "best_cv": 0.19564825056194476,
+              "rel_gain": 0.02985532937592749,
+              "t_stat": 1.49860841262323,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.6557760209748693,
+              "best_cv": 0.6557760209748693,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.6068143943510053,
+              "best_cv": 0.6064607297920367,
+              "rel_gain": 0.0005828216374906821,
+              "t_stat": 0.4944347365270245,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.52947997080705,
+              "best_cv": 0.52947997080705,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.4315663479125429,
+              "best_cv": 0.4314489515519108,
+              "rel_gain": 0.00027202389899006217,
+              "t_stat": 0.5426621428261427,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k50_igatpa": {
+          "score": {
+            "macro6": 0.5231115044511436,
+            "macro5_nobike": 0.49052868342336897,
+            "eq42": 0.5196755695935631,
+            "cov80": 0.7993333333333333,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5754399630199246,
+              "environment": 0.25024937130376707,
+              "finance": 0.46051810440289004,
+              "industrial": 0.5609107427781812,
+              "mobility": 0.6860256095900168,
+              "retail": 0.6055252356120818
+            },
+            "dom_mae": {
+              "electricity": 26.166074054303348,
+              "environment": 15.859890370179889,
+              "finance": 0.13694387170407404,
+              "industrial": 0.9250495138572649,
+              "mobility": 35.0663979695638,
+              "retail": 4.989609709349054
+            }
+          },
+          "n_activated": 0,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.5211616957825149,
+              "best_cv": 0.5211616957825149,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.20166914944354494,
+              "best_cv": 0.19582825039901297,
+              "rel_gain": 0.028962779188827132,
+              "t_stat": 1.237263333890008,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.6557760209748693,
+              "best_cv": 0.6557760209748693,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.6068143943510053,
+              "best_cv": 0.6064491820503843,
+              "rel_gain": 0.0006018517425110182,
+              "t_stat": 0.41988029237922,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.52947997080705,
+              "best_cv": 0.52947997080705,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": false,
+              "selected_anc": null,
+              "base_cv": 0.4315663479125429,
+              "best_cv": 0.4315663479125429,
+              "rel_gain": 0.0,
+              "t_stat": 0.0,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_sft": {
+          "score": {
+            "macro6": 0.5227091961291473,
+            "macro5_nobike": 0.49004591343697346,
+            "eq42": 0.5200778977788536,
+            "cov80": 0.797,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5754399630199246,
+              "environment": 0.25024937130376707,
+              "finance": 0.46051810440289004,
+              "industrial": 0.5551777449074399,
+              "mobility": 0.6860256095900168,
+              "retail": 0.6088443835508457
+            },
+            "dom_mae": {
+              "electricity": 26.166074054303348,
+              "environment": 15.859890370179889,
+              "finance": 0.13694387170407404,
+              "industrial": 0.9160186259373624,
+              "mobility": 35.0663979695638,
+              "retail": 5.058685059162093
+            }
+          },
+          "n_activated": 2,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": 0.3,
+              "base_cv": 0.5622215709433661,
+              "best_cv": 0.5619074916696789,
+              "rel_gain": 0.0005586396714736593,
+              "t_stat": 0.462817460062064,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.18332370239497287,
+              "best_cv": 0.1826343215948595,
+              "rel_gain": 0.0037604564554782755,
+              "t_stat": 1.281349500646602,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5248883933368694,
+              "best_cv": 0.5245210926763915,
+              "rel_gain": 0.000699769065463473,
+              "t_stat": 0.5562921672658961,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.478248992494934,
+              "best_cv": 0.46960454492442333,
+              "rel_gain": 0.018075202888383005,
+              "t_stat": 4.373052503225639,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5698600024473112,
+              "best_cv": 0.5690446868641024,
+              "rel_gain": 0.0014307296172873286,
+              "t_stat": 0.4091100444116006,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.32783251584169054,
+              "best_cv": 0.32232280310340944,
+              "rel_gain": 0.016806486458901863,
+              "t_stat": 2.4856947469367827,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        },
+        "k512_igatpa": {
+          "score": {
+            "macro6": 0.5226254501633261,
+            "macro5_nobike": 0.489945418277988,
+            "eq42": 0.5201103312829107,
+            "cov80": 0.7961111111111111,
+            "crossings": 0,
+            "dom_mase": {
+              "electricity": 0.5754399630199246,
+              "environment": 0.25024937130376707,
+              "finance": 0.46051810440289004,
+              "industrial": 0.5542537553187488,
+              "mobility": 0.6860256095900168,
+              "retail": 0.6092658973446091
+            },
+            "dom_mae": {
+              "electricity": 26.166074054303348,
+              "environment": 15.859890370179889,
+              "finance": 0.13694387170407404,
+              "industrial": 0.9149502984091946,
+              "mobility": 35.0663979695638,
+              "retail": 5.065832873939163
+            }
+          },
+          "n_activated": 2,
+          "domains": {
+            "electricity": {
+              "activated": false,
+              "selected_anc": 1.0,
+              "base_cv": 0.5622215709433661,
+              "best_cv": 0.5618131343402076,
+              "rel_gain": 0.0007264691080300482,
+              "t_stat": 0.6672675591658936,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "environment": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.18332370239497287,
+              "best_cv": 0.18251896557998618,
+              "rel_gain": 0.004389704137945433,
+              "t_stat": 1.2809111082123892,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "finance": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5248883933368694,
+              "best_cv": 0.5243662037448825,
+              "rel_gain": 0.000994858332963314,
+              "t_stat": 0.5344105063551696,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "industrial": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.478248992494934,
+              "best_cv": 0.46858542243870693,
+              "rel_gain": 0.020206148278147085,
+              "t_stat": 4.697839015130204,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "mobility": {
+              "activated": false,
+              "selected_anc": 0.03,
+              "base_cv": 0.5698600024473112,
+              "best_cv": 0.568247797564073,
+              "rel_gain": 0.0028291244802485923,
+              "t_stat": 0.7850733108633886,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            },
+            "retail": {
+              "activated": true,
+              "selected_anc": 0.03,
+              "base_cv": 0.32783251584169054,
+              "best_cv": 0.3222885521528717,
+              "rel_gain": 0.016910963436878805,
+              "t_stat": 2.293694504910317,
+              "n_params": 20,
+              "n_folds": 3,
+              "shared_target_ts": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "ensemble": {
+    "shared": {
+      "macro6": 0.5158111401844013,
+      "macro5_nobike": 0.4879843367838811,
+      "eq42": 0.5170646262851724,
+      "cov80": 0.8098888888888889,
+      "crossings": 0,
+      "dom_mase": {
+        "electricity": 0.5720703221339244,
+        "environment": 0.246411247350414,
+        "finance": 0.4600032989049195,
+        "industrial": 0.5548508852019447,
+        "mobility": 0.6549451571870024,
+        "retail": 0.6065859303282032
+      },
+      "dom_mae": {
+        "electricity": 26.091922052394565,
+        "environment": 15.616200424804079,
+        "finance": 0.13605474067479767,
+        "industrial": 0.9197284530940737,
+        "mobility": 33.477711632198755,
+        "retail": 4.995721036516325
+      }
+    },
+    "k50_sft": {
+      "macro6": 0.5163709728429781,
+      "macro5_nobike": 0.4886561359741731,
+      "eq42": 0.5177283060962403,
+      "cov80": 0.807,
+      "crossings": 0,
+      "dom_mase": {
+        "electricity": 0.5720703221339244,
+        "environment": 0.246411247350414,
+        "finance": 0.4624899787754511,
+        "industrial": 0.5548508852019447,
+        "mobility": 0.6549451571870024,
+        "retail": 0.6074582464091315
+      },
+      "dom_mae": {
+        "electricity": 26.091922052394565,
+        "environment": 15.616200424804079,
+        "finance": 0.13755053819490956,
+        "industrial": 0.9197284530940737,
+        "mobility": 33.477711632198755,
+        "retail": 5.021581350852809
+      }
+    },
+    "k50_igatpa": {
+      "macro6": 0.5165321193818802,
+      "macro5_nobike": 0.48884951182085573,
+      "eq42": 0.5179246681167711,
+      "cov80": 0.8065555555555556,
+      "crossings": 0,
+      "dom_mase": {
+        "electricity": 0.5720703221339244,
+        "environment": 0.246411247350414,
+        "finance": 0.46316104796318397,
+        "industrial": 0.5548508852019447,
+        "mobility": 0.6549451571870024,
+        "retail": 0.6077540564548116
+      },
+      "dom_mae": {
+        "electricity": 26.091922052394565,
+        "environment": 15.616200424804079,
+        "finance": 0.13784619490820946,
+        "industrial": 0.9197284530940737,
+        "mobility": 33.477711632198755,
+        "retail": 5.025315438430961
+      }
+    },
+    "k512_sft": {
+      "macro6": 0.5154605697369862,
+      "macro5_nobike": 0.48756365224698284,
+      "eq42": 0.5172359723270938,
+      "cov80": 0.8103333333333333,
+      "crossings": 0,
+      "dom_mase": {
+        "electricity": 0.5720703221339244,
+        "environment": 0.246411247350414,
+        "finance": 0.4600032989049195,
+        "industrial": 0.550796184455119,
+        "mobility": 0.6549451571870024,
+        "retail": 0.6085372083905373
+      },
+      "dom_mae": {
+        "electricity": 26.091922052394565,
+        "environment": 15.616200424804079,
+        "finance": 0.13605474067479767,
+        "industrial": 0.9124317423733015,
+        "mobility": 33.477711632198755,
+        "retail": 5.0328831967665
+      }
+    },
+    "k512_igatpa": {
+      "macro6": 0.5154957947908606,
+      "macro5_nobike": 0.48760592231163224,
+      "eq42": 0.5172941879136213,
+      "cov80": 0.8101111111111111,
+      "crossings": 0,
+      "dom_mase": {
+        "electricity": 0.5720703221339244,
+        "environment": 0.246411247350414,
+        "finance": 0.4600032989049195,
+        "industrial": 0.5508075781107205,
+        "mobility": 0.6549451571870024,
+        "retail": 0.6087371650581831
+      },
+      "dom_mae": {
+        "electricity": 26.091922052394565,
+        "environment": 15.616200424804079,
+        "finance": 0.13605474067479767,
+        "industrial": 0.9126438578879403,
+        "mobility": 33.477711632198755,
+        "retail": 5.036547457521245
+      }
+    }
+  },
+  "pooling": "arithmetic_mean_float64",
+  "inactive": "stage1_cache"
+}

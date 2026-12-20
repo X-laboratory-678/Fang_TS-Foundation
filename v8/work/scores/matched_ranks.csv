@@ -1,0 +1,211 @@
+h,level,model,comparison,n,win,tie,loss,mean_rank
+3,domain,TSF,three,6,4,0,2,1.5
+3,domain,TSF,all13,6,3,0,3,1.6666666667
+3,domain,TSF Capped,three,6,5,0,1,1.3333333333
+3,domain,TSF Capped,all13,6,4,0,2,1.5
+3,domain,TSF Capped,matched3,6,3,0,3,1.5
+3,domain,TSF Capped,matched5,6,3,0,3,1.6666666667
+3,domain,TSF Capped,expanded_panel,6,3,0,3,2.1666666667
+3,domain,TSF Capped,plus_auxiliaries,6,1,0,5,3
+3,domain,TSF Expanded,three,6,5,0,1,1.3333333333
+3,domain,TSF Expanded,all13,6,5,0,1,1.3333333333
+3,domain,TSF Expanded,matched3,6,3,0,3,1.5
+3,domain,TSF Expanded,matched5,6,3,0,3,1.6666666667
+3,domain,TSF Expanded,expanded_panel,6,3,0,3,2
+3,domain,TSF Expanded,plus_auxiliaries,6,2,0,4,2.5
+3,series,TSF,three,42,24,1,17,1.5476190476
+3,series,TSF,all13,42,18,2,22,2.0238095238
+3,series,TSF Capped,three,42,27,1,14,1.5
+3,series,TSF Capped,all13,42,16,1,25,2.1428571429
+3,series,TSF Capped,matched3,42,21,1,20,1.7619047619
+3,series,TSF Capped,matched5,42,16,1,25,2.2142857143
+3,series,TSF Capped,expanded_panel,42,9,1,32,3.3571428571
+3,series,TSF Capped,plus_auxiliaries,42,2,1,39,4.3333333333
+3,series,TSF Expanded,three,42,29,1,12,1.4047619048
+3,series,TSF Expanded,all13,42,20,1,21,1.9523809524
+3,series,TSF Expanded,matched3,42,23,1,18,1.6666666667
+3,series,TSF Expanded,matched5,42,16,1,25,2.119047619
+3,series,TSF Expanded,expanded_panel,42,9,1,32,3.0714285714
+3,series,TSF Expanded,plus_auxiliaries,42,4,1,37,3.7619047619
+3,unit,TSF,three,14,7,0,7,1.5
+3,unit,TSF,all13,14,6,0,8,1.7857142857
+3,unit,TSF Capped,three,14,10,0,4,1.2857142857
+3,unit,TSF Capped,all13,14,7,0,7,1.7857142857
+3,unit,TSF Capped,matched3,14,5,0,9,1.9285714286
+3,unit,TSF Capped,matched5,14,5,0,9,2.2857142857
+3,unit,TSF Capped,expanded_panel,14,3,0,11,3.0714285714
+3,unit,TSF Capped,plus_auxiliaries,14,0,0,14,3.8571428571
+3,unit,TSF Expanded,three,14,11,0,3,1.2142857143
+3,unit,TSF Expanded,all13,14,9,0,5,1.6428571429
+3,unit,TSF Expanded,matched3,14,6,0,8,1.7857142857
+3,unit,TSF Expanded,matched5,14,6,0,8,2.0714285714
+3,unit,TSF Expanded,expanded_panel,14,4,0,10,2.7142857143
+3,unit,TSF Expanded,plus_auxiliaries,14,2,0,12,3.2142857143
+3,lead,TSF,three,3,3,0,0,1
+3,lead,TSF,all13,3,3,0,0,1
+3,lead,TSF Capped,three,3,3,0,0,1
+3,lead,TSF Capped,all13,3,3,0,0,1
+3,lead,TSF Capped,matched3,3,3,0,0,1
+3,lead,TSF Capped,matched5,3,3,0,0,1
+3,lead,TSF Capped,expanded_panel,3,3,0,0,1
+3,lead,TSF Capped,plus_auxiliaries,3,1,0,2,1.6666666667
+3,lead,TSF Expanded,three,3,3,0,0,1
+3,lead,TSF Expanded,all13,3,3,0,0,1
+3,lead,TSF Expanded,matched3,3,3,0,0,1
+3,lead,TSF Expanded,matched5,3,3,0,0,1
+3,lead,TSF Expanded,expanded_panel,3,3,0,0,1
+3,lead,TSF Expanded,plus_auxiliaries,3,3,0,0,1
+3,domain_lead,TSF,three,18,13,0,5,1.3333333333
+3,domain_lead,TSF,all13,18,10,0,8,1.5555555556
+3,domain_lead,TSF Capped,three,18,15,0,3,1.2222222222
+3,domain_lead,TSF Capped,all13,18,12,0,6,1.3888888889
+3,domain_lead,TSF Capped,matched3,18,9,0,9,1.6111111111
+3,domain_lead,TSF Capped,matched5,18,6,0,12,1.9444444444
+3,domain_lead,TSF Capped,expanded_panel,18,5,0,13,2.3333333333
+3,domain_lead,TSF Capped,plus_auxiliaries,18,3,0,15,3.1666666667
+3,domain_lead,TSF Expanded,three,18,16,0,2,1.1666666667
+3,domain_lead,TSF Expanded,all13,18,15,0,3,1.2222222222
+3,domain_lead,TSF Expanded,matched3,18,11,0,7,1.4444444444
+3,domain_lead,TSF Expanded,matched5,18,8,0,10,1.7777777778
+3,domain_lead,TSF Expanded,expanded_panel,18,7,0,11,2
+3,domain_lead,TSF Expanded,plus_auxiliaries,18,5,0,13,2.6111111111
+24,domain,TSF,three,6,4,0,2,1.6666666667
+24,domain,TSF,all13,6,4,0,2,2
+24,domain,TSF Capped,three,6,6,0,0,1
+24,domain,TSF Capped,all13,6,6,0,0,1
+24,domain,TSF Capped,matched3,6,3,0,3,1.5
+24,domain,TSF Capped,matched5,6,3,0,3,1.6666666667
+24,domain,TSF Capped,expanded_panel,6,3,0,3,1.6666666667
+24,domain,TSF Capped,plus_auxiliaries,6,3,0,3,2.5
+24,domain,TSF Expanded,three,6,6,0,0,1
+24,domain,TSF Expanded,all13,6,6,0,0,1
+24,domain,TSF Expanded,matched3,6,3,0,3,1.6666666667
+24,domain,TSF Expanded,matched5,6,3,0,3,2
+24,domain,TSF Expanded,expanded_panel,6,3,0,3,2
+24,domain,TSF Expanded,plus_auxiliaries,6,2,0,4,2.6666666667
+24,series,TSF,three,42,23,1,18,1.7619047619
+24,series,TSF,all13,42,15,2,25,2.3571428571
+24,series,TSF Capped,three,42,31,1,10,1.3571428571
+24,series,TSF Capped,all13,42,22,2,18,1.7142857143
+24,series,TSF Capped,matched3,42,19,1,22,1.880952381
+24,series,TSF Capped,matched5,42,14,2,26,2.3333333333
+24,series,TSF Capped,expanded_panel,42,12,2,28,3.0476190476
+24,series,TSF Capped,plus_auxiliaries,42,11,2,29,4
+24,series,TSF Expanded,three,42,33,1,8,1.2380952381
+24,series,TSF Expanded,all13,42,24,2,16,1.5
+24,series,TSF Expanded,matched3,42,22,1,19,1.8571428571
+24,series,TSF Expanded,matched5,42,14,2,26,2.3333333333
+24,series,TSF Expanded,expanded_panel,42,12,2,28,2.8333333333
+24,series,TSF Expanded,plus_auxiliaries,42,10,2,30,3.6428571429
+24,unit,TSF,three,14,9,0,5,1.7142857143
+24,unit,TSF,all13,14,7,0,7,2.2857142857
+24,unit,TSF Capped,three,14,13,0,1,1.1428571429
+24,unit,TSF Capped,all13,14,10,0,4,1.5
+24,unit,TSF Capped,matched3,14,9,0,5,1.6428571429
+24,unit,TSF Capped,matched5,14,8,0,6,2.0714285714
+24,unit,TSF Capped,expanded_panel,14,6,0,8,2.5714285714
+24,unit,TSF Capped,plus_auxiliaries,14,5,0,9,3.1428571429
+24,unit,TSF Expanded,three,14,13,0,1,1.1428571429
+24,unit,TSF Expanded,all13,14,10,0,4,1.5
+24,unit,TSF Expanded,matched3,14,8,0,6,1.7857142857
+24,unit,TSF Expanded,matched5,14,7,0,7,2.2857142857
+24,unit,TSF Expanded,expanded_panel,14,5,0,9,2.7857142857
+24,unit,TSF Expanded,plus_auxiliaries,14,5,0,9,3.2142857143
+24,lead,TSF,three,24,22,0,2,1.0833333333
+24,lead,TSF,all13,24,22,0,2,1.0833333333
+24,lead,TSF Capped,three,24,24,0,0,1
+24,lead,TSF Capped,all13,24,24,0,0,1
+24,lead,TSF Capped,matched3,24,21,0,3,1.1666666667
+24,lead,TSF Capped,matched5,24,21,0,3,1.2083333333
+24,lead,TSF Capped,expanded_panel,24,21,0,3,1.2083333333
+24,lead,TSF Capped,plus_auxiliaries,24,18,0,6,1.4166666667
+24,lead,TSF Expanded,three,24,24,0,0,1
+24,lead,TSF Expanded,all13,24,24,0,0,1
+24,lead,TSF Expanded,matched3,24,22,0,2,1.0833333333
+24,lead,TSF Expanded,matched5,24,22,0,2,1.125
+24,lead,TSF Expanded,expanded_panel,24,22,0,2,1.125
+24,lead,TSF Expanded,plus_auxiliaries,24,20,0,4,1.25
+24,domain_lead,TSF,three,144,77,0,67,1.7916666667
+24,domain_lead,TSF,all13,144,64,0,80,2.2986111111
+24,domain_lead,TSF Capped,three,144,109,0,35,1.3055555556
+24,domain_lead,TSF Capped,all13,144,90,0,54,1.4861111111
+24,domain_lead,TSF Capped,matched3,144,77,0,67,1.7013888889
+24,domain_lead,TSF Capped,matched5,144,67,0,77,1.9930555556
+24,domain_lead,TSF Capped,expanded_panel,144,51,0,93,2.4791666667
+24,domain_lead,TSF Capped,plus_auxiliaries,144,31,0,113,3.4375
+24,domain_lead,TSF Expanded,three,144,117,0,27,1.2430555556
+24,domain_lead,TSF Expanded,all13,144,99,0,45,1.4305555556
+24,domain_lead,TSF Expanded,matched3,144,75,0,69,1.7777777778
+24,domain_lead,TSF Expanded,matched5,144,59,0,85,2.2152777778
+24,domain_lead,TSF Expanded,expanded_panel,144,46,0,98,2.6458333333
+24,domain_lead,TSF Expanded,plus_auxiliaries,144,28,0,116,3.4722222222
+0,domain,TSF,all13,12,7,0,5,1.8333333333
+0,domain,TSF,three,12,8,0,4,1.5833333333
+0,domain,TSF Capped,all13,12,10,0,2,1.25
+0,domain,TSF Capped,expanded_panel,12,6,0,6,1.9166666667
+0,domain,TSF Capped,matched3,12,6,0,6,1.5
+0,domain,TSF Capped,matched5,12,6,0,6,1.6666666667
+0,domain,TSF Capped,plus_auxiliaries,12,4,0,8,2.75
+0,domain,TSF Capped,three,12,11,0,1,1.1666666667
+0,domain,TSF Expanded,all13,12,11,0,1,1.1666666667
+0,domain,TSF Expanded,expanded_panel,12,6,0,6,2
+0,domain,TSF Expanded,matched3,12,6,0,6,1.5833333333
+0,domain,TSF Expanded,matched5,12,6,0,6,1.8333333333
+0,domain,TSF Expanded,plus_auxiliaries,12,4,0,8,2.5833333333
+0,domain,TSF Expanded,three,12,11,0,1,1.1666666667
+0,domain_lead,TSF,all13,162,74,0,88,2.2160493827
+0,domain_lead,TSF,three,162,90,0,72,1.7407407407
+0,domain_lead,TSF Capped,all13,162,102,0,60,1.475308642
+0,domain_lead,TSF Capped,expanded_panel,162,56,0,106,2.462962963
+0,domain_lead,TSF Capped,matched3,162,86,0,76,1.6913580247
+0,domain_lead,TSF Capped,matched5,162,73,0,89,1.987654321
+0,domain_lead,TSF Capped,plus_auxiliaries,162,34,0,128,3.4074074074
+0,domain_lead,TSF Capped,three,162,124,0,38,1.2962962963
+0,domain_lead,TSF Expanded,all13,162,114,0,48,1.4074074074
+0,domain_lead,TSF Expanded,expanded_panel,162,53,0,109,2.5740740741
+0,domain_lead,TSF Expanded,matched3,162,86,0,76,1.7407407407
+0,domain_lead,TSF Expanded,matched5,162,67,0,95,2.1666666667
+0,domain_lead,TSF Expanded,plus_auxiliaries,162,33,0,129,3.3765432099
+0,domain_lead,TSF Expanded,three,162,133,0,29,1.2345679012
+0,lead,TSF,all13,27,25,0,2,1.0740740741
+0,lead,TSF,three,27,25,0,2,1.0740740741
+0,lead,TSF Capped,all13,27,27,0,0,1
+0,lead,TSF Capped,expanded_panel,27,24,0,3,1.1851851852
+0,lead,TSF Capped,matched3,27,24,0,3,1.1481481481
+0,lead,TSF Capped,matched5,27,24,0,3,1.1851851852
+0,lead,TSF Capped,plus_auxiliaries,27,19,0,8,1.4444444444
+0,lead,TSF Capped,three,27,27,0,0,1
+0,lead,TSF Expanded,all13,27,27,0,0,1
+0,lead,TSF Expanded,expanded_panel,27,25,0,2,1.1111111111
+0,lead,TSF Expanded,matched3,27,25,0,2,1.0740740741
+0,lead,TSF Expanded,matched5,27,25,0,2,1.1111111111
+0,lead,TSF Expanded,plus_auxiliaries,27,23,0,4,1.2222222222
+0,lead,TSF Expanded,three,27,27,0,0,1
+0,series,TSF,all13,84,33,4,47,2.1904761905
+0,series,TSF,three,84,47,2,35,1.6547619048
+0,series,TSF Capped,all13,84,38,3,43,1.9285714286
+0,series,TSF Capped,expanded_panel,84,21,3,60,3.2023809524
+0,series,TSF Capped,matched3,84,40,2,42,1.8214285714
+0,series,TSF Capped,matched5,84,30,3,51,2.2738095238
+0,series,TSF Capped,plus_auxiliaries,84,13,3,68,4.1666666667
+0,series,TSF Capped,three,84,58,2,24,1.4285714286
+0,series,TSF Expanded,all13,84,44,3,37,1.7261904762
+0,series,TSF Expanded,expanded_panel,84,21,3,60,2.9523809524
+0,series,TSF Expanded,matched3,84,45,2,37,1.7619047619
+0,series,TSF Expanded,matched5,84,30,3,51,2.2261904762
+0,series,TSF Expanded,plus_auxiliaries,84,14,3,67,3.7023809524
+0,series,TSF Expanded,three,84,62,2,20,1.3214285714
+0,unit,TSF,all13,28,13,0,15,2.0357142857
+0,unit,TSF,three,28,16,0,12,1.6071428571
+0,unit,TSF Capped,all13,28,17,0,11,1.6428571429
+0,unit,TSF Capped,expanded_panel,28,9,0,19,2.8214285714
+0,unit,TSF Capped,matched3,28,14,0,14,1.7857142857
+0,unit,TSF Capped,matched5,28,13,0,15,2.1785714286
+0,unit,TSF Capped,plus_auxiliaries,28,5,0,23,3.5
+0,unit,TSF Capped,three,28,23,0,5,1.2142857143
+0,unit,TSF Expanded,all13,28,19,0,9,1.5714285714
+0,unit,TSF Expanded,expanded_panel,28,9,0,19,2.75
+0,unit,TSF Expanded,matched3,28,14,0,14,1.7857142857
+0,unit,TSF Expanded,matched5,28,13,0,15,2.1785714286
+0,unit,TSF Expanded,plus_auxiliaries,28,7,0,21,3.2142857143
+0,unit,TSF Expanded,three,28,24,0,4,1.1785714286

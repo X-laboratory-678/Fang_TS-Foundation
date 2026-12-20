@@ -1,0 +1,425 @@
+cohort,level,model,comparator,n,win,tie,loss
+external,task,TSF,Small,7,5,0,2
+external,task,TSF,Chronos-2,7,2,0,5
+external,task,TSF,Moirai-2,7,3,0,4
+external,task,TSF,TimesFM-2.5,7,5,0,2
+external,task,TSF,Time-LLM,7,6,0,1
+external,task,TSF,LightGBM,7,7,0,0
+external,task,TSF,LSTM,7,7,0,0
+external,task,TSF,Transformer,7,7,0,0
+external,task,TSF,Ridge,7,7,0,0
+external,task,TSF,DLinear,7,7,0,0
+external,task,TSF,PatchTST,7,6,0,1
+external,task,TSF,Persistence,7,6,0,1
+external,task,TSF,Seasonal,7,7,0,0
+external,task,TSF,TSF History,7,2,0,5
+external,task,TSF,Small History,7,4,0,3
+external,task,TSF,Chronos-2 History,7,1,0,6
+external,task,TSF,Moirai-2 History,7,2,0,5
+external,task,TSF,TimesFM-2.5 History,7,1,0,6
+external,task,TSF,Prefix only,7,0,0,7
+external,task,TSF,TSF Prefix,7,0,0,7
+external,task,TSF,Small Prefix,7,0,0,7
+external,task,TSF,Chronos-2 Prefix,7,0,0,7
+external,task,TSF,Moirai-2 Prefix,7,1,0,6
+external,task,TSF,TimesFM-2.5 Prefix,7,1,0,6
+external,task,TSF,TSF seed 11,7,1,0,6
+external,task,TSF,TSF seed 29,7,0,0,7
+external,task,TSF,TSF seed 47,7,0,0,7
+external,task,TSF,TSF 512,7,0,0,7
+external,task,TSF,Small seed 11,7,0,0,7
+external,task,TSF,Small seed 29,7,0,0,7
+external,task,TSF,Small seed 47,7,0,0,7
+external,task,TSF,Small 512,7,0,0,7
+external,task,TSF,Chronos-2 seed 11,7,2,0,5
+external,task,TSF,Chronos-2 seed 29,7,2,0,5
+external,task,TSF,Chronos-2 seed 47,7,2,0,5
+external,task,TSF,Chronos-2 512,7,2,0,5
+external,task,TSF,Moirai-2 seed 11,7,1,0,6
+external,task,TSF,Moirai-2 seed 29,7,1,0,6
+external,task,TSF,Moirai-2 seed 47,7,1,0,6
+external,task,TSF,Moirai-2 512,7,1,0,6
+external,task,TSF,TimesFM-2.5 seed 11,7,2,0,5
+external,task,TSF,TimesFM-2.5 seed 29,7,3,0,4
+external,task,TSF,TimesFM-2.5 seed 47,7,3,0,4
+external,task,TSF,TimesFM-2.5 512,7,3,0,4
+external,task,TSF History,TSF,7,5,0,2
+external,task,TSF History,Small,7,5,0,2
+external,task,TSF History,Chronos-2,7,3,0,4
+external,task,TSF History,Moirai-2,7,3,0,4
+external,task,TSF History,TimesFM-2.5,7,5,0,2
+external,task,TSF History,Time-LLM,7,6,0,1
+external,task,TSF History,LightGBM,7,7,0,0
+external,task,TSF History,LSTM,7,7,0,0
+external,task,TSF History,Transformer,7,7,0,0
+external,task,TSF History,Ridge,7,7,0,0
+external,task,TSF History,DLinear,7,7,0,0
+external,task,TSF History,PatchTST,7,6,0,1
+external,task,TSF History,Persistence,7,6,0,1
+external,task,TSF History,Seasonal,7,7,0,0
+external,task,TSF History,Small History,7,4,0,3
+external,task,TSF History,Chronos-2 History,7,2,0,5
+external,task,TSF History,Moirai-2 History,7,2,0,5
+external,task,TSF History,TimesFM-2.5 History,7,3,0,4
+external,task,TSF History,Prefix only,7,0,0,7
+external,task,TSF History,TSF Prefix,7,0,0,7
+external,task,TSF History,Small Prefix,7,1,0,6
+external,task,TSF History,Chronos-2 Prefix,7,0,0,7
+external,task,TSF History,Moirai-2 Prefix,7,1,0,6
+external,task,TSF History,TimesFM-2.5 Prefix,7,1,0,6
+external,task,TSF History,TSF seed 11,7,0,0,7
+external,task,TSF History,TSF seed 29,7,1,0,6
+external,task,TSF History,TSF seed 47,7,0,0,7
+external,task,TSF History,TSF 512,7,0,0,7
+external,task,TSF History,Small seed 11,7,0,0,7
+external,task,TSF History,Small seed 29,7,0,0,7
+external,task,TSF History,Small seed 47,7,0,0,7
+external,task,TSF History,Small 512,7,0,0,7
+external,task,TSF History,Chronos-2 seed 11,7,1,0,6
+external,task,TSF History,Chronos-2 seed 29,7,1,0,6
+external,task,TSF History,Chronos-2 seed 47,7,1,0,6
+external,task,TSF History,Chronos-2 512,7,1,0,6
+external,task,TSF History,Moirai-2 seed 11,7,1,0,6
+external,task,TSF History,Moirai-2 seed 29,7,1,0,6
+external,task,TSF History,Moirai-2 seed 47,7,1,0,6
+external,task,TSF History,Moirai-2 512,7,1,0,6
+external,task,TSF History,TimesFM-2.5 seed 11,7,1,0,6
+external,task,TSF History,TimesFM-2.5 seed 29,7,1,0,6
+external,task,TSF History,TimesFM-2.5 seed 47,7,1,0,6
+external,task,TSF History,TimesFM-2.5 512,7,1,0,6
+external,task,TSF Prefix,TSF,7,7,0,0
+external,task,TSF Prefix,Small,7,7,0,0
+external,task,TSF Prefix,Chronos-2,7,5,0,2
+external,task,TSF Prefix,Moirai-2,7,5,0,2
+external,task,TSF Prefix,TimesFM-2.5,7,6,0,1
+external,task,TSF Prefix,Time-LLM,7,7,0,0
+external,task,TSF Prefix,LightGBM,7,7,0,0
+external,task,TSF Prefix,LSTM,7,7,0,0
+external,task,TSF Prefix,Transformer,7,7,0,0
+external,task,TSF Prefix,Ridge,7,7,0,0
+external,task,TSF Prefix,DLinear,7,7,0,0
+external,task,TSF Prefix,PatchTST,7,7,0,0
+external,task,TSF Prefix,Persistence,7,7,0,0
+external,task,TSF Prefix,Seasonal,7,7,0,0
+external,task,TSF Prefix,TSF History,7,7,0,0
+external,task,TSF Prefix,Small History,7,7,0,0
+external,task,TSF Prefix,Chronos-2 History,7,5,0,2
+external,task,TSF Prefix,Moirai-2 History,7,5,0,2
+external,task,TSF Prefix,TimesFM-2.5 History,7,5,0,2
+external,task,TSF Prefix,Prefix only,7,2,0,5
+external,task,TSF Prefix,Small Prefix,7,4,0,3
+external,task,TSF Prefix,Chronos-2 Prefix,7,1,0,6
+external,task,TSF Prefix,Moirai-2 Prefix,7,3,0,4
+external,task,TSF Prefix,TimesFM-2.5 Prefix,7,4,0,3
+external,task,TSF Prefix,TSF seed 11,7,5,0,2
+external,task,TSF Prefix,TSF seed 29,7,3,0,4
+external,task,TSF Prefix,TSF seed 47,7,3,0,4
+external,task,TSF Prefix,TSF 512,7,2,0,5
+external,task,TSF Prefix,Small seed 11,7,4,0,3
+external,task,TSF Prefix,Small seed 29,7,3,0,4
+external,task,TSF Prefix,Small seed 47,7,3,0,4
+external,task,TSF Prefix,Small 512,7,3,0,4
+external,task,TSF Prefix,Chronos-2 seed 11,7,4,0,3
+external,task,TSF Prefix,Chronos-2 seed 29,7,4,0,3
+external,task,TSF Prefix,Chronos-2 seed 47,7,4,0,3
+external,task,TSF Prefix,Chronos-2 512,7,4,0,3
+external,task,TSF Prefix,Moirai-2 seed 11,7,2,0,5
+external,task,TSF Prefix,Moirai-2 seed 29,7,2,0,5
+external,task,TSF Prefix,Moirai-2 seed 47,7,2,0,5
+external,task,TSF Prefix,Moirai-2 512,7,2,0,5
+external,task,TSF Prefix,TimesFM-2.5 seed 11,7,4,0,3
+external,task,TSF Prefix,TimesFM-2.5 seed 29,7,4,0,3
+external,task,TSF Prefix,TimesFM-2.5 seed 47,7,4,0,3
+external,task,TSF Prefix,TimesFM-2.5 512,7,4,0,3
+external,task,TSF 512,TSF,7,7,0,0
+external,task,TSF 512,Small,7,7,0,0
+external,task,TSF 512,Chronos-2,7,6,0,1
+external,task,TSF 512,Moirai-2,7,6,0,1
+external,task,TSF 512,TimesFM-2.5,7,6,0,1
+external,task,TSF 512,Time-LLM,7,7,0,0
+external,task,TSF 512,LightGBM,7,7,0,0
+external,task,TSF 512,LSTM,7,7,0,0
+external,task,TSF 512,Transformer,7,7,0,0
+external,task,TSF 512,Ridge,7,7,0,0
+external,task,TSF 512,DLinear,7,7,0,0
+external,task,TSF 512,PatchTST,7,7,0,0
+external,task,TSF 512,Persistence,7,7,0,0
+external,task,TSF 512,Seasonal,7,7,0,0
+external,task,TSF 512,TSF History,7,7,0,0
+external,task,TSF 512,Small History,7,6,0,1
+external,task,TSF 512,Chronos-2 History,7,6,0,1
+external,task,TSF 512,Moirai-2 History,7,6,0,1
+external,task,TSF 512,TimesFM-2.5 History,7,6,0,1
+external,task,TSF 512,Prefix only,7,3,0,4
+external,task,TSF 512,TSF Prefix,7,5,0,2
+external,task,TSF 512,Small Prefix,7,4,0,3
+external,task,TSF 512,Chronos-2 Prefix,7,3,0,4
+external,task,TSF 512,Moirai-2 Prefix,7,3,0,4
+external,task,TSF 512,TimesFM-2.5 Prefix,7,4,0,3
+external,task,TSF 512,TSF seed 11,7,6,0,1
+external,task,TSF 512,TSF seed 29,7,7,0,0
+external,task,TSF 512,TSF seed 47,7,6,0,1
+external,task,TSF 512,Small seed 11,7,6,0,1
+external,task,TSF 512,Small seed 29,7,4,0,3
+external,task,TSF 512,Small seed 47,7,5,0,2
+external,task,TSF 512,Small 512,7,3,0,4
+external,task,TSF 512,Chronos-2 seed 11,7,5,0,2
+external,task,TSF 512,Chronos-2 seed 29,7,5,0,2
+external,task,TSF 512,Chronos-2 seed 47,7,5,0,2
+external,task,TSF 512,Chronos-2 512,7,5,0,2
+external,task,TSF 512,Moirai-2 seed 11,7,3,0,4
+external,task,TSF 512,Moirai-2 seed 29,7,3,0,4
+external,task,TSF 512,Moirai-2 seed 47,7,3,0,4
+external,task,TSF 512,Moirai-2 512,7,3,0,4
+external,task,TSF 512,TimesFM-2.5 seed 11,7,5,0,2
+external,task,TSF 512,TimesFM-2.5 seed 29,7,5,0,2
+external,task,TSF 512,TimesFM-2.5 seed 47,7,5,0,2
+external,task,TSF 512,TimesFM-2.5 512,7,5,0,2
+external,series,TSF,Small,262,153,3,106
+external,series,TSF,Chronos-2,262,86,0,176
+external,series,TSF,Moirai-2,262,123,0,139
+external,series,TSF,TimesFM-2.5,262,112,0,150
+external,series,TSF,Time-LLM,262,208,0,54
+external,series,TSF,LightGBM,262,237,0,25
+external,series,TSF,LSTM,262,236,0,26
+external,series,TSF,Transformer,262,233,0,29
+external,series,TSF,Ridge,262,239,0,23
+external,series,TSF,DLinear,262,235,0,27
+external,series,TSF,PatchTST,262,213,0,49
+external,series,TSF,Persistence,262,173,1,88
+external,series,TSF,Seasonal,262,174,0,88
+external,series,TSF,TSF History,262,75,0,187
+external,series,TSF,Small History,262,103,0,159
+external,series,TSF,Chronos-2 History,262,63,0,199
+external,series,TSF,Moirai-2 History,262,89,0,173
+external,series,TSF,TimesFM-2.5 History,262,82,0,180
+external,series,TSF,Prefix only,262,62,0,200
+external,series,TSF,TSF Prefix,262,39,0,223
+external,series,TSF,Small Prefix,262,98,0,164
+external,series,TSF,Chronos-2 Prefix,262,55,0,207
+external,series,TSF,Moirai-2 Prefix,262,91,0,171
+external,series,TSF,TimesFM-2.5 Prefix,262,73,0,189
+external,series,TSF,TSF seed 11,262,99,1,162
+external,series,TSF,TSF seed 29,262,79,0,183
+external,series,TSF,TSF seed 47,262,69,0,193
+external,series,TSF,TSF 512,262,56,0,206
+external,series,TSF,Small seed 11,262,84,0,178
+external,series,TSF,Small seed 29,262,70,1,191
+external,series,TSF,Small seed 47,262,66,1,195
+external,series,TSF,Small 512,262,43,0,219
+external,series,TSF,Chronos-2 seed 11,262,73,0,189
+external,series,TSF,Chronos-2 seed 29,262,73,0,189
+external,series,TSF,Chronos-2 seed 47,262,74,0,188
+external,series,TSF,Chronos-2 512,262,73,0,189
+external,series,TSF,Moirai-2 seed 11,262,77,0,185
+external,series,TSF,Moirai-2 seed 29,262,73,0,189
+external,series,TSF,Moirai-2 seed 47,262,80,0,182
+external,series,TSF,Moirai-2 512,262,76,0,186
+external,series,TSF,TimesFM-2.5 seed 11,262,104,0,158
+external,series,TSF,TimesFM-2.5 seed 29,262,102,0,160
+external,series,TSF,TimesFM-2.5 seed 47,262,105,0,157
+external,series,TSF,TimesFM-2.5 512,262,102,0,160
+external,series,TSF History,TSF,262,187,0,75
+external,series,TSF History,Small,262,170,0,92
+external,series,TSF History,Chronos-2,262,106,24,132
+external,series,TSF History,Moirai-2,262,163,0,99
+external,series,TSF History,TimesFM-2.5,262,132,24,106
+external,series,TSF History,Time-LLM,262,237,0,25
+external,series,TSF History,LightGBM,262,240,0,22
+external,series,TSF History,LSTM,262,246,0,16
+external,series,TSF History,Transformer,262,238,0,24
+external,series,TSF History,Ridge,262,244,0,18
+external,series,TSF History,DLinear,262,239,0,23
+external,series,TSF History,PatchTST,262,237,0,25
+external,series,TSF History,Persistence,262,190,24,48
+external,series,TSF History,Seasonal,262,178,24,60
+external,series,TSF History,Small History,262,126,25,111
+external,series,TSF History,Chronos-2 History,262,74,24,164
+external,series,TSF History,Moirai-2 History,262,108,24,130
+external,series,TSF History,TimesFM-2.5 History,262,86,24,152
+external,series,TSF History,Prefix only,262,84,24,154
+external,series,TSF History,TSF Prefix,262,106,0,156
+external,series,TSF History,Small Prefix,262,130,0,132
+external,series,TSF History,Chronos-2 Prefix,262,66,24,172
+external,series,TSF History,Moirai-2 Prefix,262,131,0,131
+external,series,TSF History,TimesFM-2.5 Prefix,262,83,24,155
+external,series,TSF History,TSF seed 11,262,116,0,146
+external,series,TSF History,TSF seed 29,262,105,0,157
+external,series,TSF History,TSF seed 47,262,110,0,152
+external,series,TSF History,TSF 512,262,106,0,156
+external,series,TSF History,Small seed 11,262,110,0,152
+external,series,TSF History,Small seed 29,262,96,0,166
+external,series,TSF History,Small seed 47,262,113,0,149
+external,series,TSF History,Small 512,262,91,0,171
+external,series,TSF History,Chronos-2 seed 11,262,90,24,148
+external,series,TSF History,Chronos-2 seed 29,262,88,24,150
+external,series,TSF History,Chronos-2 seed 47,262,88,24,150
+external,series,TSF History,Chronos-2 512,262,90,24,148
+external,series,TSF History,Moirai-2 seed 11,262,105,0,157
+external,series,TSF History,Moirai-2 seed 29,262,103,0,159
+external,series,TSF History,Moirai-2 seed 47,262,103,0,159
+external,series,TSF History,Moirai-2 512,262,104,0,158
+external,series,TSF History,TimesFM-2.5 seed 11,262,101,24,137
+external,series,TSF History,TimesFM-2.5 seed 29,262,102,24,136
+external,series,TSF History,TimesFM-2.5 seed 47,262,100,24,138
+external,series,TSF History,TimesFM-2.5 512,262,101,24,137
+external,series,TSF Prefix,TSF,262,223,0,39
+external,series,TSF Prefix,Small,262,208,0,54
+external,series,TSF Prefix,Chronos-2,262,129,0,133
+external,series,TSF Prefix,Moirai-2,262,164,0,98
+external,series,TSF Prefix,TimesFM-2.5,262,145,0,117
+external,series,TSF Prefix,Time-LLM,262,231,0,31
+external,series,TSF Prefix,LightGBM,262,255,0,7
+external,series,TSF Prefix,LSTM,262,254,0,8
+external,series,TSF Prefix,Transformer,262,251,0,11
+external,series,TSF Prefix,Ridge,262,256,0,6
+external,series,TSF Prefix,DLinear,262,256,0,6
+external,series,TSF Prefix,PatchTST,262,230,0,32
+external,series,TSF Prefix,Persistence,262,200,0,62
+external,series,TSF Prefix,Seasonal,262,194,0,68
+external,series,TSF Prefix,TSF History,262,156,0,106
+external,series,TSF Prefix,Small History,262,144,0,118
+external,series,TSF Prefix,Chronos-2 History,262,113,0,149
+external,series,TSF Prefix,Moirai-2 History,262,138,0,124
+external,series,TSF Prefix,TimesFM-2.5 History,262,121,0,141
+external,series,TSF Prefix,Prefix only,262,96,0,166
+external,series,TSF Prefix,Small Prefix,262,149,1,112
+external,series,TSF Prefix,Chronos-2 Prefix,262,84,0,178
+external,series,TSF Prefix,Moirai-2 Prefix,262,126,0,136
+external,series,TSF Prefix,TimesFM-2.5 Prefix,262,103,0,159
+external,series,TSF Prefix,TSF seed 11,262,138,0,124
+external,series,TSF Prefix,TSF seed 29,262,149,0,113
+external,series,TSF Prefix,TSF seed 47,262,145,0,117
+external,series,TSF Prefix,TSF 512,262,127,0,135
+external,series,TSF Prefix,Small seed 11,262,138,0,124
+external,series,TSF Prefix,Small seed 29,262,137,0,125
+external,series,TSF Prefix,Small seed 47,262,143,0,119
+external,series,TSF Prefix,Small 512,262,122,0,140
+external,series,TSF Prefix,Chronos-2 seed 11,262,121,0,141
+external,series,TSF Prefix,Chronos-2 seed 29,262,121,0,141
+external,series,TSF Prefix,Chronos-2 seed 47,262,122,0,140
+external,series,TSF Prefix,Chronos-2 512,262,121,0,141
+external,series,TSF Prefix,Moirai-2 seed 11,262,114,0,148
+external,series,TSF Prefix,Moirai-2 seed 29,262,115,0,147
+external,series,TSF Prefix,Moirai-2 seed 47,262,115,0,147
+external,series,TSF Prefix,Moirai-2 512,262,114,0,148
+external,series,TSF Prefix,TimesFM-2.5 seed 11,262,132,0,130
+external,series,TSF Prefix,TimesFM-2.5 seed 29,262,130,0,132
+external,series,TSF Prefix,TimesFM-2.5 seed 47,262,135,0,127
+external,series,TSF Prefix,TimesFM-2.5 512,262,132,0,130
+external,series,TSF 512,TSF,262,206,0,56
+external,series,TSF 512,Small,262,212,0,50
+external,series,TSF 512,Chronos-2,262,135,0,127
+external,series,TSF 512,Moirai-2,262,168,0,94
+external,series,TSF 512,TimesFM-2.5,262,154,0,108
+external,series,TSF 512,Time-LLM,262,227,0,35
+external,series,TSF 512,LightGBM,262,255,0,7
+external,series,TSF 512,LSTM,262,256,0,6
+external,series,TSF 512,Transformer,262,250,0,12
+external,series,TSF 512,Ridge,262,255,0,7
+external,series,TSF 512,DLinear,262,254,0,8
+external,series,TSF 512,PatchTST,262,225,0,37
+external,series,TSF 512,Persistence,262,193,0,69
+external,series,TSF 512,Seasonal,262,196,0,66
+external,series,TSF 512,TSF History,262,156,0,106
+external,series,TSF 512,Small History,262,151,0,111
+external,series,TSF 512,Chronos-2 History,262,126,0,136
+external,series,TSF 512,Moirai-2 History,262,148,0,114
+external,series,TSF 512,TimesFM-2.5 History,262,133,0,129
+external,series,TSF 512,Prefix only,262,113,0,149
+external,series,TSF 512,TSF Prefix,262,135,0,127
+external,series,TSF 512,Small Prefix,262,161,0,101
+external,series,TSF 512,Chronos-2 Prefix,262,92,0,170
+external,series,TSF 512,Moirai-2 Prefix,262,133,0,129
+external,series,TSF 512,TimesFM-2.5 Prefix,262,128,0,134
+external,series,TSF 512,TSF seed 11,262,159,0,103
+external,series,TSF 512,TSF seed 29,262,176,0,86
+external,series,TSF 512,TSF seed 47,262,160,0,102
+external,series,TSF 512,Small seed 11,262,146,0,116
+external,series,TSF 512,Small seed 29,262,142,0,120
+external,series,TSF 512,Small seed 47,262,146,0,116
+external,series,TSF 512,Small 512,262,108,0,154
+external,series,TSF 512,Chronos-2 seed 11,262,125,0,137
+external,series,TSF 512,Chronos-2 seed 29,262,126,0,136
+external,series,TSF 512,Chronos-2 seed 47,262,125,0,137
+external,series,TSF 512,Chronos-2 512,262,125,0,137
+external,series,TSF 512,Moirai-2 seed 11,262,119,0,143
+external,series,TSF 512,Moirai-2 seed 29,262,118,0,144
+external,series,TSF 512,Moirai-2 seed 47,262,116,0,146
+external,series,TSF 512,Moirai-2 512,262,118,0,144
+external,series,TSF 512,TimesFM-2.5 seed 11,262,144,0,118
+external,series,TSF 512,TimesFM-2.5 seed 29,262,145,0,117
+external,series,TSF 512,TimesFM-2.5 seed 47,262,143,0,119
+external,series,TSF 512,TimesFM-2.5 512,262,143,0,119
+extra,task,TSF,Chronos-2,3,0,0,3
+extra,task,TSF,Moirai-2,3,1,0,2
+extra,task,TSF,TimesFM-2.5,3,1,0,2
+extra,task,TSF,Time-LLM,3,2,0,1
+extra,task,TSF,LightGBM,3,3,0,0
+extra,task,TSF,LSTM,3,3,0,0
+extra,task,TSF,Transformer,3,3,0,0
+extra,task,TSF,Ridge,3,3,0,0
+extra,task,TSF,DLinear,3,2,0,1
+extra,task,TSF,PatchTST,3,2,0,1
+extra,task,TSF,Small,3,2,0,1
+extra,task,TSF,Persistence,3,3,0,0
+extra,task,TSF,Seasonal,3,3,0,0
+extra,task,TSF,TSF History,3,1,0,2
+extra,task,TSF,Small History,3,1,0,2
+extra,task,TSF,Chronos-2 History,3,0,0,3
+extra,task,TSF,Moirai-2 History,3,1,0,2
+extra,task,TSF,TimesFM-2.5 History,3,0,0,3
+extra,task,TSF History,Chronos-2,3,0,0,3
+extra,task,TSF History,Moirai-2,3,2,0,1
+extra,task,TSF History,TimesFM-2.5,3,2,0,1
+extra,task,TSF History,Time-LLM,3,2,0,1
+extra,task,TSF History,LightGBM,3,3,0,0
+extra,task,TSF History,LSTM,3,3,0,0
+extra,task,TSF History,Transformer,3,3,0,0
+extra,task,TSF History,Ridge,3,3,0,0
+extra,task,TSF History,DLinear,3,2,0,1
+extra,task,TSF History,PatchTST,3,2,0,1
+extra,task,TSF History,TSF,3,2,0,1
+extra,task,TSF History,Small,3,1,0,2
+extra,task,TSF History,Persistence,3,3,0,0
+extra,task,TSF History,Seasonal,3,2,0,1
+extra,task,TSF History,Small History,3,2,0,1
+extra,task,TSF History,Chronos-2 History,3,0,0,3
+extra,task,TSF History,Moirai-2 History,3,1,0,2
+extra,task,TSF History,TimesFM-2.5 History,3,0,0,3
+extra,series,TSF,Chronos-2,195,57,0,138
+extra,series,TSF,Moirai-2,195,100,0,95
+extra,series,TSF,TimesFM-2.5,195,78,1,116
+extra,series,TSF,Time-LLM,195,161,0,34
+extra,series,TSF,LightGBM,195,181,0,14
+extra,series,TSF,LSTM,195,184,0,11
+extra,series,TSF,Transformer,195,179,0,16
+extra,series,TSF,Ridge,195,179,0,16
+extra,series,TSF,DLinear,195,179,0,16
+extra,series,TSF,PatchTST,195,155,0,40
+extra,series,TSF,Small,195,124,1,70
+extra,series,TSF,Persistence,195,141,1,53
+extra,series,TSF,Seasonal,195,129,1,65
+extra,series,TSF,TSF History,195,60,1,134
+extra,series,TSF,Small History,195,66,1,128
+extra,series,TSF,Chronos-2 History,195,44,1,150
+extra,series,TSF,Moirai-2 History,195,66,1,128
+extra,series,TSF,TimesFM-2.5 History,195,57,1,137
+extra,series,TSF History,Chronos-2,195,71,16,108
+extra,series,TSF History,Moirai-2,195,131,1,63
+extra,series,TSF History,TimesFM-2.5,195,88,17,90
+extra,series,TSF History,Time-LLM,195,179,0,16
+extra,series,TSF History,LightGBM,195,184,0,11
+extra,series,TSF History,LSTM,195,190,0,5
+extra,series,TSF History,Transformer,195,180,0,15
+extra,series,TSF History,Ridge,195,181,0,14
+extra,series,TSF History,DLinear,195,181,0,14
+extra,series,TSF History,PatchTST,195,175,0,20
+extra,series,TSF History,TSF,195,134,1,60
+extra,series,TSF History,Small,195,133,1,61
+extra,series,TSF History,Persistence,195,150,17,28
+extra,series,TSF History,Seasonal,195,136,17,42
+extra,series,TSF History,Small History,195,90,17,88
+extra,series,TSF History,Chronos-2 History,195,47,17,131
+extra,series,TSF History,Moirai-2 History,195,84,17,94
+extra,series,TSF History,TimesFM-2.5 History,195,65,17,113

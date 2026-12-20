@@ -1,18 +1,27 @@
-"""End-to-end reproducibility regression test invoking scripts/verify_reproducibility.py."""
+"""Test both the current and the historical, separately labelled score checks."""
+from pathlib import Path
 import subprocess
 import sys
-from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_full_reproducibility_suite():
-    res = subprocess.run(
-        [sys.executable, '-I', '-B', str(REPO_ROOT / 'scripts' / 'verify_reproducibility.py')],
-        cwd=str(REPO_ROOT),
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    assert res.returncode == 0, f'Verifier failed:\nSTDOUT:\n{res.stdout}\nSTDERR:\n{res.stderr}'
-    assert 'Verified 12/12 checks' in res.stdout
+def replay(*args):
+    result = subprocess.run([sys.executable, "-I", "-B", "scripts/verify_reproducibility.py", *args],
+                            cwd=ROOT, capture_output=True, text=True, check=False)
+    assert result.returncode == 0, result.stdout + result.stderr
+    return result.stdout
+
+
+def test_primary_evidence(tmp_path):
+    dst = tmp_path / "recomputed"
+    out = replay("--out", str(dst))
+    assert "Primary forecast ensembles" in out
+    assert "PASS." in out
+    for table in ["matched_overall", "matched_ranks", "paired_ablation", "matched_external_tasks",
+                  "replay_units", "matched_language_epochs"]:
+        assert (dst / (table + ".csv")).is_file()
+
+
+def test_historical_package():
+    assert "Verified 12/12 checks" in replay("--legacy")

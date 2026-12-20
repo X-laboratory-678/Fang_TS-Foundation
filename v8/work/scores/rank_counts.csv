@@ -1,0 +1,15 @@
+h,peer,domain_wins,series_wins,window_wins,window_n,direct_domain_wins,direct_series_wins
+3,Chronos-2,4,32,1741,3000,4,32
+3,Moirai-2,5,33,1829,3000,4,32
+3,TimesFM-2.5,6,37,1853,3000,6,36
+3,Time-LLM,6,42,2450,3000,6,42
+3,PatchTST,6,42,2280,3000,6,42
+3,small_ensemble,5,28,1409,3000,4,27
+3,full50,6,31,1458,3000,6,31
+24,Chronos-2,4,24,1082,2093,3,23
+24,Moirai-2,5,35,1177,2093,5,30
+24,TimesFM-2.5,5,36,1312,2093,5,35
+24,Time-LLM,6,42,1631,2093,6,42
+24,PatchTST,6,42,1530,2093,6,42
+24,small_ensemble,5,24,1037,2093,5,21
+24,full50,5,34,1308,2093,5,32

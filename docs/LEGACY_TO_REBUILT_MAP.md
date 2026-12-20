@@ -1,3 +1,5 @@
+> Historical documentation. For the current models and scoring commands, use the [reproduction guide](../v8/README.md).
+
 # Legacy Submission to Rebuilt Study Mapping
 
 This document provides a 1-to-1 audit trail reconciling the earlier submission (`PATTERNS-D-26-00666`) with the rebuilt, cryptographically verified study. Legacy tables whose original checkpoint or preprocessing provenance could not be authenticated are retired and never mixed with rebuilt numbers.
@@ -12,4 +14,4 @@ This document provides a 1-to-1 audit trail reconciling the earlier submission (
 | **Few-shot Ridge pipeline vs. Llama adaptation** | Table S5 mixed Ridge few-shot results with backbone adaptation claims (R1.6, R2.7). | Completely separated: Ridge few-shot excluded from LLM adaptation evidence; all reduced-data adaptation results use real LoRA updates with logged seeds and bootstrap intervals (`results/text_h3_3seed_summary.csv`, `results/flagship_3seed_summary.csv`). |
 | **Auxiliary modules (TADR variance dropout & FOMAML fast inner loop)** | Raw variance penalty saturated; temporary inner-loop update had zero effect on query forecasts (R2.6). | **Retired from main pipeline** and retained strictly as controlled ablations (`archives/TSF_experiments.zip`); superseded by leak-free `IG-ATPA` (`src/tsfoundation/adaptation.py`). |
 | **Narrow 96->3 evaluation scope** | Only 3-step horizon, no GIFT-Eval (R1.4). | Expanded primary benchmark to paired H=3 (3,000 windows) and H=24 (2,093 windows) horizons plus official 7-task GIFT-Eval (1,078 windows; `results/gifteval_7task_overall.csv`). |
-| **Inconsistent Data & Code Availability statements** | Manuscript, submission form, and repository disagreed (R1.7, R2.9). | Reconciled across `README.md`, `docs/MODEL_REGISTRY.md`, `SHA256SUMS`, and offline verifier `scripts/verify_reproducibility.py`. |
+| **Inconsistent Data & Code Availability statements** | Manuscript, submission form, and repository disagreed (R1.7, R2.9). | Reconciled across `README.md`, `docs/MODEL_REGISTRY.md`, `SHA256SUMS`, and offline verifier `scripts/verify_reproducibility.py --legacy`. |

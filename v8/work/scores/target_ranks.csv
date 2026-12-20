@@ -1,0 +1,41 @@
+cohort,level,model,comparison,n,win,tie,loss,mean_rank
+external,task,TSF,all13,7,1,0,6,3.2857142857
+external,task,TSF,three,7,1,0,6,2.5714285714
+external,task,TSF History,all13,7,2,0,5,3.1428571429
+external,task,TSF History,three,7,2,0,5,2.4285714286
+external,task,TSF History,matched4,7,1,0,6,3.4285714286
+external,task,TSF History,matched3,7,1,0,6,3
+external,task,TSF Prefix,all13,7,5,0,2,1.7142857143
+external,task,TSF Prefix,three,7,5,0,2,1.7142857143
+external,task,TSF Prefix,matched4,7,0,0,7,3.2857142857
+external,task,TSF Prefix,matched3,7,0,0,7,2.8571428571
+external,task,TSF 512,all13,7,6,0,1,1.4285714286
+external,task,TSF 512,three,7,6,0,1,1.4285714286
+external,task,TSF 512,matched4,7,2,0,5,2.7142857143
+external,task,TSF 512,matched3,7,3,0,4,2.1428571429
+external,series,TSF,all13,262,39,0,223,4.7404580153
+external,series,TSF,three,262,60,0,202,2.7748091603
+external,series,TSF History,all13,262,32,23,207,3.6335877863
+external,series,TSF History,three,262,66,24,172,2.286259542
+external,series,TSF History,matched4,262,30,24,208,3.1259541985
+external,series,TSF History,matched3,262,45,24,193,2.7022900763
+external,series,TSF Prefix,all13,262,71,0,191,3.4160305344
+external,series,TSF Prefix,three,262,87,0,175,2.3282442748
+external,series,TSF Prefix,matched4,262,35,1,226,3.2328244275
+external,series,TSF Prefix,matched3,262,53,0,209,2.8053435115
+external,series,TSF 512,all13,262,84,0,178,3.3893129771
+external,series,TSF 512,three,262,103,0,159,2.2557251908
+external,series,TSF 512,matched4,262,36,0,226,3.1145038168
+external,series,TSF 512,matched3,262,67,0,195,2.5267175573
+extra,task,TSF,all13,3,0,0,3,4.6666666667
+extra,task,TSF,three,3,0,0,3,3.3333333333
+extra,task,TSF History,all13,3,0,0,3,4.6666666667
+extra,task,TSF History,three,3,0,0,3,2.6666666667
+extra,task,TSF History,matched4,3,0,0,3,4
+extra,task,TSF History,matched3,3,0,0,3,3.6666666667
+extra,series,TSF,all13,195,28,1,166,4.5076923077
+extra,series,TSF,three,195,44,1,150,2.7897435897
+extra,series,TSF History,all13,195,24,17,154,3.4974358974
+extra,series,TSF History,three,195,53,17,125,2.3384615385
+extra,series,TSF History,matched4,195,17,17,161,3.1846153846
+extra,series,TSF History,matched3,195,33,17,145,2.7333333333

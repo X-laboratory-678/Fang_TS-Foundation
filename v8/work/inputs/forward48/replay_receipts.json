@@ -1,0 +1,79 @@
+[
+  {
+    "task": "LOOP_SEATTLE/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "1a7cd26514c3947e790b52be8d1d58f72cb2d1867d38b8c53cc7e4c0ff5fb881",
+    "points_file_2": "4508ca93552b06344e1505b868dc4986eab6b0d2c8173c8b8d1715f4aa7812d5",
+    "values": 294576,
+    "unequal": 0
+  },
+  {
+    "task": "M_DENSE/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "3c06178e62ac1c03dba096075eca2711f342c5dd975e12eadfe4ec4ae504ef1e",
+    "points_file_2": "4ed2203c9187cb5c0e75cb34ca7c6ea0a6355860dee4cb9a942f739584fc8a7f",
+    "values": 28800,
+    "unequal": 0
+  },
+  {
+    "task": "bitbrains_fast_storage/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "a3acc205bb258f4da98b4d6a3add70c6d9c4a37958295a4b858f2c9b91dcfb2c",
+    "points_file_2": "9ebbb2e73d630236b4aee011b9b54718e09fe3fcccc5cda37e366b6906b468f7",
+    "values": 225984,
+    "unequal": 0
+  },
+  {
+    "task": "bitbrains_rnd/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "eb7bde0d419d8dc650f378d9b4adcd6449a83c7bb9d36ee522285d3dab9f636b",
+    "points_file_2": "9e2a9417bcef1fc4dcbbe7ba7dc49499e9d3c54ba6729b0d7f83d44dad418952",
+    "values": 90816,
+    "unequal": 0
+  },
+  {
+    "task": "ett2/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "2616fb5895ad3da8594d875b64239c2972ec6cbf4a60415b750de463ae42938b",
+    "points_file_2": "0659ef37243e6bebfe8cbfad9d8afe488815bffbfd1db91f74246ea70536b17a",
+    "values": 6720,
+    "unequal": 0
+  },
+  {
+    "task": "kdd_cup_2018_with_missing/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "3391f33976e5e9f78b9d99d5ae88f7a90bec2a37bb279811b0966fbac51eee70",
+    "points_file_2": "f3dea526dee3723ec650afabcd5756a538aba95330f1c1e416080cb56df7ba8e",
+    "values": 71088,
+    "unequal": 0
+  },
+  {
+    "task": "solar/H",
+    "seed": 11,
+    "source": "ad5b47b95c69b223339d19a2916508671ce70e493822ddc354e89620d87934a8",
+    "torch_1": "2.7.1+cu126",
+    "torch_2": "2.9.1+cu128",
+    "points_file_1": "e372e24407ffab2b132f8668d6b462605ddaa8776c498361b552b17cc5f7ca13",
+    "points_file_2": "84531d0f4871fb1fb4053dd7510c1c0ee0ba6e93965ba7edf9632ca7b2e63677",
+    "values": 124944,
+    "unequal": 0
+  }
+]

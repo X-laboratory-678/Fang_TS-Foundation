@@ -1,0 +1,5 @@
+level,model,comparison,n,win,tie,loss,mean_rank
+task,TSF 512,three,7,3,0,4,2.1428571429
+task,TSF 512,four,7,2,0,5,2.7142857143
+series,TSF 512,three,262,63,0,199,2.5572519084
+series,TSF 512,four,262,34,0,228,3.1450381679

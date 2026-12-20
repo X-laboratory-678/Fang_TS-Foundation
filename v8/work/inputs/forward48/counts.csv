@@ -1,0 +1,8 @@
+task,channels,scheduled,windows,excluded_prefix_series,excluded_prefix_windows,excluded_missing,test_series,test,fit_series,selection_series,selection,fit,cutoff
+LOOP_SEATTLE/H,323,6137,19,0,0,0,323,6137,323,186,256,512,2015-11-24T00:00:00
+M_DENSE/H,30,600,20,0,0,0,30,600,30,30,210,512,2019-11-22T00:00:00
+bitbrains_fast_storage/H,2500,5000,2,88,176,116,2376,4708,512,256,256,512,2013-09-07T14:00:00
+bitbrains_rnd/H,1000,2000,2,44,88,20,956,1892,512,256,256,512,2013-07-26T22:00:00
+ett2/H,7,140,20,0,0,0,7,140,7,7,49,512,2018-05-17T20:00:00
+kdd_cup_2018_with_missing/H,270,5400,20,0,0,3919,202,1481,261,107,256,512,2018-02-19T16:00:00
+solar/H,137,2603,19,0,0,0,137,2603,137,120,256,512,2006-11-24T00:00:00

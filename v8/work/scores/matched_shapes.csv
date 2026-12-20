@@ -1,0 +1,465 @@
+h,model,group,n,n_vary,n_flat,n_low,n_zero,n_nn,neg_nn,neg
+3,Chronos-2,all,3000,2756,0,799,0,2875,109,179
+3,Chronos-2,non_retail,2500,2489,0,579,0,2375,5,75
+3,Chronos-2,electricity,500,499,0,117,0,500,0,0
+3,Chronos-2,environment,500,498,0,174,0,500,0,0
+3,Chronos-2,finance,500,500,0,255,0,500,0,0
+3,Chronos-2,industrial,500,492,0,23,0,375,5,75
+3,Chronos-2,mobility,500,500,0,10,0,500,0,0
+3,Chronos-2,retail,500,267,0,220,0,500,104,104
+3,Moirai-2,all,3000,2756,0,760,0,2875,226,316
+3,Moirai-2,non_retail,2500,2489,0,569,0,2375,32,122
+3,Moirai-2,electricity,500,499,0,119,0,500,0,0
+3,Moirai-2,environment,500,498,0,159,0,500,0,0
+3,Moirai-2,finance,500,500,0,240,0,500,0,0
+3,Moirai-2,industrial,500,492,0,47,0,375,0,90
+3,Moirai-2,mobility,500,500,0,4,0,500,32,32
+3,Moirai-2,retail,500,267,0,191,0,500,194,194
+3,TimesFM-2.5,all,3000,2756,0,582,0,2875,104,142
+3,TimesFM-2.5,non_retail,2500,2489,0,462,0,2375,104,142
+3,TimesFM-2.5,electricity,500,499,0,139,0,500,0,0
+3,TimesFM-2.5,environment,500,498,0,97,0,500,0,0
+3,TimesFM-2.5,finance,500,500,0,208,0,500,0,0
+3,TimesFM-2.5,industrial,500,492,0,14,0,375,21,59
+3,TimesFM-2.5,mobility,500,500,0,4,0,500,83,83
+3,TimesFM-2.5,retail,500,267,0,120,0,500,0,0
+3,Time-LLM,all,3000,2756,0,453,0,2875,450,464
+3,Time-LLM,non_retail,2500,2489,0,360,0,2375,11,25
+3,Time-LLM,electricity,500,499,0,42,0,500,0,0
+3,Time-LLM,environment,500,498,0,24,0,500,4,4
+3,Time-LLM,finance,500,500,0,34,0,500,0,0
+3,Time-LLM,industrial,500,492,0,238,0,375,0,14
+3,Time-LLM,mobility,500,500,0,22,0,500,7,7
+3,Time-LLM,retail,500,267,0,93,0,500,439,439
+3,LightGBM,all,3000,2756,0,120,0,2875,172,181
+3,LightGBM,non_retail,2500,2489,0,79,0,2375,31,40
+3,LightGBM,electricity,500,499,0,19,0,500,0,0
+3,LightGBM,environment,500,498,0,12,0,500,7,7
+3,LightGBM,finance,500,500,0,4,0,500,0,0
+3,LightGBM,industrial,500,492,0,32,0,375,1,10
+3,LightGBM,mobility,500,500,0,12,0,500,23,23
+3,LightGBM,retail,500,267,0,41,0,500,141,141
+3,LSTM,all,3000,2756,0,218,0,2875,203,240
+3,LSTM,non_retail,2500,2489,0,179,0,2375,98,135
+3,LSTM,electricity,500,499,0,102,0,500,0,0
+3,LSTM,environment,500,498,0,50,0,500,3,3
+3,LSTM,finance,500,500,0,8,0,500,0,0
+3,LSTM,industrial,500,492,0,13,0,375,14,51
+3,LSTM,mobility,500,500,0,6,0,500,81,81
+3,LSTM,retail,500,267,0,39,0,500,105,105
+3,Transformer,all,3000,2756,0,263,0,2875,16,16
+3,Transformer,non_retail,2500,2489,0,146,0,2375,16,16
+3,Transformer,electricity,500,499,0,34,0,500,0,0
+3,Transformer,environment,500,498,0,33,0,500,0,0
+3,Transformer,finance,500,500,0,11,0,500,0,0
+3,Transformer,industrial,500,492,0,39,0,375,0,0
+3,Transformer,mobility,500,500,0,29,0,500,16,16
+3,Transformer,retail,500,267,0,117,0,500,0,0
+3,Ridge,all,3000,2756,0,153,0,2875,397,415
+3,Ridge,non_retail,2500,2489,0,116,0,2375,43,61
+3,Ridge,electricity,500,499,0,25,0,500,0,0
+3,Ridge,environment,500,498,0,19,0,500,13,13
+3,Ridge,finance,500,500,0,4,0,500,0,0
+3,Ridge,industrial,500,492,0,55,0,375,0,18
+3,Ridge,mobility,500,500,0,13,0,500,30,30
+3,Ridge,retail,500,267,0,37,0,500,354,354
+3,DLinear,all,3000,2756,0,187,0,2875,474,488
+3,DLinear,non_retail,2500,2489,0,141,0,2375,45,59
+3,DLinear,electricity,500,499,0,31,0,500,0,0
+3,DLinear,environment,500,498,0,16,0,500,14,14
+3,DLinear,finance,500,500,0,7,0,500,0,0
+3,DLinear,industrial,500,492,0,70,0,375,0,14
+3,DLinear,mobility,500,500,0,17,0,500,31,31
+3,DLinear,retail,500,267,0,46,0,500,429,429
+3,PatchTST,all,3000,2756,0,168,0,2875,571,582
+3,PatchTST,non_retail,2500,2489,0,134,0,2375,53,64
+3,PatchTST,electricity,500,499,0,30,0,500,0,0
+3,PatchTST,environment,500,498,0,24,0,500,18,18
+3,PatchTST,finance,500,500,0,31,0,500,0,0
+3,PatchTST,industrial,500,492,0,37,0,375,4,15
+3,PatchTST,mobility,500,500,0,12,0,500,31,31
+3,PatchTST,retail,500,267,0,34,0,500,518,518
+3,TSF,all,3000,2756,190,999,152,2875,0,129
+3,TSF,non_retail,2500,2489,1,768,1,2375,0,129
+3,TSF,electricity,500,499,0,92,0,500,0,0
+3,TSF,environment,500,498,1,176,1,500,0,0
+3,TSF,finance,500,500,0,473,0,500,0,0
+3,TSF,industrial,500,492,0,20,0,375,0,129
+3,TSF,mobility,500,500,0,7,0,500,0,0
+3,TSF,retail,500,267,189,231,151,500,0,0
+3,Small,all,3000,2756,166,878,134,2875,0,114
+3,Small,non_retail,2500,2489,2,662,2,2375,0,114
+3,Small,electricity,500,499,0,116,0,500,0,0
+3,Small,environment,500,498,0,215,0,500,0,0
+3,Small,finance,500,500,0,300,0,500,0,0
+3,Small,industrial,500,492,0,24,0,375,0,114
+3,Small,mobility,500,500,2,7,2,500,0,0
+3,Small,retail,500,267,164,216,132,500,0,0
+3,Persistence,all,3000,2756,2756,2756,167,2875,0,252
+3,Persistence,non_retail,2500,2489,2489,2489,0,2375,0,252
+3,Persistence,electricity,500,499,499,499,0,500,0,0
+3,Persistence,environment,500,498,498,498,0,500,0,0
+3,Persistence,finance,500,500,500,500,0,500,0,0
+3,Persistence,industrial,500,492,492,492,0,375,0,252
+3,Persistence,mobility,500,500,500,500,0,500,0,0
+3,Persistence,retail,500,267,267,267,167,500,0,0
+3,Seasonal,all,3000,2756,63,129,57,2875,0,229
+3,Seasonal,non_retail,2500,2489,6,58,0,2375,0,229
+3,Seasonal,electricity,500,499,3,13,0,500,0,0
+3,Seasonal,environment,500,498,3,17,0,500,0,0
+3,Seasonal,finance,500,500,0,4,0,500,0,0
+3,Seasonal,industrial,500,492,0,14,0,375,0,229
+3,Seasonal,mobility,500,500,0,10,0,500,0,0
+3,Seasonal,retail,500,267,57,71,57,500,0,0
+3,TSF Capped,all,3000,2756,1,925,1,2875,0,118
+3,TSF Capped,non_retail,2500,2489,1,731,1,2375,0,118
+3,TSF Capped,electricity,500,499,0,63,0,500,0,0
+3,TSF Capped,environment,500,498,1,175,1,500,0,0
+3,TSF Capped,finance,500,500,0,467,0,500,0,0
+3,TSF Capped,industrial,500,492,0,20,0,375,0,118
+3,TSF Capped,mobility,500,500,0,6,0,500,0,0
+3,TSF Capped,retail,500,267,0,194,0,500,0,0
+3,Chronos-2 Capped,all,3000,2756,0,804,0,2875,0,61
+3,Chronos-2 Capped,non_retail,2500,2489,0,625,0,2375,0,61
+3,Chronos-2 Capped,electricity,500,499,0,77,0,500,0,0
+3,Chronos-2 Capped,environment,500,498,0,160,0,500,0,0
+3,Chronos-2 Capped,finance,500,500,0,359,0,500,0,0
+3,Chronos-2 Capped,industrial,500,492,0,23,0,375,0,61
+3,Chronos-2 Capped,mobility,500,500,0,6,0,500,0,0
+3,Chronos-2 Capped,retail,500,267,0,179,0,500,0,0
+3,Moirai-2 Capped,all,3000,2756,0,808,0,2875,0,81
+3,Moirai-2 Capped,non_retail,2500,2489,0,632,0,2375,0,81
+3,Moirai-2 Capped,electricity,500,499,0,76,0,500,0,0
+3,Moirai-2 Capped,environment,500,498,0,158,0,500,0,0
+3,Moirai-2 Capped,finance,500,500,0,361,0,500,0,0
+3,Moirai-2 Capped,industrial,500,492,0,31,0,375,0,81
+3,Moirai-2 Capped,mobility,500,500,0,6,0,500,0,0
+3,Moirai-2 Capped,retail,500,267,0,176,0,500,0,0
+3,TimesFM-2.5 Capped,all,3000,2756,3,703,3,2875,0,42
+3,TimesFM-2.5 Capped,non_retail,2500,2489,3,555,3,2375,0,42
+3,TimesFM-2.5 Capped,electricity,500,499,0,92,0,500,0,0
+3,TimesFM-2.5 Capped,environment,500,498,0,123,0,500,0,0
+3,TimesFM-2.5 Capped,finance,500,500,0,322,0,500,0,0
+3,TimesFM-2.5 Capped,industrial,500,492,0,12,0,375,0,42
+3,TimesFM-2.5 Capped,mobility,500,500,3,6,3,500,0,0
+3,TimesFM-2.5 Capped,retail,500,267,0,148,0,500,0,0
+3,Small Capped,all,3000,2756,1,822,1,2875,0,97
+3,Small Capped,non_retail,2500,2489,1,639,1,2375,0,97
+3,Small Capped,electricity,500,499,0,69,0,500,0,0
+3,Small Capped,environment,500,498,1,183,1,500,0,0
+3,Small Capped,finance,500,500,0,361,0,500,0,0
+3,Small Capped,industrial,500,492,0,22,0,375,0,97
+3,Small Capped,mobility,500,500,0,4,0,500,0,0
+3,Small Capped,retail,500,267,0,183,0,500,0,0
+3,Persistence Capped,all,3000,2756,172,1115,112,2875,0,100
+3,Persistence Capped,non_retail,2500,2489,1,885,1,2375,0,100
+3,Persistence Capped,electricity,500,499,0,125,0,500,0,0
+3,Persistence Capped,environment,500,498,1,244,1,500,0,0
+3,Persistence Capped,finance,500,500,0,447,0,500,0,0
+3,Persistence Capped,industrial,500,492,0,60,0,375,0,100
+3,Persistence Capped,mobility,500,500,0,9,0,500,0,0
+3,Persistence Capped,retail,500,267,171,230,111,500,0,0
+3,TSF Expanded,all,3000,2756,0,893,0,2875,0,103
+3,TSF Expanded,non_retail,2500,2489,0,699,0,2375,0,103
+3,TSF Expanded,electricity,500,499,0,81,0,500,0,0
+3,TSF Expanded,environment,500,498,0,128,0,500,0,0
+3,TSF Expanded,finance,500,500,0,467,0,500,0,0
+3,TSF Expanded,industrial,500,492,0,16,0,375,0,103
+3,TSF Expanded,mobility,500,500,0,7,0,500,0,0
+3,TSF Expanded,retail,500,267,0,194,0,500,0,0
+3,Chronos-2 Expanded,all,3000,2756,0,770,0,2875,0,51
+3,Chronos-2 Expanded,non_retail,2500,2489,0,591,0,2375,0,51
+3,Chronos-2 Expanded,electricity,500,499,0,89,0,500,0,0
+3,Chronos-2 Expanded,environment,500,498,0,127,0,500,0,0
+3,Chronos-2 Expanded,finance,500,500,0,359,0,500,0,0
+3,Chronos-2 Expanded,industrial,500,492,0,13,0,375,0,51
+3,Chronos-2 Expanded,mobility,500,500,0,3,0,500,0,0
+3,Chronos-2 Expanded,retail,500,267,0,179,0,500,0,0
+3,Moirai-2 Expanded,all,3000,2756,0,791,0,2875,0,78
+3,Moirai-2 Expanded,non_retail,2500,2489,0,615,0,2375,0,78
+3,Moirai-2 Expanded,electricity,500,499,0,97,0,500,0,0
+3,Moirai-2 Expanded,environment,500,498,0,136,0,500,0,0
+3,Moirai-2 Expanded,finance,500,500,0,361,0,500,0,0
+3,Moirai-2 Expanded,industrial,500,492,0,15,0,375,0,78
+3,Moirai-2 Expanded,mobility,500,500,0,6,0,500,0,0
+3,Moirai-2 Expanded,retail,500,267,0,176,0,500,0,0
+3,TimesFM-2.5 Expanded,all,3000,2756,3,712,3,2875,0,41
+3,TimesFM-2.5 Expanded,non_retail,2500,2489,3,564,3,2375,0,41
+3,TimesFM-2.5 Expanded,electricity,500,499,0,120,0,500,0,0
+3,TimesFM-2.5 Expanded,environment,500,498,0,109,0,500,0,0
+3,TimesFM-2.5 Expanded,finance,500,500,0,322,0,500,0,0
+3,TimesFM-2.5 Expanded,industrial,500,492,0,6,0,375,0,41
+3,TimesFM-2.5 Expanded,mobility,500,500,3,7,3,500,0,0
+3,TimesFM-2.5 Expanded,retail,500,267,0,148,0,500,0,0
+3,Small Expanded,all,3000,2756,0,811,0,2875,0,104
+3,Small Expanded,non_retail,2500,2489,0,628,0,2375,0,104
+3,Small Expanded,electricity,500,499,0,106,0,500,0,0
+3,Small Expanded,environment,500,498,0,144,0,500,0,0
+3,Small Expanded,finance,500,500,0,361,0,500,0,0
+3,Small Expanded,industrial,500,492,0,14,0,375,0,104
+3,Small Expanded,mobility,500,500,0,3,0,500,0,0
+3,Small Expanded,retail,500,267,0,183,0,500,0,0
+3,Persistence Expanded,all,3000,2756,171,1070,111,2875,0,85
+3,Persistence Expanded,non_retail,2500,2489,0,840,0,2375,0,85
+3,Persistence Expanded,electricity,500,499,0,159,0,500,0,0
+3,Persistence Expanded,environment,500,498,0,190,0,500,0,0
+3,Persistence Expanded,finance,500,500,0,447,0,500,0,0
+3,Persistence Expanded,industrial,500,492,0,32,0,375,0,85
+3,Persistence Expanded,mobility,500,500,0,12,0,500,0,0
+3,Persistence Expanded,retail,500,267,171,230,111,500,0,0
+3,Context only,all,3000,2756,0,660,0,2875,119,239
+3,Context only,non_retail,2500,2489,0,501,0,2375,30,150
+3,Context only,electricity,500,499,0,48,0,500,0,0
+3,Context only,environment,500,498,0,106,0,500,3,3
+3,Context only,finance,500,500,0,305,0,500,0,0
+3,Context only,industrial,500,492,0,38,0,375,10,130
+3,Context only,mobility,500,500,0,4,0,500,17,17
+3,Context only,retail,500,267,0,159,0,500,89,89
+3,Temporal only,all,3000,2756,0,481,0,2875,0,75
+3,Temporal only,non_retail,2500,2489,0,307,0,2375,0,75
+3,Temporal only,electricity,500,499,0,68,0,500,0,0
+3,Temporal only,environment,500,498,0,78,0,500,0,0
+3,Temporal only,finance,500,500,0,140,0,500,0,0
+3,Temporal only,industrial,500,492,0,12,0,375,0,75
+3,Temporal only,mobility,500,500,0,9,0,500,0,0
+3,Temporal only,retail,500,267,0,174,0,500,0,0
+3,Local only,all,3000,2756,0,491,0,2875,0,121
+3,Local only,non_retail,2500,2489,0,317,0,2375,0,121
+3,Local only,electricity,500,499,0,68,0,500,0,0
+3,Local only,environment,500,498,0,90,0,500,0,0
+3,Local only,finance,500,500,0,140,0,500,0,0
+3,Local only,industrial,500,492,0,10,0,375,0,121
+3,Local only,mobility,500,500,0,9,0,500,0,0
+3,Local only,retail,500,267,0,174,0,500,0,0
+24,Chronos-2,all,2093,2063,0,509,0,1968,232,675
+24,Chronos-2,non_retail,2021,2009,0,462,0,1896,28,471
+24,Chronos-2,electricity,500,500,0,35,0,500,0,0
+24,Chronos-2,environment,500,500,0,130,0,500,0,0
+24,Chronos-2,finance,385,385,0,248,0,385,0,0
+24,Chronos-2,industrial,500,488,0,49,0,375,19,462
+24,Chronos-2,mobility,136,136,0,0,0,136,9,9
+24,Chronos-2,retail,72,54,0,47,0,72,204,204
+24,Moirai-2,all,2093,2063,0,739,0,1968,614,1251
+24,Moirai-2,non_retail,2021,2009,0,689,0,1896,99,736
+24,Moirai-2,electricity,500,500,0,69,0,500,0,0
+24,Moirai-2,environment,500,500,0,174,0,500,0,0
+24,Moirai-2,finance,385,385,0,305,0,385,0,0
+24,Moirai-2,industrial,500,488,0,141,0,375,5,642
+24,Moirai-2,mobility,136,136,0,0,0,136,94,94
+24,Moirai-2,retail,72,54,0,50,0,72,515,515
+24,TimesFM-2.5,all,2093,2063,0,331,0,1968,160,221
+24,TimesFM-2.5,non_retail,2021,2009,0,303,0,1896,160,221
+24,TimesFM-2.5,electricity,500,500,0,40,0,500,0,0
+24,TimesFM-2.5,environment,500,500,0,84,0,500,0,0
+24,TimesFM-2.5,finance,385,385,0,108,0,385,0,0
+24,TimesFM-2.5,industrial,500,488,0,71,0,375,52,113
+24,TimesFM-2.5,mobility,136,136,0,0,0,136,108,108
+24,TimesFM-2.5,retail,72,54,0,28,0,72,0,0
+24,Time-LLM,all,2093,2063,0,395,0,1968,288,303
+24,Time-LLM,non_retail,2021,2009,0,382,0,1896,34,49
+24,Time-LLM,electricity,500,500,0,15,0,500,0,0
+24,Time-LLM,environment,500,500,0,2,0,500,23,23
+24,Time-LLM,finance,385,385,0,0,0,385,0,0
+24,Time-LLM,industrial,500,488,0,365,0,375,1,16
+24,Time-LLM,mobility,136,136,0,0,0,136,10,10
+24,Time-LLM,retail,72,54,0,13,0,72,254,254
+24,LightGBM,all,2093,2063,0,1,0,1968,173,196
+24,LightGBM,non_retail,2021,2009,0,0,0,1896,57,80
+24,LightGBM,electricity,500,500,0,0,0,500,1,1
+24,LightGBM,environment,500,500,0,0,0,500,18,18
+24,LightGBM,finance,385,385,0,0,0,385,0,0
+24,LightGBM,industrial,500,488,0,0,0,375,2,25
+24,LightGBM,mobility,136,136,0,0,0,136,36,36
+24,LightGBM,retail,72,54,0,1,0,72,116,116
+24,LSTM,all,2093,2063,0,38,0,1968,205,231
+24,LSTM,non_retail,2021,2009,0,27,0,1896,25,51
+24,LSTM,electricity,500,500,0,7,0,500,0,0
+24,LSTM,environment,500,500,0,10,0,500,10,10
+24,LSTM,finance,385,385,0,0,0,385,0,0
+24,LSTM,industrial,500,488,0,10,0,375,0,26
+24,LSTM,mobility,136,136,0,0,0,136,15,15
+24,LSTM,retail,72,54,0,11,0,72,180,180
+24,Transformer,all,2093,2063,0,380,0,1968,95,97
+24,Transformer,non_retail,2021,2009,0,355,0,1896,21,23
+24,Transformer,electricity,500,500,0,13,0,500,0,0
+24,Transformer,environment,500,500,0,6,0,500,9,9
+24,Transformer,finance,385,385,0,0,0,385,0,0
+24,Transformer,industrial,500,488,0,336,0,375,0,2
+24,Transformer,mobility,136,136,0,0,0,136,12,12
+24,Transformer,retail,72,54,0,25,0,72,74,74
+24,Ridge,all,2093,2063,0,9,0,1968,321,372
+24,Ridge,non_retail,2021,2009,0,4,0,1896,117,168
+24,Ridge,electricity,500,500,0,1,0,500,0,0
+24,Ridge,environment,500,500,0,1,0,500,71,71
+24,Ridge,finance,385,385,0,0,0,385,0,0
+24,Ridge,industrial,500,488,0,2,0,375,2,53
+24,Ridge,mobility,136,136,0,0,0,136,44,44
+24,Ridge,retail,72,54,0,5,0,72,204,204
+24,DLinear,all,2093,2063,0,9,0,1968,383,423
+24,DLinear,non_retail,2021,2009,0,5,0,1896,123,163
+24,DLinear,electricity,500,500,0,1,0,500,0,0
+24,DLinear,environment,500,500,0,1,0,500,86,86
+24,DLinear,finance,385,385,0,0,0,385,0,0
+24,DLinear,industrial,500,488,0,3,0,375,0,40
+24,DLinear,mobility,136,136,0,0,0,136,37,37
+24,DLinear,retail,72,54,0,4,0,72,260,260
+24,PatchTST,all,2093,2063,0,27,0,1968,786,817
+24,PatchTST,non_retail,2021,2009,0,25,0,1896,263,294
+24,PatchTST,electricity,500,500,0,10,0,500,0,0
+24,PatchTST,environment,500,500,0,7,0,500,234,234
+24,PatchTST,finance,385,385,0,1,0,385,0,0
+24,PatchTST,industrial,500,488,0,7,0,375,0,31
+24,PatchTST,mobility,136,136,0,0,0,136,29,29
+24,PatchTST,retail,72,54,0,2,0,72,523,523
+24,TSF,all,2093,2063,28,515,22,1968,0,864
+24,TSF,non_retail,2021,2009,0,468,0,1896,0,864
+24,TSF,electricity,500,500,0,7,0,500,0,0
+24,TSF,environment,500,500,0,55,0,500,0,0
+24,TSF,finance,385,385,0,340,0,385,0,0
+24,TSF,industrial,500,488,0,66,0,375,0,864
+24,TSF,mobility,136,136,0,0,0,136,0,0
+24,TSF,retail,72,54,28,47,22,72,0,0
+24,Small,all,2093,2063,33,587,27,1968,0,757
+24,Small,non_retail,2021,2009,0,537,0,1896,0,757
+24,Small,electricity,500,500,0,24,0,500,0,0
+24,Small,environment,500,500,0,146,0,500,0,0
+24,Small,finance,385,385,0,287,0,385,0,0
+24,Small,industrial,500,488,0,80,0,375,0,757
+24,Small,mobility,136,136,0,0,0,136,0,0
+24,Small,retail,72,54,33,50,27,72,0,0
+24,Persistence,all,2093,2063,2063,2063,31,1968,0,2040
+24,Persistence,non_retail,2021,2009,2009,2009,0,1896,0,2040
+24,Persistence,electricity,500,500,500,500,0,500,0,0
+24,Persistence,environment,500,500,500,500,0,500,0,0
+24,Persistence,finance,385,385,385,385,0,385,0,0
+24,Persistence,industrial,500,488,488,488,0,375,0,2040
+24,Persistence,mobility,136,136,136,136,0,136,0,0
+24,Persistence,retail,72,54,54,54,31,72,0,0
+24,Seasonal,all,2093,2063,6,12,2,1968,0,1928
+24,Seasonal,non_retail,2021,2009,4,7,0,1896,0,1928
+24,Seasonal,electricity,500,500,0,0,0,500,0,0
+24,Seasonal,environment,500,500,0,3,0,500,0,0
+24,Seasonal,finance,385,385,0,0,0,385,0,0
+24,Seasonal,industrial,500,488,4,4,0,375,0,1928
+24,Seasonal,mobility,136,136,0,0,0,136,0,0
+24,Seasonal,retail,72,54,2,5,2,72,0,0
+24,TSF Capped,all,2093,2063,25,703,19,1968,0,688
+24,TSF Capped,non_retail,2021,2009,0,658,0,1896,0,688
+24,TSF Capped,electricity,500,500,0,4,0,500,0,0
+24,TSF Capped,environment,500,500,0,221,0,500,0,0
+24,TSF Capped,finance,385,385,0,376,0,385,0,0
+24,TSF Capped,industrial,500,488,0,57,0,375,0,688
+24,TSF Capped,mobility,136,136,0,0,0,136,0,0
+24,TSF Capped,retail,72,54,25,45,19,72,0,0
+24,Chronos-2 Capped,all,2093,2063,0,597,0,1968,0,503
+24,Chronos-2 Capped,non_retail,2021,2009,0,553,0,1896,0,503
+24,Chronos-2 Capped,electricity,500,500,0,5,0,500,0,0
+24,Chronos-2 Capped,environment,500,500,0,148,0,500,0,0
+24,Chronos-2 Capped,finance,385,385,0,345,0,385,0,0
+24,Chronos-2 Capped,industrial,500,488,0,55,0,375,0,503
+24,Chronos-2 Capped,mobility,136,136,0,0,0,136,0,0
+24,Chronos-2 Capped,retail,72,54,0,44,0,72,0,0
+24,Moirai-2 Capped,all,2093,2063,2,681,2,1968,0,536
+24,Moirai-2 Capped,non_retail,2021,2009,0,636,0,1896,0,536
+24,Moirai-2 Capped,electricity,500,500,0,10,0,500,0,0
+24,Moirai-2 Capped,environment,500,500,0,178,0,500,0,0
+24,Moirai-2 Capped,finance,385,385,0,366,0,385,0,0
+24,Moirai-2 Capped,industrial,500,488,0,82,0,375,0,536
+24,Moirai-2 Capped,mobility,136,136,0,0,0,136,0,0
+24,Moirai-2 Capped,retail,72,54,2,45,2,72,0,0
+24,TimesFM-2.5 Capped,all,2093,2063,0,630,0,1968,0,86
+24,TimesFM-2.5 Capped,non_retail,2021,2009,0,592,0,1896,0,86
+24,TimesFM-2.5 Capped,electricity,500,500,0,6,0,500,0,0
+24,TimesFM-2.5 Capped,environment,500,500,0,228,0,500,0,0
+24,TimesFM-2.5 Capped,finance,385,385,0,305,0,385,0,0
+24,TimesFM-2.5 Capped,industrial,500,488,0,53,0,375,0,86
+24,TimesFM-2.5 Capped,mobility,136,136,0,0,0,136,0,0
+24,TimesFM-2.5 Capped,retail,72,54,0,38,0,72,0,0
+24,Small Capped,all,2093,2063,33,739,27,1968,0,728
+24,Small Capped,non_retail,2021,2009,0,689,0,1896,0,728
+24,Small Capped,electricity,500,500,0,5,0,500,0,0
+24,Small Capped,environment,500,500,0,255,0,500,0,0
+24,Small Capped,finance,385,385,0,361,0,385,0,0
+24,Small Capped,industrial,500,488,0,68,0,375,0,728
+24,Small Capped,mobility,136,136,0,0,0,136,0,0
+24,Small Capped,retail,72,54,33,50,27,72,0,0
+24,Persistence Capped,all,2093,2063,35,807,24,1968,0,738
+24,Persistence Capped,non_retail,2021,2009,0,756,0,1896,0,738
+24,Persistence Capped,electricity,500,500,0,4,0,500,0,0
+24,Persistence Capped,environment,500,500,0,239,0,500,0,0
+24,Persistence Capped,finance,385,385,0,385,0,385,0,0
+24,Persistence Capped,industrial,500,488,0,128,0,375,0,738
+24,Persistence Capped,mobility,136,136,0,0,0,136,0,0
+24,Persistence Capped,retail,72,54,35,51,24,72,0,0
+24,TSF Expanded,all,2093,2063,25,551,19,1968,0,605
+24,TSF Expanded,non_retail,2021,2009,0,506,0,1896,0,605
+24,TSF Expanded,electricity,500,500,0,9,0,500,0,0
+24,TSF Expanded,environment,500,500,0,62,0,500,0,0
+24,TSF Expanded,finance,385,385,0,376,0,385,0,0
+24,TSF Expanded,industrial,500,488,0,59,0,375,0,605
+24,TSF Expanded,mobility,136,136,0,0,0,136,0,0
+24,TSF Expanded,retail,72,54,25,45,19,72,0,0
+24,Chronos-2 Expanded,all,2093,2063,0,501,0,1968,0,457
+24,Chronos-2 Expanded,non_retail,2021,2009,0,457,0,1896,0,457
+24,Chronos-2 Expanded,electricity,500,500,0,17,0,500,0,0
+24,Chronos-2 Expanded,environment,500,500,0,44,0,500,0,0
+24,Chronos-2 Expanded,finance,385,385,0,345,0,385,0,0
+24,Chronos-2 Expanded,industrial,500,488,0,51,0,375,0,457
+24,Chronos-2 Expanded,mobility,136,136,0,0,0,136,0,0
+24,Chronos-2 Expanded,retail,72,54,0,44,0,72,0,0
+24,Moirai-2 Expanded,all,2093,2063,2,567,2,1968,0,536
+24,Moirai-2 Expanded,non_retail,2021,2009,0,522,0,1896,0,536
+24,Moirai-2 Expanded,electricity,500,500,0,18,0,500,0,0
+24,Moirai-2 Expanded,environment,500,500,0,56,0,500,0,0
+24,Moirai-2 Expanded,finance,385,385,0,366,0,385,0,0
+24,Moirai-2 Expanded,industrial,500,488,0,82,0,375,0,536
+24,Moirai-2 Expanded,mobility,136,136,0,0,0,136,0,0
+24,Moirai-2 Expanded,retail,72,54,2,45,2,72,0,0
+24,TimesFM-2.5 Expanded,all,2093,2063,0,513,0,1968,0,81
+24,TimesFM-2.5 Expanded,non_retail,2021,2009,0,475,0,1896,0,81
+24,TimesFM-2.5 Expanded,electricity,500,500,0,15,0,500,0,0
+24,TimesFM-2.5 Expanded,environment,500,500,0,103,0,500,0,0
+24,TimesFM-2.5 Expanded,finance,385,385,0,305,0,385,0,0
+24,TimesFM-2.5 Expanded,industrial,500,488,0,52,0,375,0,81
+24,TimesFM-2.5 Expanded,mobility,136,136,0,0,0,136,0,0
+24,TimesFM-2.5 Expanded,retail,72,54,0,38,0,72,0,0
+24,Small Expanded,all,2093,2063,33,535,27,1968,0,646
+24,Small Expanded,non_retail,2021,2009,0,485,0,1896,0,646
+24,Small Expanded,electricity,500,500,0,14,0,500,0,0
+24,Small Expanded,environment,500,500,0,45,0,500,0,0
+24,Small Expanded,finance,385,385,0,361,0,385,0,0
+24,Small Expanded,industrial,500,488,0,65,0,375,0,646
+24,Small Expanded,mobility,136,136,0,0,0,136,0,0
+24,Small Expanded,retail,72,54,33,50,27,72,0,0
+24,Persistence Expanded,all,2093,2063,35,682,24,1968,0,738
+24,Persistence Expanded,non_retail,2021,2009,0,631,0,1896,0,738
+24,Persistence Expanded,electricity,500,500,0,46,0,500,0,0
+24,Persistence Expanded,environment,500,500,0,71,0,500,0,0
+24,Persistence Expanded,finance,385,385,0,385,0,385,0,0
+24,Persistence Expanded,industrial,500,488,0,128,0,375,0,738
+24,Persistence Expanded,mobility,136,136,0,1,0,136,0,0
+24,Persistence Expanded,retail,72,54,35,51,24,72,0,0
+24,Context only,all,2093,2063,0,258,0,1968,172,988
+24,Context only,non_retail,2021,2009,0,220,0,1896,94,910
+24,Context only,electricity,500,500,0,3,0,500,0,0
+24,Context only,environment,500,500,0,35,0,500,15,15
+24,Context only,finance,385,385,0,137,0,385,0,0
+24,Context only,industrial,500,488,0,45,0,375,31,847
+24,Context only,mobility,136,136,0,0,0,136,48,48
+24,Context only,retail,72,54,0,38,0,72,78,78
+24,Temporal only,all,2093,2063,0,242,0,1968,0,398
+24,Temporal only,non_retail,2021,2009,0,201,0,1896,0,398
+24,Temporal only,electricity,500,500,0,9,0,500,0,0
+24,Temporal only,environment,500,500,0,40,0,500,0,0
+24,Temporal only,finance,385,385,0,111,0,385,0,0
+24,Temporal only,industrial,500,488,0,41,0,375,0,398
+24,Temporal only,mobility,136,136,0,0,0,136,0,0
+24,Temporal only,retail,72,54,0,41,0,72,0,0
+24,Local only,all,2093,2063,0,185,0,1968,0,803
+24,Local only,non_retail,2021,2009,0,144,0,1896,0,803
+24,Local only,electricity,500,500,0,9,0,500,0,0
+24,Local only,environment,500,500,0,3,0,500,0,0
+24,Local only,finance,385,385,0,111,0,385,0,0
+24,Local only,industrial,500,488,0,21,0,375,0,803
+24,Local only,mobility,136,136,0,0,0,136,0,0
+24,Local only,retail,72,54,0,41,0,72,0,0

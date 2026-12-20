@@ -1,0 +1,187 @@
+h,d,level,model,comparison,n,win,tie,loss,mean_rank
+3,electricity,domain,TSF,three,1,0,0,1,2
+3,electricity,domain,TSF,all13,1,0,0,1,3
+3,electricity,domain,TSF Capped,three,1,1,0,0,1
+3,electricity,domain,TSF Capped,all13,1,0,0,1,2
+3,electricity,domain,TSF Capped,matched3,1,0,0,1,3
+3,electricity,domain,TSF Capped,matched5,1,0,0,1,4
+3,electricity,domain,TSF Capped,expanded_panel,1,0,0,1,5
+3,electricity,domain,TSF Expanded,three,1,1,0,0,1
+3,electricity,domain,TSF Expanded,all13,1,1,0,0,1
+3,electricity,domain,TSF Expanded,matched3,1,0,0,1,3
+3,electricity,domain,TSF Expanded,matched5,1,0,0,1,4
+3,electricity,domain,TSF Expanded,expanded_panel,1,0,0,1,4
+3,electricity,series,TSF,three,120,28,0,92,2.3833333333
+3,electricity,series,TSF,all13,120,8,0,112,4.5333333333
+3,electricity,series,TSF Capped,three,120,29,0,91,2.3166666667
+3,electricity,series,TSF Capped,all13,120,15,0,105,4.4083333333
+3,electricity,series,TSF Capped,matched3,120,25,0,95,2.5583333333
+3,electricity,series,TSF Capped,matched5,120,15,0,105,3.5333333333
+3,electricity,series,TSF Capped,expanded_panel,120,4,0,116,6.9416666667
+3,electricity,series,TSF Expanded,three,120,40,0,80,2.1
+3,electricity,series,TSF Expanded,all13,120,16,0,104,3.825
+3,electricity,series,TSF Expanded,matched3,120,23,0,97,2.525
+3,electricity,series,TSF Expanded,matched5,120,11,0,109,3.5333333333
+3,electricity,series,TSF Expanded,expanded_panel,120,5,0,115,6.3583333333
+3,electricity,lead,TSF,three,3,1,0,2,2
+3,electricity,lead,TSF,all13,3,0,0,3,3
+3,electricity,lead,TSF Capped,three,3,1,0,2,2
+3,electricity,lead,TSF Capped,all13,3,0,0,3,3
+3,electricity,lead,TSF Capped,matched3,3,0,0,3,3.3333333333
+3,electricity,lead,TSF Capped,matched5,3,0,0,3,4.3333333333
+3,electricity,lead,TSF Capped,expanded_panel,3,0,0,3,6.3333333333
+3,electricity,lead,TSF Expanded,three,3,2,0,1,1.3333333333
+3,electricity,lead,TSF Expanded,all13,3,1,0,2,1.6666666667
+3,electricity,lead,TSF Expanded,matched3,3,0,0,3,2.6666666667
+3,electricity,lead,TSF Expanded,matched5,3,0,0,3,3.6666666667
+3,electricity,lead,TSF Expanded,expanded_panel,3,0,0,3,4.3333333333
+3,retail,domain,TSF,three,1,0,0,1,3
+3,retail,domain,TSF,all13,1,0,0,1,3
+3,retail,domain,TSF Capped,three,1,0,0,1,3
+3,retail,domain,TSF Capped,all13,1,0,0,1,3
+3,retail,domain,TSF Capped,matched3,1,0,0,1,3
+3,retail,domain,TSF Capped,matched5,1,0,0,1,3
+3,retail,domain,TSF Capped,expanded_panel,1,0,0,1,5
+3,retail,domain,TSF Expanded,three,1,0,0,1,3
+3,retail,domain,TSF Expanded,all13,1,0,0,1,3
+3,retail,domain,TSF Expanded,matched3,1,0,0,1,3
+3,retail,domain,TSF Expanded,matched5,1,0,0,1,3
+3,retail,domain,TSF Expanded,expanded_panel,1,0,0,1,5
+3,retail,domain,TSF Expanded Count,three,1,0,0,1,2
+3,retail,domain,TSF Expanded Count,all13,1,0,0,1,2
+3,retail,domain,TSF Expanded Count,matched3,1,0,0,1,3
+3,retail,domain,TSF Expanded Count,matched5,1,0,0,1,3
+3,retail,domain,TSF Expanded Count,expanded_panel,1,0,0,1,4
+3,retail,domain,TSF Expanded Count,count13,1,0,0,1,5
+3,retail,domain,TSF Expanded Count,matched_count,1,0,0,1,5
+3,retail,series,TSF,three,120,47,22,51,1.9333333333
+3,retail,series,TSF,all13,120,18,35,67,3.4333333333
+3,retail,series,TSF Capped,three,120,32,22,66,2.025
+3,retail,series,TSF Capped,all13,120,14,22,84,3.5833333333
+3,retail,series,TSF Capped,matched3,120,40,22,58,2.0833333333
+3,retail,series,TSF Capped,matched5,120,12,31,77,2.6666666667
+3,retail,series,TSF Capped,expanded_panel,120,7,22,91,5.25
+3,retail,series,TSF Expanded,three,120,32,22,66,2.025
+3,retail,series,TSF Expanded,all13,120,14,22,84,3.5833333333
+3,retail,series,TSF Expanded,matched3,120,40,22,58,2.0833333333
+3,retail,series,TSF Expanded,matched5,120,12,31,77,2.6666666667
+3,retail,series,TSF Expanded,expanded_panel,120,7,22,91,5.25
+3,retail,series,TSF Expanded Count,three,120,50,22,48,1.7916666667
+3,retail,series,TSF Expanded Count,all13,120,25,37,58,2.8666666667
+3,retail,series,TSF Expanded Count,matched3,120,48,22,50,1.9
+3,retail,series,TSF Expanded Count,matched5,120,29,34,57,2.2833333333
+3,retail,series,TSF Expanded Count,expanded_panel,120,20,37,63,4.15
+3,retail,series,TSF Expanded Count,count13,120,4,60,56,3.725
+3,retail,series,TSF Expanded Count,matched_count,120,7,70,43,1.9666666667
+3,retail,lead,TSF,three,3,0,0,3,2.6666666667
+3,retail,lead,TSF,all13,3,0,0,3,3
+3,retail,lead,TSF Capped,three,3,0,0,3,2.6666666667
+3,retail,lead,TSF Capped,all13,3,0,0,3,3
+3,retail,lead,TSF Capped,matched3,3,0,0,3,3
+3,retail,lead,TSF Capped,matched5,3,0,0,3,3.3333333333
+3,retail,lead,TSF Capped,expanded_panel,3,0,0,3,5.3333333333
+3,retail,lead,TSF Expanded,three,3,0,0,3,2.6666666667
+3,retail,lead,TSF Expanded,all13,3,0,0,3,3
+3,retail,lead,TSF Expanded,matched3,3,0,0,3,3
+3,retail,lead,TSF Expanded,matched5,3,0,0,3,3.3333333333
+3,retail,lead,TSF Expanded,expanded_panel,3,0,0,3,5.3333333333
+3,retail,lead,TSF Expanded Count,three,3,1,0,2,2
+3,retail,lead,TSF Expanded Count,all13,3,1,0,2,2
+3,retail,lead,TSF Expanded Count,matched3,3,1,0,2,2.3333333333
+3,retail,lead,TSF Expanded Count,matched5,3,1,0,2,2.3333333333
+3,retail,lead,TSF Expanded Count,expanded_panel,3,1,0,2,3.3333333333
+3,retail,lead,TSF Expanded Count,count13,3,0,0,3,7
+3,retail,lead,TSF Expanded Count,matched_count,3,0,0,3,4.6666666667
+24,electricity,domain,TSF,three,1,0,0,1,2
+24,electricity,domain,TSF,all13,1,0,0,1,2
+24,electricity,domain,TSF Capped,three,1,1,0,0,1
+24,electricity,domain,TSF Capped,all13,1,1,0,0,1
+24,electricity,domain,TSF Capped,matched3,1,0,0,1,2
+24,electricity,domain,TSF Capped,matched5,1,0,0,1,2
+24,electricity,domain,TSF Capped,expanded_panel,1,0,0,1,2
+24,electricity,domain,TSF Expanded,three,1,1,0,0,1
+24,electricity,domain,TSF Expanded,all13,1,1,0,0,1
+24,electricity,domain,TSF Expanded,matched3,1,0,0,1,2
+24,electricity,domain,TSF Expanded,matched5,1,0,0,1,2
+24,electricity,domain,TSF Expanded,expanded_panel,1,0,0,1,2
+24,electricity,series,TSF,three,120,47,0,73,1.9333333333
+24,electricity,series,TSF,all13,120,24,0,96,3.05
+24,electricity,series,TSF Capped,three,120,46,0,74,1.8833333333
+24,electricity,series,TSF Capped,all13,120,23,0,97,2.8416666667
+24,electricity,series,TSF Capped,matched3,120,33,0,87,2.2
+24,electricity,series,TSF Capped,matched5,120,23,0,97,2.7166666667
+24,electricity,series,TSF Capped,expanded_panel,120,12,0,108,4.5583333333
+24,electricity,series,TSF Expanded,three,120,63,0,57,1.6416666667
+24,electricity,series,TSF Expanded,all13,120,38,0,82,2.4
+24,electricity,series,TSF Expanded,matched3,120,37,0,83,2.1333333333
+24,electricity,series,TSF Expanded,matched5,120,25,0,95,2.65
+24,electricity,series,TSF Expanded,expanded_panel,120,16,0,104,4.05
+24,electricity,lead,TSF,three,24,6,0,18,1.75
+24,electricity,lead,TSF,all13,24,6,0,18,1.7916666667
+24,electricity,lead,TSF Capped,three,24,13,0,11,1.4583333333
+24,electricity,lead,TSF Capped,all13,24,13,0,11,1.4583333333
+24,electricity,lead,TSF Capped,matched3,24,0,0,24,2.2083333333
+24,electricity,lead,TSF Capped,matched5,24,0,0,24,2.2083333333
+24,electricity,lead,TSF Capped,expanded_panel,24,0,0,24,2.6666666667
+24,electricity,lead,TSF Expanded,three,24,21,0,3,1.125
+24,electricity,lead,TSF Expanded,all13,24,21,0,3,1.125
+24,electricity,lead,TSF Expanded,matched3,24,4,0,20,1.9166666667
+24,electricity,lead,TSF Expanded,matched5,24,4,0,20,1.9166666667
+24,electricity,lead,TSF Expanded,expanded_panel,24,4,0,20,2.0416666667
+24,retail,domain,TSF,three,1,0,0,1,2
+24,retail,domain,TSF,all13,1,0,0,1,2
+24,retail,domain,TSF Capped,three,1,1,0,0,1
+24,retail,domain,TSF Capped,all13,1,1,0,0,1
+24,retail,domain,TSF Capped,matched3,1,0,0,1,3
+24,retail,domain,TSF Capped,matched5,1,0,0,1,3
+24,retail,domain,TSF Capped,expanded_panel,1,0,0,1,3
+24,retail,domain,TSF Expanded,three,1,1,0,0,1
+24,retail,domain,TSF Expanded,all13,1,1,0,0,1
+24,retail,domain,TSF Expanded,matched3,1,0,0,1,3
+24,retail,domain,TSF Expanded,matched5,1,0,0,1,3
+24,retail,domain,TSF Expanded,expanded_panel,1,0,0,1,3
+24,retail,domain,TSF Expanded Count,three,1,1,0,0,1
+24,retail,domain,TSF Expanded Count,all13,1,1,0,0,1
+24,retail,domain,TSF Expanded Count,matched3,1,1,0,0,1
+24,retail,domain,TSF Expanded Count,matched5,1,1,0,0,1
+24,retail,domain,TSF Expanded Count,expanded_panel,1,1,0,0,1
+24,retail,domain,TSF Expanded Count,count13,1,0,0,1,4
+24,retail,domain,TSF Expanded Count,matched_count,1,0,0,1,4
+24,retail,series,TSF,three,120,56,23,41,1.575
+24,retail,series,TSF,all13,120,18,30,72,2.125
+24,retail,series,TSF Capped,three,120,67,23,30,1.4
+24,retail,series,TSF Capped,all13,120,30,28,62,1.8333333333
+24,retail,series,TSF Capped,matched3,120,51,23,46,1.675
+24,retail,series,TSF Capped,matched5,120,20,28,72,2.1083333333
+24,retail,series,TSF Capped,expanded_panel,120,19,28,73,2.9416666667
+24,retail,series,TSF Expanded,three,120,67,23,30,1.4
+24,retail,series,TSF Expanded,all13,120,30,28,62,1.8333333333
+24,retail,series,TSF Expanded,matched3,120,51,23,46,1.675
+24,retail,series,TSF Expanded,matched5,120,20,28,72,2.1083333333
+24,retail,series,TSF Expanded,expanded_panel,120,19,28,73,2.9416666667
+24,retail,series,TSF Expanded Count,three,120,74,23,23,1.3083333333
+24,retail,series,TSF Expanded Count,all13,120,38,43,39,1.525
+24,retail,series,TSF Expanded Count,matched3,120,62,23,35,1.5166666667
+24,retail,series,TSF Expanded Count,matched5,120,34,40,46,1.7416666667
+24,retail,series,TSF Expanded Count,expanded_panel,120,33,40,47,2.2666666667
+24,retail,series,TSF Expanded Count,count13,120,3,73,44,2.6666666667
+24,retail,series,TSF Expanded Count,matched_count,120,6,74,40,1.8666666667
+24,retail,lead,TSF,three,24,9,0,15,2
+24,retail,lead,TSF,all13,24,6,0,18,2.4583333333
+24,retail,lead,TSF Capped,three,24,12,0,12,1.7916666667
+24,retail,lead,TSF Capped,all13,24,9,0,15,1.9166666667
+24,retail,lead,TSF Capped,matched3,24,7,0,17,2.2916666667
+24,retail,lead,TSF Capped,matched5,24,5,0,19,2.4166666667
+24,retail,lead,TSF Capped,expanded_panel,24,5,0,19,3.3333333333
+24,retail,lead,TSF Expanded,three,24,12,0,12,1.7916666667
+24,retail,lead,TSF Expanded,all13,24,9,0,15,1.9166666667
+24,retail,lead,TSF Expanded,matched3,24,7,0,17,2.2916666667
+24,retail,lead,TSF Expanded,matched5,24,5,0,19,2.4166666667
+24,retail,lead,TSF Expanded,expanded_panel,24,5,0,19,3.3333333333
+24,retail,lead,TSF Expanded Count,three,24,16,0,8,1.5416666667
+24,retail,lead,TSF Expanded Count,all13,24,15,0,9,1.625
+24,retail,lead,TSF Expanded Count,matched3,24,13,0,11,1.875
+24,retail,lead,TSF Expanded Count,matched5,24,13,0,11,1.9583333333
+24,retail,lead,TSF Expanded Count,expanded_panel,24,13,0,11,2.5833333333
+24,retail,lead,TSF Expanded Count,count13,24,1,0,23,4.75
+24,retail,lead,TSF Expanded Count,matched_count,24,0,0,24,3.7083333333

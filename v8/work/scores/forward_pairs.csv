@@ -1,0 +1,223 @@
+period,level,model,reference,n,win,tie,loss
+full,task,Shared TSF,Shared Small,7,4,0,3
+full,task,Shared TSF,Shared Chronos-2,7,0,0,7
+full,task,Shared TSF,Shared Moirai-2,7,2,0,5
+full,task,Shared TSF,Shared TimesFM-2.5,7,3,0,4
+full,task,Shared TSF,Native Chronos-2,7,1,0,6
+full,task,Shared TSF,Native Moirai-2,7,1,0,6
+full,task,Shared TSF,Native TimesFM-2.5,7,2,0,5
+full,task,Shared TSF,Persistence,7,6,0,1
+full,task,Shared TSF,Seasonal,7,4,0,3
+full,task,Adapted TSF,Adapted Small,7,6,0,1
+full,task,Adapted TSF,Adapted Chronos-2,7,3,0,4
+full,task,Adapted TSF,Adapted Moirai-2,7,4,0,3
+full,task,Adapted TSF,Adapted TimesFM-2.5,7,6,0,1
+full,task,Adapted TSF,Native Chronos-2,7,3,0,4
+full,task,Adapted TSF,Native Moirai-2,7,4,0,3
+full,task,Adapted TSF,Native TimesFM-2.5,7,5,0,2
+full,task,Adapted TSF,Persistence,7,7,0,0
+full,task,Adapted TSF,Seasonal,7,5,0,2
+full,task,Adapted TSF,Shared TSF,7,6,1,0
+full,task,Adapted Small,Shared Small,7,6,0,1
+full,task,Adapted Chronos-2,Shared Chronos-2,7,6,1,0
+full,task,Adapted Moirai-2,Shared Moirai-2,7,5,1,1
+full,task,Adapted TimesFM-2.5,Shared TimesFM-2.5,7,5,1,1
+full,task,Corrected TSF,Corrected Small,7,5,0,2
+full,task,Corrected TSF,Corrected Chronos-2,7,3,0,4
+full,task,Corrected TSF,Corrected Moirai-2,7,3,0,4
+full,task,Corrected TSF,Corrected TimesFM-2.5,7,6,0,1
+full,task,Corrected TSF,Native Chronos-2,7,3,0,4
+full,task,Corrected TSF,Native Moirai-2,7,5,0,2
+full,task,Corrected TSF,Native TimesFM-2.5,7,5,0,2
+full,task,Corrected TSF,Persistence,7,7,0,0
+full,task,Corrected TSF,Seasonal,7,5,0,2
+full,task,Corrected TSF,Adapted TSF,7,4,1,2
+full,task,Corrected Small,Adapted Small,7,3,1,3
+full,task,Corrected Chronos-2,Adapted Chronos-2,7,3,1,3
+full,task,Corrected Moirai-2,Adapted Moirai-2,7,6,0,1
+full,task,Corrected TimesFM-2.5,Adapted TimesFM-2.5,7,5,1,1
+full,series,Shared TSF,Shared Small,4031,2144,313,1574
+full,series,Shared TSF,Shared Chronos-2,4031,1280,37,2714
+full,series,Shared TSF,Shared Moirai-2,4031,1471,0,2560
+full,series,Shared TSF,Shared TimesFM-2.5,4031,2185,216,1630
+full,series,Shared TSF,Native Chronos-2,4031,1312,18,2701
+full,series,Shared TSF,Native Moirai-2,4031,1242,0,2789
+full,series,Shared TSF,Native TimesFM-2.5,4031,1110,219,2702
+full,series,Shared TSF,Persistence,4031,2217,318,1496
+full,series,Shared TSF,Seasonal,4031,2196,250,1585
+full,series,Adapted TSF,Adapted Small,4031,1922,245,1864
+full,series,Adapted TSF,Adapted Chronos-2,4031,1435,37,2559
+full,series,Adapted TSF,Adapted Moirai-2,4031,1673,0,2358
+full,series,Adapted TSF,Adapted TimesFM-2.5,4031,2358,216,1457
+full,series,Adapted TSF,Native Chronos-2,4031,1481,18,2532
+full,series,Adapted TSF,Native Moirai-2,4031,1520,0,2511
+full,series,Adapted TSF,Native TimesFM-2.5,4031,1500,219,2312
+full,series,Adapted TSF,Persistence,4031,2285,252,1494
+full,series,Adapted TSF,Seasonal,4031,2353,238,1440
+full,series,Adapted TSF,Shared TSF,4031,2026,576,1429
+full,series,Adapted Small,Shared Small,4031,2351,265,1415
+full,series,Adapted Chronos-2,Shared Chronos-2,4031,1210,2376,445
+full,series,Adapted Moirai-2,Shared Moirai-2,4031,974,2376,681
+full,series,Adapted TimesFM-2.5,Shared TimesFM-2.5,4031,851,2412,768
+full,series,Corrected TSF,Corrected Small,4031,1835,245,1951
+full,series,Corrected TSF,Corrected Chronos-2,4031,1332,37,2662
+full,series,Corrected TSF,Corrected Moirai-2,4031,1602,0,2429
+full,series,Corrected TSF,Corrected TimesFM-2.5,4031,2317,216,1498
+full,series,Corrected TSF,Native Chronos-2,4031,1428,18,2585
+full,series,Corrected TSF,Native Moirai-2,4031,1503,0,2528
+full,series,Corrected TSF,Native TimesFM-2.5,4031,1475,219,2337
+full,series,Corrected TSF,Persistence,4031,2264,241,1526
+full,series,Corrected TSF,Seasonal,4031,2498,238,1295
+full,series,Corrected TSF,Adapted TSF,4031,2274,274,1483
+full,series,Corrected Small,Adapted Small,4031,2284,284,1463
+full,series,Corrected Chronos-2,Adapted Chronos-2,4031,2147,86,1798
+full,series,Corrected Moirai-2,Adapted Moirai-2,4031,2330,2,1699
+full,series,Corrected TimesFM-2.5,Adapted TimesFM-2.5,4031,2751,259,1021
+first,task,Shared TSF,Shared Small,7,5,0,2
+first,task,Shared TSF,Shared Chronos-2,7,0,0,7
+first,task,Shared TSF,Shared Moirai-2,7,1,0,6
+first,task,Shared TSF,Shared TimesFM-2.5,7,2,0,5
+first,task,Shared TSF,Native Chronos-2,7,0,0,7
+first,task,Shared TSF,Native Moirai-2,7,0,0,7
+first,task,Shared TSF,Native TimesFM-2.5,7,2,0,5
+first,task,Shared TSF,Persistence,7,7,0,0
+first,task,Shared TSF,Seasonal,7,4,0,3
+first,task,Adapted TSF,Adapted Small,7,5,0,2
+first,task,Adapted TSF,Adapted Chronos-2,7,3,0,4
+first,task,Adapted TSF,Adapted Moirai-2,7,3,0,4
+first,task,Adapted TSF,Adapted TimesFM-2.5,7,5,0,2
+first,task,Adapted TSF,Native Chronos-2,7,3,0,4
+first,task,Adapted TSF,Native Moirai-2,7,4,0,3
+first,task,Adapted TSF,Native TimesFM-2.5,7,3,0,4
+first,task,Adapted TSF,Persistence,7,7,0,0
+first,task,Adapted TSF,Seasonal,7,5,0,2
+first,task,Adapted TSF,Shared TSF,7,6,1,0
+first,task,Adapted Small,Shared Small,7,6,0,1
+first,task,Adapted Chronos-2,Shared Chronos-2,7,4,1,2
+first,task,Adapted Moirai-2,Shared Moirai-2,7,5,1,1
+first,task,Adapted TimesFM-2.5,Shared TimesFM-2.5,7,5,1,1
+first,task,Corrected TSF,Corrected Small,7,5,0,2
+first,task,Corrected TSF,Corrected Chronos-2,7,3,0,4
+first,task,Corrected TSF,Corrected Moirai-2,7,3,0,4
+first,task,Corrected TSF,Corrected TimesFM-2.5,7,5,0,2
+first,task,Corrected TSF,Native Chronos-2,7,3,0,4
+first,task,Corrected TSF,Native Moirai-2,7,4,0,3
+first,task,Corrected TSF,Native TimesFM-2.5,7,3,0,4
+first,task,Corrected TSF,Persistence,7,7,0,0
+first,task,Corrected TSF,Seasonal,7,5,0,2
+first,task,Corrected TSF,Adapted TSF,7,0,7,0
+first,task,Corrected Small,Adapted Small,7,0,7,0
+first,task,Corrected Chronos-2,Adapted Chronos-2,7,0,7,0
+first,task,Corrected Moirai-2,Adapted Moirai-2,7,0,7,0
+first,task,Corrected TimesFM-2.5,Adapted TimesFM-2.5,7,0,7,0
+first,series,Shared TSF,Shared Small,4031,1976,348,1707
+first,series,Shared TSF,Shared Chronos-2,4031,1221,35,2775
+first,series,Shared TSF,Shared Moirai-2,4031,1456,0,2575
+first,series,Shared TSF,Shared TimesFM-2.5,4031,1937,216,1878
+first,series,Shared TSF,Native Chronos-2,4031,1239,36,2756
+first,series,Shared TSF,Native Moirai-2,4031,1298,0,2733
+first,series,Shared TSF,Native TimesFM-2.5,4031,1179,222,2630
+first,series,Shared TSF,Persistence,4031,2228,331,1472
+first,series,Shared TSF,Seasonal,4031,2265,251,1515
+first,series,Adapted TSF,Adapted Small,4031,1919,258,1854
+first,series,Adapted TSF,Adapted Chronos-2,4031,1412,35,2584
+first,series,Adapted TSF,Adapted Moirai-2,4031,1759,0,2272
+first,series,Adapted TSF,Adapted TimesFM-2.5,4031,2373,216,1442
+first,series,Adapted TSF,Native Chronos-2,4031,1412,36,2583
+first,series,Adapted TSF,Native Moirai-2,4031,1599,0,2432
+first,series,Adapted TSF,Native TimesFM-2.5,4031,1457,222,2352
+first,series,Adapted TSF,Persistence,4031,2322,255,1454
+first,series,Adapted TSF,Seasonal,4031,2405,238,1388
+first,series,Adapted TSF,Shared TSF,4031,2018,593,1420
+first,series,Adapted Small,Shared Small,4031,2291,272,1468
+first,series,Adapted Chronos-2,Shared Chronos-2,4031,918,2379,734
+first,series,Adapted Moirai-2,Shared Moirai-2,4031,951,2376,704
+first,series,Adapted TimesFM-2.5,Shared TimesFM-2.5,4031,726,2412,893
+first,series,Corrected TSF,Corrected Small,4031,1919,258,1854
+first,series,Corrected TSF,Corrected Chronos-2,4031,1412,35,2584
+first,series,Corrected TSF,Corrected Moirai-2,4031,1759,0,2272
+first,series,Corrected TSF,Corrected TimesFM-2.5,4031,2373,216,1442
+first,series,Corrected TSF,Native Chronos-2,4031,1412,36,2583
+first,series,Corrected TSF,Native Moirai-2,4031,1599,0,2432
+first,series,Corrected TSF,Native TimesFM-2.5,4031,1457,222,2352
+first,series,Corrected TSF,Persistence,4031,2322,255,1454
+first,series,Corrected TSF,Seasonal,4031,2405,238,1388
+first,series,Corrected TSF,Adapted TSF,4031,0,4031,0
+first,series,Corrected Small,Adapted Small,4031,0,4031,0
+first,series,Corrected Chronos-2,Adapted Chronos-2,4031,0,4031,0
+first,series,Corrected Moirai-2,Adapted Moirai-2,4031,0,4031,0
+first,series,Corrected TimesFM-2.5,Adapted TimesFM-2.5,4031,0,4031,0
+second,task,Shared TSF,Shared Small,7,4,0,3
+second,task,Shared TSF,Shared Chronos-2,7,2,0,5
+second,task,Shared TSF,Shared Moirai-2,7,2,0,5
+second,task,Shared TSF,Shared TimesFM-2.5,7,4,0,3
+second,task,Shared TSF,Native Chronos-2,7,1,0,6
+second,task,Shared TSF,Native Moirai-2,7,1,0,6
+second,task,Shared TSF,Native TimesFM-2.5,7,1,0,6
+second,task,Shared TSF,Persistence,7,6,0,1
+second,task,Shared TSF,Seasonal,7,3,0,4
+second,task,Adapted TSF,Adapted Small,7,4,0,3
+second,task,Adapted TSF,Adapted Chronos-2,7,4,0,3
+second,task,Adapted TSF,Adapted Moirai-2,7,4,0,3
+second,task,Adapted TSF,Adapted TimesFM-2.5,7,6,0,1
+second,task,Adapted TSF,Native Chronos-2,7,3,0,4
+second,task,Adapted TSF,Native Moirai-2,7,5,0,2
+second,task,Adapted TSF,Native TimesFM-2.5,7,5,0,2
+second,task,Adapted TSF,Persistence,7,7,0,0
+second,task,Adapted TSF,Seasonal,7,5,0,2
+second,task,Adapted TSF,Shared TSF,7,6,1,0
+second,task,Adapted Small,Shared Small,7,6,0,1
+second,task,Adapted Chronos-2,Shared Chronos-2,7,6,1,0
+second,task,Adapted Moirai-2,Shared Moirai-2,7,5,1,1
+second,task,Adapted TimesFM-2.5,Shared TimesFM-2.5,7,5,1,1
+second,task,Corrected TSF,Corrected Small,7,4,0,3
+second,task,Corrected TSF,Corrected Chronos-2,7,4,0,3
+second,task,Corrected TSF,Corrected Moirai-2,7,3,0,4
+second,task,Corrected TSF,Corrected TimesFM-2.5,7,6,0,1
+second,task,Corrected TSF,Native Chronos-2,7,3,0,4
+second,task,Corrected TSF,Native Moirai-2,7,5,0,2
+second,task,Corrected TSF,Native TimesFM-2.5,7,5,0,2
+second,task,Corrected TSF,Persistence,7,7,0,0
+second,task,Corrected TSF,Seasonal,7,7,0,0
+second,task,Corrected TSF,Adapted TSF,7,4,1,2
+second,task,Corrected Small,Adapted Small,7,3,1,3
+second,task,Corrected Chronos-2,Adapted Chronos-2,7,3,1,3
+second,task,Corrected Moirai-2,Adapted Moirai-2,7,6,0,1
+second,task,Corrected TimesFM-2.5,Adapted TimesFM-2.5,7,5,1,1
+second,series,Shared TSF,Shared Small,4031,2175,331,1525
+second,series,Shared TSF,Shared Chronos-2,4031,1388,37,2606
+second,series,Shared TSF,Shared Moirai-2,4031,1489,0,2542
+second,series,Shared TSF,Shared TimesFM-2.5,4031,2334,216,1481
+second,series,Shared TSF,Native Chronos-2,4031,1443,2,2586
+second,series,Shared TSF,Native Moirai-2,4031,1313,0,2718
+second,series,Shared TSF,Native TimesFM-2.5,4031,1123,219,2689
+second,series,Shared TSF,Persistence,4031,2096,334,1601
+second,series,Shared TSF,Seasonal,4031,2200,254,1577
+second,series,Adapted TSF,Adapted Small,4031,1938,256,1837
+second,series,Adapted TSF,Adapted Chronos-2,4031,1588,37,2406
+second,series,Adapted TSF,Adapted Moirai-2,4031,1694,0,2337
+second,series,Adapted TSF,Adapted TimesFM-2.5,4031,2347,216,1468
+second,series,Adapted TSF,Native Chronos-2,4031,1656,2,2373
+second,series,Adapted TSF,Native Moirai-2,4031,1606,0,2425
+second,series,Adapted TSF,Native TimesFM-2.5,4031,1499,219,2313
+second,series,Adapted TSF,Persistence,4031,2223,256,1552
+second,series,Adapted TSF,Seasonal,4031,2382,241,1408
+second,series,Adapted TSF,Shared TSF,4031,1980,582,1469
+second,series,Adapted Small,Shared Small,4031,2387,294,1350
+second,series,Adapted Chronos-2,Shared Chronos-2,4031,1248,2377,406
+second,series,Adapted Moirai-2,Shared Moirai-2,4031,959,2376,696
+second,series,Adapted TimesFM-2.5,Shared TimesFM-2.5,4031,930,2412,689
+second,series,Corrected TSF,Corrected Small,4031,1863,256,1912
+second,series,Corrected TSF,Corrected Chronos-2,4031,1435,37,2559
+second,series,Corrected TSF,Corrected Moirai-2,4031,1600,0,2431
+second,series,Corrected TSF,Corrected TimesFM-2.5,4031,2249,216,1566
+second,series,Corrected TSF,Native Chronos-2,4031,1618,2,2411
+second,series,Corrected TSF,Native Moirai-2,4031,1673,0,2358
+second,series,Corrected TSF,Native TimesFM-2.5,4031,1500,219,2312
+second,series,Corrected TSF,Persistence,4031,2221,244,1566
+second,series,Corrected TSF,Seasonal,4031,2690,241,1100
+second,series,Corrected TSF,Adapted TSF,4031,2274,274,1483
+second,series,Corrected Small,Adapted Small,4031,2284,284,1463
+second,series,Corrected Chronos-2,Adapted Chronos-2,4031,2150,83,1798
+second,series,Corrected Moirai-2,Adapted Moirai-2,4031,2330,2,1699
+second,series,Corrected TimesFM-2.5,Adapted TimesFM-2.5,4031,2751,259,1021

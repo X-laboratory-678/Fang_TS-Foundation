@@ -1,0 +1,3 @@
+subset,peer,tsf,small,diff,lo,hi,left_fraction,doubled_tail,wins,n_series,n_domains,domain_wins
+six,Small_v25_LODO,1.0290817881,1.2649317841,0.23584999594,0.19257067665,0.27895326215,0,0,32,42,6,5
+nonbike,Small_v25_LODO,0.81968562423,1.0360974771,0.21641185285,0.16447666969,0.2681357723,0,0,31,41,5,4

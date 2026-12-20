@@ -1,0 +1,1261 @@
+h,level,model,comparator,n,win,tie,loss
+3,domain,TSF,Chronos-2,6,4,0,2
+3,domain,TSF,Chronos-2 Capped,6,4,0,2
+3,domain,TSF,Chronos-2 Expanded,6,3,0,3
+3,domain,TSF,Context only,6,3,0,3
+3,domain,TSF,DLinear,6,6,0,0
+3,domain,TSF,LSTM,6,6,0,0
+3,domain,TSF,LightGBM,6,6,0,0
+3,domain,TSF,Local only,6,2,0,4
+3,domain,TSF,Moirai-2,6,5,0,1
+3,domain,TSF,Moirai-2 Capped,6,4,0,2
+3,domain,TSF,Moirai-2 Expanded,6,3,0,3
+3,domain,TSF,PatchTST,6,6,0,0
+3,domain,TSF,Persistence,6,6,0,0
+3,domain,TSF,Persistence Capped,6,6,0,0
+3,domain,TSF,Persistence Expanded,6,6,0,0
+3,domain,TSF,Ridge,6,6,0,0
+3,domain,TSF,Seasonal,6,6,0,0
+3,domain,TSF,Small,6,5,0,1
+3,domain,TSF,Small Capped,6,2,0,4
+3,domain,TSF,Small Expanded,6,2,0,4
+3,domain,TSF,TSF Capped,6,2,0,4
+3,domain,TSF,TSF Expanded,6,2,0,4
+3,domain,TSF,Temporal only,6,4,0,2
+3,domain,TSF,Time-LLM,6,6,0,0
+3,domain,TSF,TimesFM-2.5,6,6,0,0
+3,domain,TSF,TimesFM-2.5 Capped,6,6,0,0
+3,domain,TSF,TimesFM-2.5 Expanded,6,5,0,1
+3,domain,TSF,Transformer,6,6,0,0
+3,domain,TSF Capped,Chronos-2,6,5,0,1
+3,domain,TSF Capped,Chronos-2 Capped,6,4,0,2
+3,domain,TSF Capped,Chronos-2 Expanded,6,3,0,3
+3,domain,TSF Capped,Context only,6,5,0,1
+3,domain,TSF Capped,DLinear,6,6,0,0
+3,domain,TSF Capped,LSTM,6,6,0,0
+3,domain,TSF Capped,LightGBM,6,6,0,0
+3,domain,TSF Capped,Local only,6,3,0,3
+3,domain,TSF Capped,Moirai-2,6,5,0,1
+3,domain,TSF Capped,Moirai-2 Capped,6,5,0,1
+3,domain,TSF Capped,Moirai-2 Expanded,6,4,0,2
+3,domain,TSF Capped,PatchTST,6,6,0,0
+3,domain,TSF Capped,Persistence,6,6,0,0
+3,domain,TSF Capped,Persistence Capped,6,6,0,0
+3,domain,TSF Capped,Persistence Expanded,6,6,0,0
+3,domain,TSF Capped,Ridge,6,6,0,0
+3,domain,TSF Capped,Seasonal,6,6,0,0
+3,domain,TSF Capped,Small,6,5,0,1
+3,domain,TSF Capped,Small Capped,6,5,0,1
+3,domain,TSF Capped,Small Expanded,6,3,0,3
+3,domain,TSF Capped,TSF,6,4,0,2
+3,domain,TSF Capped,TSF Expanded,6,0,2,4
+3,domain,TSF Capped,Temporal only,6,5,0,1
+3,domain,TSF Capped,Time-LLM,6,6,0,0
+3,domain,TSF Capped,TimesFM-2.5,6,6,0,0
+3,domain,TSF Capped,TimesFM-2.5 Capped,6,6,0,0
+3,domain,TSF Capped,TimesFM-2.5 Expanded,6,5,0,1
+3,domain,TSF Capped,Transformer,6,6,0,0
+3,domain,TSF Expanded,Chronos-2,6,5,0,1
+3,domain,TSF Expanded,Chronos-2 Capped,6,5,0,1
+3,domain,TSF Expanded,Chronos-2 Expanded,6,4,0,2
+3,domain,TSF Expanded,Context only,6,6,0,0
+3,domain,TSF Expanded,DLinear,6,6,0,0
+3,domain,TSF Expanded,LSTM,6,6,0,0
+3,domain,TSF Expanded,LightGBM,6,6,0,0
+3,domain,TSF Expanded,Local only,6,4,0,2
+3,domain,TSF Expanded,Moirai-2,6,5,0,1
+3,domain,TSF Expanded,Moirai-2 Capped,6,5,0,1
+3,domain,TSF Expanded,Moirai-2 Expanded,6,5,0,1
+3,domain,TSF Expanded,PatchTST,6,6,0,0
+3,domain,TSF Expanded,Persistence,6,6,0,0
+3,domain,TSF Expanded,Persistence Capped,6,6,0,0
+3,domain,TSF Expanded,Persistence Expanded,6,6,0,0
+3,domain,TSF Expanded,Ridge,6,6,0,0
+3,domain,TSF Expanded,Seasonal,6,6,0,0
+3,domain,TSF Expanded,Small,6,6,0,0
+3,domain,TSF Expanded,Small Capped,6,6,0,0
+3,domain,TSF Expanded,Small Expanded,6,5,0,1
+3,domain,TSF Expanded,TSF,6,4,0,2
+3,domain,TSF Expanded,TSF Capped,6,4,2,0
+3,domain,TSF Expanded,Temporal only,6,5,0,1
+3,domain,TSF Expanded,Time-LLM,6,6,0,0
+3,domain,TSF Expanded,TimesFM-2.5,6,6,0,0
+3,domain,TSF Expanded,TimesFM-2.5 Capped,6,6,0,0
+3,domain,TSF Expanded,TimesFM-2.5 Expanded,6,6,0,0
+3,domain,TSF Expanded,Transformer,6,6,0,0
+3,series,TSF,Chronos-2,42,32,0,10
+3,series,TSF,Chronos-2 Capped,42,24,0,18
+3,series,TSF,Chronos-2 Expanded,42,20,0,22
+3,series,TSF,Context only,42,28,1,13
+3,series,TSF,DLinear,42,42,0,0
+3,series,TSF,LSTM,42,39,0,3
+3,series,TSF,LightGBM,42,42,0,0
+3,series,TSF,Local only,42,22,1,19
+3,series,TSF,Moirai-2,42,34,0,8
+3,series,TSF,Moirai-2 Capped,42,26,0,16
+3,series,TSF,Moirai-2 Expanded,42,25,0,17
+3,series,TSF,PatchTST,42,42,0,0
+3,series,TSF,Persistence,42,36,2,4
+3,series,TSF,Persistence Capped,42,35,2,5
+3,series,TSF,Persistence Expanded,42,32,2,8
+3,series,TSF,Ridge,42,42,0,0
+3,series,TSF,Seasonal,42,39,2,1
+3,series,TSF,Small,42,28,3,11
+3,series,TSF,Small Capped,42,20,1,21
+3,series,TSF,Small Expanded,42,18,1,23
+3,series,TSF,TSF Capped,42,16,1,25
+3,series,TSF,TSF Expanded,42,14,1,27
+3,series,TSF,Temporal only,42,28,1,13
+3,series,TSF,Time-LLM,42,42,0,0
+3,series,TSF,TimesFM-2.5,42,36,1,5
+3,series,TSF,TimesFM-2.5 Capped,42,31,1,10
+3,series,TSF,TimesFM-2.5 Expanded,42,28,1,13
+3,series,TSF,Transformer,42,41,0,1
+3,series,TSF Capped,Chronos-2,42,33,0,9
+3,series,TSF Capped,Chronos-2 Capped,42,28,0,14
+3,series,TSF Capped,Chronos-2 Expanded,42,24,0,18
+3,series,TSF Capped,Context only,42,28,1,13
+3,series,TSF Capped,DLinear,42,42,0,0
+3,series,TSF Capped,LSTM,42,40,0,2
+3,series,TSF Capped,LightGBM,42,42,0,0
+3,series,TSF Capped,Local only,42,24,1,17
+3,series,TSF Capped,Moirai-2,42,33,0,9
+3,series,TSF Capped,Moirai-2 Capped,42,31,0,11
+3,series,TSF Capped,Moirai-2 Expanded,42,26,0,16
+3,series,TSF Capped,PatchTST,42,42,0,0
+3,series,TSF Capped,Persistence,42,35,1,6
+3,series,TSF Capped,Persistence Capped,42,36,1,5
+3,series,TSF Capped,Persistence Expanded,42,32,1,9
+3,series,TSF Capped,Ridge,42,42,0,0
+3,series,TSF Capped,Seasonal,42,39,1,2
+3,series,TSF Capped,Small,42,25,1,16
+3,series,TSF Capped,Small Capped,42,25,3,14
+3,series,TSF Capped,Small Expanded,42,19,3,20
+3,series,TSF Capped,TSF,42,25,1,16
+3,series,TSF Capped,TSF Expanded,42,4,19,19
+3,series,TSF Capped,Temporal only,42,30,1,11
+3,series,TSF Capped,Time-LLM,42,42,0,0
+3,series,TSF Capped,TimesFM-2.5,42,38,1,3
+3,series,TSF Capped,TimesFM-2.5 Capped,42,34,1,7
+3,series,TSF Capped,TimesFM-2.5 Expanded,42,31,1,10
+3,series,TSF Capped,Transformer,42,41,0,1
+3,series,TSF Expanded,Chronos-2,42,36,0,6
+3,series,TSF Expanded,Chronos-2 Capped,42,33,0,9
+3,series,TSF Expanded,Chronos-2 Expanded,42,30,0,12
+3,series,TSF Expanded,Context only,42,34,1,7
+3,series,TSF Expanded,DLinear,42,42,0,0
+3,series,TSF Expanded,LSTM,42,40,0,2
+3,series,TSF Expanded,LightGBM,42,42,0,0
+3,series,TSF Expanded,Local only,42,27,1,14
+3,series,TSF Expanded,Moirai-2,42,34,0,8
+3,series,TSF Expanded,Moirai-2 Capped,42,32,0,10
+3,series,TSF Expanded,Moirai-2 Expanded,42,32,0,10
+3,series,TSF Expanded,PatchTST,42,42,0,0
+3,series,TSF Expanded,Persistence,42,34,1,7
+3,series,TSF Expanded,Persistence Capped,42,35,1,6
+3,series,TSF Expanded,Persistence Expanded,42,35,1,6
+3,series,TSF Expanded,Ridge,42,42,0,0
+3,series,TSF Expanded,Seasonal,42,39,1,2
+3,series,TSF Expanded,Small,42,29,1,12
+3,series,TSF Expanded,Small Capped,42,31,3,8
+3,series,TSF Expanded,Small Expanded,42,26,3,13
+3,series,TSF Expanded,TSF,42,27,1,14
+3,series,TSF Expanded,TSF Capped,42,19,19,4
+3,series,TSF Expanded,Temporal only,42,33,1,8
+3,series,TSF Expanded,Time-LLM,42,42,0,0
+3,series,TSF Expanded,TimesFM-2.5,42,38,1,3
+3,series,TSF Expanded,TimesFM-2.5 Capped,42,36,1,5
+3,series,TSF Expanded,TimesFM-2.5 Expanded,42,35,1,6
+3,series,TSF Expanded,Transformer,42,42,0,0
+3,unit,TSF,Chronos-2,14,10,0,4
+3,unit,TSF,Chronos-2 Capped,14,6,0,8
+3,unit,TSF,Chronos-2 Expanded,14,5,0,9
+3,unit,TSF,Context only,14,10,0,4
+3,unit,TSF,DLinear,14,14,0,0
+3,unit,TSF,LSTM,14,14,0,0
+3,unit,TSF,LightGBM,14,14,0,0
+3,unit,TSF,Local only,14,7,0,7
+3,unit,TSF,Moirai-2,14,13,0,1
+3,unit,TSF,Moirai-2 Capped,14,11,0,3
+3,unit,TSF,Moirai-2 Expanded,14,9,0,5
+3,unit,TSF,PatchTST,14,14,0,0
+3,unit,TSF,Persistence,14,13,0,1
+3,unit,TSF,Persistence Capped,14,14,0,0
+3,unit,TSF,Persistence Expanded,14,14,0,0
+3,unit,TSF,Ridge,14,14,0,0
+3,unit,TSF,Seasonal,14,14,0,0
+3,unit,TSF,Small,14,11,0,3
+3,unit,TSF,Small Capped,14,6,0,8
+3,unit,TSF,Small Expanded,14,5,0,9
+3,unit,TSF,TSF Capped,14,5,0,9
+3,unit,TSF,TSF Expanded,14,5,0,9
+3,unit,TSF,Temporal only,14,11,0,3
+3,unit,TSF,Time-LLM,14,14,0,0
+3,unit,TSF,TimesFM-2.5,14,12,0,2
+3,unit,TSF,TimesFM-2.5 Capped,14,11,0,3
+3,unit,TSF,TimesFM-2.5 Expanded,14,10,0,4
+3,unit,TSF,Transformer,14,14,0,0
+3,unit,TSF Capped,Chronos-2,14,13,0,1
+3,unit,TSF Capped,Chronos-2 Capped,14,7,0,7
+3,unit,TSF Capped,Chronos-2 Expanded,14,6,0,8
+3,unit,TSF Capped,Context only,14,11,0,3
+3,unit,TSF Capped,DLinear,14,14,0,0
+3,unit,TSF Capped,LSTM,14,14,0,0
+3,unit,TSF Capped,LightGBM,14,14,0,0
+3,unit,TSF Capped,Local only,14,8,0,6
+3,unit,TSF Capped,Moirai-2,14,13,0,1
+3,unit,TSF Capped,Moirai-2 Capped,14,11,0,3
+3,unit,TSF Capped,Moirai-2 Expanded,14,10,0,4
+3,unit,TSF Capped,PatchTST,14,14,0,0
+3,unit,TSF Capped,Persistence,14,10,0,4
+3,unit,TSF Capped,Persistence Capped,14,13,0,1
+3,unit,TSF Capped,Persistence Expanded,14,13,0,1
+3,unit,TSF Capped,Ridge,14,14,0,0
+3,unit,TSF Capped,Seasonal,14,14,0,0
+3,unit,TSF Capped,Small,14,11,0,3
+3,unit,TSF Capped,Small Capped,14,10,0,4
+3,unit,TSF Capped,Small Expanded,14,7,0,7
+3,unit,TSF Capped,TSF,14,9,0,5
+3,unit,TSF Capped,TSF Expanded,14,0,8,6
+3,unit,TSF Capped,Temporal only,14,12,0,2
+3,unit,TSF Capped,Time-LLM,14,14,0,0
+3,unit,TSF Capped,TimesFM-2.5,14,12,0,2
+3,unit,TSF Capped,TimesFM-2.5 Capped,14,11,0,3
+3,unit,TSF Capped,TimesFM-2.5 Expanded,14,10,0,4
+3,unit,TSF Capped,Transformer,14,14,0,0
+3,unit,TSF Expanded,Chronos-2,14,14,0,0
+3,unit,TSF Expanded,Chronos-2 Capped,14,10,0,4
+3,unit,TSF Expanded,Chronos-2 Expanded,14,8,0,6
+3,unit,TSF Expanded,Context only,14,12,0,2
+3,unit,TSF Expanded,DLinear,14,14,0,0
+3,unit,TSF Expanded,LSTM,14,14,0,0
+3,unit,TSF Expanded,LightGBM,14,14,0,0
+3,unit,TSF Expanded,Local only,14,10,0,4
+3,unit,TSF Expanded,Moirai-2,14,13,0,1
+3,unit,TSF Expanded,Moirai-2 Capped,14,11,0,3
+3,unit,TSF Expanded,Moirai-2 Expanded,14,11,0,3
+3,unit,TSF Expanded,PatchTST,14,14,0,0
+3,unit,TSF Expanded,Persistence,14,10,0,4
+3,unit,TSF Expanded,Persistence Capped,14,13,0,1
+3,unit,TSF Expanded,Persistence Expanded,14,13,0,1
+3,unit,TSF Expanded,Ridge,14,14,0,0
+3,unit,TSF Expanded,Seasonal,14,14,0,0
+3,unit,TSF Expanded,Small,14,12,0,2
+3,unit,TSF Expanded,Small Capped,14,12,0,2
+3,unit,TSF Expanded,Small Expanded,14,11,0,3
+3,unit,TSF Expanded,TSF,14,9,0,5
+3,unit,TSF Expanded,TSF Capped,14,6,8,0
+3,unit,TSF Expanded,Temporal only,14,13,0,1
+3,unit,TSF Expanded,Time-LLM,14,14,0,0
+3,unit,TSF Expanded,TimesFM-2.5,14,12,0,2
+3,unit,TSF Expanded,TimesFM-2.5 Capped,14,12,0,2
+3,unit,TSF Expanded,TimesFM-2.5 Expanded,14,12,0,2
+3,unit,TSF Expanded,Transformer,14,14,0,0
+3,lead,TSF,Chronos-2,3,3,0,0
+3,lead,TSF,Chronos-2 Capped,3,1,0,2
+3,lead,TSF,Chronos-2 Expanded,3,1,0,2
+3,lead,TSF,Context only,3,1,0,2
+3,lead,TSF,DLinear,3,3,0,0
+3,lead,TSF,LSTM,3,3,0,0
+3,lead,TSF,LightGBM,3,3,0,0
+3,lead,TSF,Local only,3,0,0,3
+3,lead,TSF,Moirai-2,3,3,0,0
+3,lead,TSF,Moirai-2 Capped,3,3,0,0
+3,lead,TSF,Moirai-2 Expanded,3,2,0,1
+3,lead,TSF,PatchTST,3,3,0,0
+3,lead,TSF,Persistence,3,3,0,0
+3,lead,TSF,Persistence Capped,3,3,0,0
+3,lead,TSF,Persistence Expanded,3,3,0,0
+3,lead,TSF,Ridge,3,3,0,0
+3,lead,TSF,Seasonal,3,3,0,0
+3,lead,TSF,Small,3,3,0,0
+3,lead,TSF,Small Capped,3,0,0,3
+3,lead,TSF,Small Expanded,3,0,0,3
+3,lead,TSF,TSF Capped,3,0,0,3
+3,lead,TSF,TSF Expanded,3,0,0,3
+3,lead,TSF,Temporal only,3,3,0,0
+3,lead,TSF,Time-LLM,3,3,0,0
+3,lead,TSF,TimesFM-2.5,3,3,0,0
+3,lead,TSF,TimesFM-2.5 Capped,3,3,0,0
+3,lead,TSF,TimesFM-2.5 Expanded,3,3,0,0
+3,lead,TSF,Transformer,3,3,0,0
+3,lead,TSF Capped,Chronos-2,3,3,0,0
+3,lead,TSF Capped,Chronos-2 Capped,3,3,0,0
+3,lead,TSF Capped,Chronos-2 Expanded,3,3,0,0
+3,lead,TSF Capped,Context only,3,3,0,0
+3,lead,TSF Capped,DLinear,3,3,0,0
+3,lead,TSF Capped,LSTM,3,3,0,0
+3,lead,TSF Capped,LightGBM,3,3,0,0
+3,lead,TSF Capped,Local only,3,1,0,2
+3,lead,TSF Capped,Moirai-2,3,3,0,0
+3,lead,TSF Capped,Moirai-2 Capped,3,3,0,0
+3,lead,TSF Capped,Moirai-2 Expanded,3,3,0,0
+3,lead,TSF Capped,PatchTST,3,3,0,0
+3,lead,TSF Capped,Persistence,3,3,0,0
+3,lead,TSF Capped,Persistence Capped,3,3,0,0
+3,lead,TSF Capped,Persistence Expanded,3,3,0,0
+3,lead,TSF Capped,Ridge,3,3,0,0
+3,lead,TSF Capped,Seasonal,3,3,0,0
+3,lead,TSF Capped,Small,3,3,0,0
+3,lead,TSF Capped,Small Capped,3,3,0,0
+3,lead,TSF Capped,Small Expanded,3,0,0,3
+3,lead,TSF Capped,TSF,3,3,0,0
+3,lead,TSF Capped,TSF Expanded,3,0,0,3
+3,lead,TSF Capped,Temporal only,3,3,0,0
+3,lead,TSF Capped,Time-LLM,3,3,0,0
+3,lead,TSF Capped,TimesFM-2.5,3,3,0,0
+3,lead,TSF Capped,TimesFM-2.5 Capped,3,3,0,0
+3,lead,TSF Capped,TimesFM-2.5 Expanded,3,3,0,0
+3,lead,TSF Capped,Transformer,3,3,0,0
+3,lead,TSF Expanded,Chronos-2,3,3,0,0
+3,lead,TSF Expanded,Chronos-2 Capped,3,3,0,0
+3,lead,TSF Expanded,Chronos-2 Expanded,3,3,0,0
+3,lead,TSF Expanded,Context only,3,3,0,0
+3,lead,TSF Expanded,DLinear,3,3,0,0
+3,lead,TSF Expanded,LSTM,3,3,0,0
+3,lead,TSF Expanded,LightGBM,3,3,0,0
+3,lead,TSF Expanded,Local only,3,3,0,0
+3,lead,TSF Expanded,Moirai-2,3,3,0,0
+3,lead,TSF Expanded,Moirai-2 Capped,3,3,0,0
+3,lead,TSF Expanded,Moirai-2 Expanded,3,3,0,0
+3,lead,TSF Expanded,PatchTST,3,3,0,0
+3,lead,TSF Expanded,Persistence,3,3,0,0
+3,lead,TSF Expanded,Persistence Capped,3,3,0,0
+3,lead,TSF Expanded,Persistence Expanded,3,3,0,0
+3,lead,TSF Expanded,Ridge,3,3,0,0
+3,lead,TSF Expanded,Seasonal,3,3,0,0
+3,lead,TSF Expanded,Small,3,3,0,0
+3,lead,TSF Expanded,Small Capped,3,3,0,0
+3,lead,TSF Expanded,Small Expanded,3,3,0,0
+3,lead,TSF Expanded,TSF,3,3,0,0
+3,lead,TSF Expanded,TSF Capped,3,3,0,0
+3,lead,TSF Expanded,Temporal only,3,3,0,0
+3,lead,TSF Expanded,Time-LLM,3,3,0,0
+3,lead,TSF Expanded,TimesFM-2.5,3,3,0,0
+3,lead,TSF Expanded,TimesFM-2.5 Capped,3,3,0,0
+3,lead,TSF Expanded,TimesFM-2.5 Expanded,3,3,0,0
+3,lead,TSF Expanded,Transformer,3,3,0,0
+3,domain_lead,TSF,Chronos-2,18,15,0,3
+3,domain_lead,TSF,Chronos-2 Capped,18,11,0,7
+3,domain_lead,TSF,Chronos-2 Expanded,18,10,0,8
+3,domain_lead,TSF,Context only,18,12,0,6
+3,domain_lead,TSF,DLinear,18,18,0,0
+3,domain_lead,TSF,LSTM,18,18,0,0
+3,domain_lead,TSF,LightGBM,18,18,0,0
+3,domain_lead,TSF,Local only,18,6,0,12
+3,domain_lead,TSF,Moirai-2,18,15,0,3
+3,domain_lead,TSF,Moirai-2 Capped,18,12,0,6
+3,domain_lead,TSF,Moirai-2 Expanded,18,8,0,10
+3,domain_lead,TSF,PatchTST,18,18,0,0
+3,domain_lead,TSF,Persistence,18,18,0,0
+3,domain_lead,TSF,Persistence Capped,18,18,0,0
+3,domain_lead,TSF,Persistence Expanded,18,17,0,1
+3,domain_lead,TSF,Ridge,18,18,0,0
+3,domain_lead,TSF,Seasonal,18,18,0,0
+3,domain_lead,TSF,Small,18,14,0,4
+3,domain_lead,TSF,Small Capped,18,5,0,13
+3,domain_lead,TSF,Small Expanded,18,4,0,14
+3,domain_lead,TSF,TSF Capped,18,4,0,14
+3,domain_lead,TSF,TSF Expanded,18,4,0,14
+3,domain_lead,TSF,Temporal only,18,12,0,6
+3,domain_lead,TSF,Time-LLM,18,18,0,0
+3,domain_lead,TSF,TimesFM-2.5,18,18,0,0
+3,domain_lead,TSF,TimesFM-2.5 Capped,18,17,0,1
+3,domain_lead,TSF,TimesFM-2.5 Expanded,18,14,0,4
+3,domain_lead,TSF,Transformer,18,18,0,0
+3,domain_lead,TSF Capped,Chronos-2,18,16,0,2
+3,domain_lead,TSF Capped,Chronos-2 Capped,18,12,0,6
+3,domain_lead,TSF Capped,Chronos-2 Expanded,18,10,0,8
+3,domain_lead,TSF Capped,Context only,18,16,0,2
+3,domain_lead,TSF Capped,DLinear,18,18,0,0
+3,domain_lead,TSF Capped,LSTM,18,18,0,0
+3,domain_lead,TSF Capped,LightGBM,18,18,0,0
+3,domain_lead,TSF Capped,Local only,18,9,0,9
+3,domain_lead,TSF Capped,Moirai-2,18,16,0,2
+3,domain_lead,TSF Capped,Moirai-2 Capped,18,13,0,5
+3,domain_lead,TSF Capped,Moirai-2 Expanded,18,11,0,7
+3,domain_lead,TSF Capped,PatchTST,18,18,0,0
+3,domain_lead,TSF Capped,Persistence,18,17,0,1
+3,domain_lead,TSF Capped,Persistence Capped,18,18,0,0
+3,domain_lead,TSF Capped,Persistence Expanded,18,17,0,1
+3,domain_lead,TSF Capped,Ridge,18,18,0,0
+3,domain_lead,TSF Capped,Seasonal,18,18,0,0
+3,domain_lead,TSF Capped,Small,18,16,0,2
+3,domain_lead,TSF Capped,Small Capped,18,12,0,6
+3,domain_lead,TSF Capped,Small Expanded,18,7,0,11
+3,domain_lead,TSF Capped,TSF,18,14,0,4
+3,domain_lead,TSF Capped,TSF Expanded,18,0,6,12
+3,domain_lead,TSF Capped,Temporal only,18,14,0,4
+3,domain_lead,TSF Capped,Time-LLM,18,18,0,0
+3,domain_lead,TSF Capped,TimesFM-2.5,18,18,0,0
+3,domain_lead,TSF Capped,TimesFM-2.5 Capped,18,18,0,0
+3,domain_lead,TSF Capped,TimesFM-2.5 Expanded,18,16,0,2
+3,domain_lead,TSF Capped,Transformer,18,18,0,0
+3,domain_lead,TSF Expanded,Chronos-2,18,17,0,1
+3,domain_lead,TSF Expanded,Chronos-2 Capped,18,16,0,2
+3,domain_lead,TSF Expanded,Chronos-2 Expanded,18,14,0,4
+3,domain_lead,TSF Expanded,Context only,18,17,0,1
+3,domain_lead,TSF Expanded,DLinear,18,18,0,0
+3,domain_lead,TSF Expanded,LSTM,18,18,0,0
+3,domain_lead,TSF Expanded,LightGBM,18,18,0,0
+3,domain_lead,TSF Expanded,Local only,18,11,0,7
+3,domain_lead,TSF Expanded,Moirai-2,18,16,0,2
+3,domain_lead,TSF Expanded,Moirai-2 Capped,18,15,0,3
+3,domain_lead,TSF Expanded,Moirai-2 Expanded,18,14,0,4
+3,domain_lead,TSF Expanded,PatchTST,18,18,0,0
+3,domain_lead,TSF Expanded,Persistence,18,17,0,1
+3,domain_lead,TSF Expanded,Persistence Capped,18,18,0,0
+3,domain_lead,TSF Expanded,Persistence Expanded,18,18,0,0
+3,domain_lead,TSF Expanded,Ridge,18,18,0,0
+3,domain_lead,TSF Expanded,Seasonal,18,18,0,0
+3,domain_lead,TSF Expanded,Small,18,18,0,0
+3,domain_lead,TSF Expanded,Small Capped,18,16,0,2
+3,domain_lead,TSF Expanded,Small Expanded,18,12,0,6
+3,domain_lead,TSF Expanded,TSF,18,14,0,4
+3,domain_lead,TSF Expanded,TSF Capped,18,12,6,0
+3,domain_lead,TSF Expanded,Temporal only,18,15,0,3
+3,domain_lead,TSF Expanded,Time-LLM,18,18,0,0
+3,domain_lead,TSF Expanded,TimesFM-2.5,18,18,0,0
+3,domain_lead,TSF Expanded,TimesFM-2.5 Capped,18,18,0,0
+3,domain_lead,TSF Expanded,TimesFM-2.5 Expanded,18,18,0,0
+3,domain_lead,TSF Expanded,Transformer,18,18,0,0
+24,domain,TSF,Chronos-2,6,4,0,2
+24,domain,TSF,Chronos-2 Capped,6,2,0,4
+24,domain,TSF,Chronos-2 Expanded,6,2,0,4
+24,domain,TSF,Context only,6,4,0,2
+24,domain,TSF,DLinear,6,6,0,0
+24,domain,TSF,LSTM,6,6,0,0
+24,domain,TSF,LightGBM,6,6,0,0
+24,domain,TSF,Local only,6,4,0,2
+24,domain,TSF,Moirai-2,6,5,0,1
+24,domain,TSF,Moirai-2 Capped,6,3,0,3
+24,domain,TSF,Moirai-2 Expanded,6,3,0,3
+24,domain,TSF,PatchTST,6,6,0,0
+24,domain,TSF,Persistence,6,5,0,1
+24,domain,TSF,Persistence Capped,6,5,0,1
+24,domain,TSF,Persistence Expanded,6,5,0,1
+24,domain,TSF,Ridge,6,6,0,0
+24,domain,TSF,Seasonal,6,6,0,0
+24,domain,TSF,Small,6,5,0,1
+24,domain,TSF,Small Capped,6,3,0,3
+24,domain,TSF,Small Expanded,6,3,0,3
+24,domain,TSF,TSF Capped,6,2,0,4
+24,domain,TSF,TSF Expanded,6,1,0,5
+24,domain,TSF,Temporal only,6,5,0,1
+24,domain,TSF,Time-LLM,6,6,0,0
+24,domain,TSF,TimesFM-2.5,6,5,0,1
+24,domain,TSF,TimesFM-2.5 Capped,6,4,0,2
+24,domain,TSF,TimesFM-2.5 Expanded,6,4,0,2
+24,domain,TSF,Transformer,6,6,0,0
+24,domain,TSF Capped,Chronos-2,6,6,0,0
+24,domain,TSF Capped,Chronos-2 Capped,6,3,0,3
+24,domain,TSF Capped,Chronos-2 Expanded,6,2,0,4
+24,domain,TSF Capped,Context only,6,4,0,2
+24,domain,TSF Capped,DLinear,6,6,0,0
+24,domain,TSF Capped,LSTM,6,6,0,0
+24,domain,TSF Capped,LightGBM,6,6,0,0
+24,domain,TSF Capped,Local only,6,4,0,2
+24,domain,TSF Capped,Moirai-2,6,6,0,0
+24,domain,TSF Capped,Moirai-2 Capped,6,6,0,0
+24,domain,TSF Capped,Moirai-2 Expanded,6,5,0,1
+24,domain,TSF Capped,PatchTST,6,6,0,0
+24,domain,TSF Capped,Persistence,6,6,0,0
+24,domain,TSF Capped,Persistence Capped,6,6,0,0
+24,domain,TSF Capped,Persistence Expanded,6,5,0,1
+24,domain,TSF Capped,Ridge,6,6,0,0
+24,domain,TSF Capped,Seasonal,6,6,0,0
+24,domain,TSF Capped,Small,6,6,0,0
+24,domain,TSF Capped,Small Capped,6,5,0,1
+24,domain,TSF Capped,Small Expanded,6,4,0,2
+24,domain,TSF Capped,TSF,6,4,0,2
+24,domain,TSF Capped,TSF Expanded,6,0,2,4
+24,domain,TSF Capped,Temporal only,6,5,0,1
+24,domain,TSF Capped,Time-LLM,6,6,0,0
+24,domain,TSF Capped,TimesFM-2.5,6,6,0,0
+24,domain,TSF Capped,TimesFM-2.5 Capped,6,6,0,0
+24,domain,TSF Capped,TimesFM-2.5 Expanded,6,5,0,1
+24,domain,TSF Capped,Transformer,6,6,0,0
+24,domain,TSF Expanded,Chronos-2,6,6,0,0
+24,domain,TSF Expanded,Chronos-2 Capped,6,4,0,2
+24,domain,TSF Expanded,Chronos-2 Expanded,6,4,0,2
+24,domain,TSF Expanded,Context only,6,5,0,1
+24,domain,TSF Expanded,DLinear,6,6,0,0
+24,domain,TSF Expanded,LSTM,6,6,0,0
+24,domain,TSF Expanded,LightGBM,6,6,0,0
+24,domain,TSF Expanded,Local only,6,4,0,2
+24,domain,TSF Expanded,Moirai-2,6,6,0,0
+24,domain,TSF Expanded,Moirai-2 Capped,6,6,0,0
+24,domain,TSF Expanded,Moirai-2 Expanded,6,5,0,1
+24,domain,TSF Expanded,PatchTST,6,6,0,0
+24,domain,TSF Expanded,Persistence,6,6,0,0
+24,domain,TSF Expanded,Persistence Capped,6,6,0,0
+24,domain,TSF Expanded,Persistence Expanded,6,5,0,1
+24,domain,TSF Expanded,Ridge,6,6,0,0
+24,domain,TSF Expanded,Seasonal,6,6,0,0
+24,domain,TSF Expanded,Small,6,6,0,0
+24,domain,TSF Expanded,Small Capped,6,5,0,1
+24,domain,TSF Expanded,Small Expanded,6,5,0,1
+24,domain,TSF Expanded,TSF,6,5,0,1
+24,domain,TSF Expanded,TSF Capped,6,4,2,0
+24,domain,TSF Expanded,Temporal only,6,5,0,1
+24,domain,TSF Expanded,Time-LLM,6,6,0,0
+24,domain,TSF Expanded,TimesFM-2.5,6,6,0,0
+24,domain,TSF Expanded,TimesFM-2.5 Capped,6,6,0,0
+24,domain,TSF Expanded,TimesFM-2.5 Expanded,6,5,0,1
+24,domain,TSF Expanded,Transformer,6,6,0,0
+24,series,TSF,Chronos-2,42,24,0,18
+24,series,TSF,Chronos-2 Capped,42,18,0,24
+24,series,TSF,Chronos-2 Expanded,42,18,0,24
+24,series,TSF,Context only,42,24,1,17
+24,series,TSF,DLinear,42,42,0,0
+24,series,TSF,LSTM,42,42,0,0
+24,series,TSF,LightGBM,42,42,0,0
+24,series,TSF,Local only,42,22,1,19
+24,series,TSF,Moirai-2,42,34,0,8
+24,series,TSF,Moirai-2 Capped,42,21,0,21
+24,series,TSF,Moirai-2 Expanded,42,20,0,22
+24,series,TSF,PatchTST,42,41,0,1
+24,series,TSF,Persistence,42,34,2,6
+24,series,TSF,Persistence Capped,42,33,2,7
+24,series,TSF,Persistence Expanded,42,32,2,8
+24,series,TSF,Ridge,42,42,0,0
+24,series,TSF,Seasonal,42,39,2,1
+24,series,TSF,Small,42,24,3,15
+24,series,TSF,Small Capped,42,20,3,19
+24,series,TSF,Small Expanded,42,17,3,22
+24,series,TSF,TSF Capped,42,11,2,29
+24,series,TSF,TSF Expanded,42,9,2,31
+24,series,TSF,Temporal only,42,26,1,15
+24,series,TSF,Time-LLM,42,42,0,0
+24,series,TSF,TimesFM-2.5,42,35,1,6
+24,series,TSF,TimesFM-2.5 Capped,42,31,1,10
+24,series,TSF,TimesFM-2.5 Expanded,42,29,1,12
+24,series,TSF,Transformer,42,40,0,2
+24,series,TSF Capped,Chronos-2,42,33,0,9
+24,series,TSF Capped,Chronos-2 Capped,42,25,0,17
+24,series,TSF Capped,Chronos-2 Expanded,42,22,0,20
+24,series,TSF Capped,Context only,42,29,1,12
+24,series,TSF Capped,DLinear,42,42,0,0
+24,series,TSF Capped,LSTM,42,42,0,0
+24,series,TSF Capped,LightGBM,42,42,0,0
+24,series,TSF Capped,Local only,42,25,1,16
+24,series,TSF Capped,Moirai-2,42,38,0,4
+24,series,TSF Capped,Moirai-2 Capped,42,28,0,14
+24,series,TSF Capped,Moirai-2 Expanded,42,25,0,17
+24,series,TSF Capped,PatchTST,42,42,0,0
+24,series,TSF Capped,Persistence,42,35,2,5
+24,series,TSF Capped,Persistence Capped,42,35,2,5
+24,series,TSF Capped,Persistence Expanded,42,34,2,6
+24,series,TSF Capped,Ridge,42,42,0,0
+24,series,TSF Capped,Seasonal,42,39,2,1
+24,series,TSF Capped,Small,42,31,2,9
+24,series,TSF Capped,Small Capped,42,26,2,14
+24,series,TSF Capped,Small Expanded,42,22,2,18
+24,series,TSF Capped,TSF,42,29,2,11
+24,series,TSF Capped,TSF Expanded,42,6,19,17
+24,series,TSF Capped,Temporal only,42,29,1,12
+24,series,TSF Capped,Time-LLM,42,42,0,0
+24,series,TSF Capped,TimesFM-2.5,42,39,1,2
+24,series,TSF Capped,TimesFM-2.5 Capped,42,35,1,6
+24,series,TSF Capped,TimesFM-2.5 Expanded,42,31,1,10
+24,series,TSF Capped,Transformer,42,42,0,0
+24,series,TSF Expanded,Chronos-2,42,36,0,6
+24,series,TSF Expanded,Chronos-2 Capped,42,29,0,13
+24,series,TSF Expanded,Chronos-2 Expanded,42,26,0,16
+24,series,TSF Expanded,Context only,42,33,1,8
+24,series,TSF Expanded,DLinear,42,42,0,0
+24,series,TSF Expanded,LSTM,42,42,0,0
+24,series,TSF Expanded,LightGBM,42,42,0,0
+24,series,TSF Expanded,Local only,42,26,1,15
+24,series,TSF Expanded,Moirai-2,42,40,0,2
+24,series,TSF Expanded,Moirai-2 Capped,42,33,0,9
+24,series,TSF Expanded,Moirai-2 Expanded,42,28,0,14
+24,series,TSF Expanded,PatchTST,42,42,0,0
+24,series,TSF Expanded,Persistence,42,34,2,6
+24,series,TSF Expanded,Persistence Capped,42,36,2,4
+24,series,TSF Expanded,Persistence Expanded,42,34,2,6
+24,series,TSF Expanded,Ridge,42,42,0,0
+24,series,TSF Expanded,Seasonal,42,39,2,1
+24,series,TSF Expanded,Small,42,36,2,4
+24,series,TSF Expanded,Small Capped,42,31,2,9
+24,series,TSF Expanded,Small Expanded,42,26,2,14
+24,series,TSF Expanded,TSF,42,31,2,9
+24,series,TSF Expanded,TSF Capped,42,17,19,6
+24,series,TSF Expanded,Temporal only,42,30,1,11
+24,series,TSF Expanded,Time-LLM,42,42,0,0
+24,series,TSF Expanded,TimesFM-2.5,42,39,1,2
+24,series,TSF Expanded,TimesFM-2.5 Capped,42,36,1,5
+24,series,TSF Expanded,TimesFM-2.5 Expanded,42,35,1,6
+24,series,TSF Expanded,Transformer,42,42,0,0
+24,unit,TSF,Chronos-2,14,9,0,5
+24,unit,TSF,Chronos-2 Capped,14,7,0,7
+24,unit,TSF,Chronos-2 Expanded,14,7,0,7
+24,unit,TSF,Context only,14,10,0,4
+24,unit,TSF,DLinear,14,14,0,0
+24,unit,TSF,LSTM,14,14,0,0
+24,unit,TSF,LightGBM,14,14,0,0
+24,unit,TSF,Local only,14,10,0,4
+24,unit,TSF,Moirai-2,14,12,0,2
+24,unit,TSF,Moirai-2 Capped,14,9,0,5
+24,unit,TSF,Moirai-2 Expanded,14,9,0,5
+24,unit,TSF,PatchTST,14,14,0,0
+24,unit,TSF,Persistence,14,10,0,4
+24,unit,TSF,Persistence Capped,14,11,0,3
+24,unit,TSF,Persistence Expanded,14,11,0,3
+24,unit,TSF,Ridge,14,14,0,0
+24,unit,TSF,Seasonal,14,14,0,0
+24,unit,TSF,Small,14,10,0,4
+24,unit,TSF,Small Capped,14,8,0,6
+24,unit,TSF,Small Expanded,14,9,0,5
+24,unit,TSF,TSF Capped,14,4,0,10
+24,unit,TSF,TSF Expanded,14,3,0,11
+24,unit,TSF,Temporal only,14,13,0,1
+24,unit,TSF,Time-LLM,14,14,0,0
+24,unit,TSF,TimesFM-2.5,14,11,0,3
+24,unit,TSF,TimesFM-2.5 Capped,14,10,0,4
+24,unit,TSF,TimesFM-2.5 Expanded,14,10,0,4
+24,unit,TSF,Transformer,14,14,0,0
+24,unit,TSF Capped,Chronos-2,14,13,0,1
+24,unit,TSF Capped,Chronos-2 Capped,14,9,0,5
+24,unit,TSF Capped,Chronos-2 Expanded,14,8,0,6
+24,unit,TSF Capped,Context only,14,11,0,3
+24,unit,TSF Capped,DLinear,14,14,0,0
+24,unit,TSF Capped,LSTM,14,14,0,0
+24,unit,TSF Capped,LightGBM,14,14,0,0
+24,unit,TSF Capped,Local only,14,10,0,4
+24,unit,TSF Capped,Moirai-2,14,13,0,1
+24,unit,TSF Capped,Moirai-2 Capped,14,12,0,2
+24,unit,TSF Capped,Moirai-2 Expanded,14,11,0,3
+24,unit,TSF Capped,PatchTST,14,14,0,0
+24,unit,TSF Capped,Persistence,14,10,0,4
+24,unit,TSF Capped,Persistence Capped,14,12,0,2
+24,unit,TSF Capped,Persistence Expanded,14,11,0,3
+24,unit,TSF Capped,Ridge,14,14,0,0
+24,unit,TSF Capped,Seasonal,14,14,0,0
+24,unit,TSF Capped,Small,14,13,0,1
+24,unit,TSF Capped,Small Capped,14,10,0,4
+24,unit,TSF Capped,Small Expanded,14,10,0,4
+24,unit,TSF Capped,TSF,14,10,0,4
+24,unit,TSF Capped,TSF Expanded,14,0,8,6
+24,unit,TSF Capped,Temporal only,14,13,0,1
+24,unit,TSF Capped,Time-LLM,14,14,0,0
+24,unit,TSF Capped,TimesFM-2.5,14,14,0,0
+24,unit,TSF Capped,TimesFM-2.5 Capped,14,12,0,2
+24,unit,TSF Capped,TimesFM-2.5 Expanded,14,11,0,3
+24,unit,TSF Capped,Transformer,14,14,0,0
+24,unit,TSF Expanded,Chronos-2,14,13,0,1
+24,unit,TSF Expanded,Chronos-2 Capped,14,9,0,5
+24,unit,TSF Expanded,Chronos-2 Expanded,14,9,0,5
+24,unit,TSF Expanded,Context only,14,11,0,3
+24,unit,TSF Expanded,DLinear,14,14,0,0
+24,unit,TSF Expanded,LSTM,14,14,0,0
+24,unit,TSF Expanded,LightGBM,14,14,0,0
+24,unit,TSF Expanded,Local only,14,11,0,3
+24,unit,TSF Expanded,Moirai-2,14,13,0,1
+24,unit,TSF Expanded,Moirai-2 Capped,14,12,0,2
+24,unit,TSF Expanded,Moirai-2 Expanded,14,11,0,3
+24,unit,TSF Expanded,PatchTST,14,14,0,0
+24,unit,TSF Expanded,Persistence,14,10,0,4
+24,unit,TSF Expanded,Persistence Capped,14,12,0,2
+24,unit,TSF Expanded,Persistence Expanded,14,11,0,3
+24,unit,TSF Expanded,Ridge,14,14,0,0
+24,unit,TSF Expanded,Seasonal,14,14,0,0
+24,unit,TSF Expanded,Small,14,13,0,1
+24,unit,TSF Expanded,Small Capped,14,12,0,2
+24,unit,TSF Expanded,Small Expanded,14,10,0,4
+24,unit,TSF Expanded,TSF,14,11,0,3
+24,unit,TSF Expanded,TSF Capped,14,6,8,0
+24,unit,TSF Expanded,Temporal only,14,14,0,0
+24,unit,TSF Expanded,Time-LLM,14,14,0,0
+24,unit,TSF Expanded,TimesFM-2.5,14,14,0,0
+24,unit,TSF Expanded,TimesFM-2.5 Capped,14,12,0,2
+24,unit,TSF Expanded,TimesFM-2.5 Expanded,14,11,0,3
+24,unit,TSF Expanded,Transformer,14,14,0,0
+24,lead,TSF,Chronos-2,24,23,0,1
+24,lead,TSF,Chronos-2 Capped,24,8,0,16
+24,lead,TSF,Chronos-2 Expanded,24,8,0,16
+24,lead,TSF,Context only,24,21,0,3
+24,lead,TSF,DLinear,24,24,0,0
+24,lead,TSF,LSTM,24,24,0,0
+24,lead,TSF,LightGBM,24,24,0,0
+24,lead,TSF,Local only,24,19,0,5
+24,lead,TSF,Moirai-2,24,23,0,1
+24,lead,TSF,Moirai-2 Capped,24,16,0,8
+24,lead,TSF,Moirai-2 Expanded,24,13,0,11
+24,lead,TSF,PatchTST,24,24,0,0
+24,lead,TSF,Persistence,24,24,0,0
+24,lead,TSF,Persistence Capped,24,24,0,0
+24,lead,TSF,Persistence Expanded,24,24,0,0
+24,lead,TSF,Ridge,24,24,0,0
+24,lead,TSF,Seasonal,24,24,0,0
+24,lead,TSF,Small,24,24,0,0
+24,lead,TSF,Small Capped,24,13,0,11
+24,lead,TSF,Small Expanded,24,9,0,15
+24,lead,TSF,TSF Capped,24,1,0,23
+24,lead,TSF,TSF Expanded,24,1,0,23
+24,lead,TSF,Temporal only,24,22,0,2
+24,lead,TSF,Time-LLM,24,24,0,0
+24,lead,TSF,TimesFM-2.5,24,24,0,0
+24,lead,TSF,TimesFM-2.5 Capped,24,24,0,0
+24,lead,TSF,TimesFM-2.5 Expanded,24,24,0,0
+24,lead,TSF,Transformer,24,24,0,0
+24,lead,TSF Capped,Chronos-2,24,24,0,0
+24,lead,TSF Capped,Chronos-2 Capped,24,21,0,3
+24,lead,TSF Capped,Chronos-2 Expanded,24,17,0,7
+24,lead,TSF Capped,Context only,24,24,0,0
+24,lead,TSF Capped,DLinear,24,24,0,0
+24,lead,TSF Capped,LSTM,24,24,0,0
+24,lead,TSF Capped,LightGBM,24,24,0,0
+24,lead,TSF Capped,Local only,24,20,0,4
+24,lead,TSF Capped,Moirai-2,24,24,0,0
+24,lead,TSF Capped,Moirai-2 Capped,24,23,0,1
+24,lead,TSF Capped,Moirai-2 Expanded,24,22,0,2
+24,lead,TSF Capped,PatchTST,24,24,0,0
+24,lead,TSF Capped,Persistence,24,24,0,0
+24,lead,TSF Capped,Persistence Capped,24,24,0,0
+24,lead,TSF Capped,Persistence Expanded,24,24,0,0
+24,lead,TSF Capped,Ridge,24,24,0,0
+24,lead,TSF Capped,Seasonal,24,24,0,0
+24,lead,TSF Capped,Small,24,24,0,0
+24,lead,TSF Capped,Small Capped,24,23,0,1
+24,lead,TSF Capped,Small Expanded,24,19,0,5
+24,lead,TSF Capped,TSF,24,23,0,1
+24,lead,TSF Capped,TSF Expanded,24,2,0,22
+24,lead,TSF Capped,Temporal only,24,23,0,1
+24,lead,TSF Capped,Time-LLM,24,24,0,0
+24,lead,TSF Capped,TimesFM-2.5,24,24,0,0
+24,lead,TSF Capped,TimesFM-2.5 Capped,24,24,0,0
+24,lead,TSF Capped,TimesFM-2.5 Expanded,24,24,0,0
+24,lead,TSF Capped,Transformer,24,24,0,0
+24,lead,TSF Expanded,Chronos-2,24,24,0,0
+24,lead,TSF Expanded,Chronos-2 Capped,24,23,0,1
+24,lead,TSF Expanded,Chronos-2 Expanded,24,23,0,1
+24,lead,TSF Expanded,Context only,24,24,0,0
+24,lead,TSF Expanded,DLinear,24,24,0,0
+24,lead,TSF Expanded,LSTM,24,24,0,0
+24,lead,TSF Expanded,LightGBM,24,24,0,0
+24,lead,TSF Expanded,Local only,24,22,0,2
+24,lead,TSF Expanded,Moirai-2,24,24,0,0
+24,lead,TSF Expanded,Moirai-2 Capped,24,23,0,1
+24,lead,TSF Expanded,Moirai-2 Expanded,24,23,0,1
+24,lead,TSF Expanded,PatchTST,24,24,0,0
+24,lead,TSF Expanded,Persistence,24,24,0,0
+24,lead,TSF Expanded,Persistence Capped,24,24,0,0
+24,lead,TSF Expanded,Persistence Expanded,24,24,0,0
+24,lead,TSF Expanded,Ridge,24,24,0,0
+24,lead,TSF Expanded,Seasonal,24,24,0,0
+24,lead,TSF Expanded,Small,24,24,0,0
+24,lead,TSF Expanded,Small Capped,24,24,0,0
+24,lead,TSF Expanded,Small Expanded,24,23,0,1
+24,lead,TSF Expanded,TSF,24,23,0,1
+24,lead,TSF Expanded,TSF Capped,24,22,0,2
+24,lead,TSF Expanded,Temporal only,24,23,0,1
+24,lead,TSF Expanded,Time-LLM,24,24,0,0
+24,lead,TSF Expanded,TimesFM-2.5,24,24,0,0
+24,lead,TSF Expanded,TimesFM-2.5 Capped,24,24,0,0
+24,lead,TSF Expanded,TimesFM-2.5 Expanded,24,24,0,0
+24,lead,TSF Expanded,Transformer,24,24,0,0
+24,domain_lead,TSF,Chronos-2,144,90,0,54
+24,domain_lead,TSF,Chronos-2 Capped,144,58,0,86
+24,domain_lead,TSF,Chronos-2 Expanded,144,59,0,85
+24,domain_lead,TSF,Context only,144,86,0,58
+24,domain_lead,TSF,DLinear,144,144,0,0
+24,domain_lead,TSF,LSTM,144,143,0,1
+24,domain_lead,TSF,LightGBM,144,143,0,1
+24,domain_lead,TSF,Local only,144,72,0,72
+24,domain_lead,TSF,Moirai-2,144,104,0,40
+24,domain_lead,TSF,Moirai-2 Capped,144,64,0,80
+24,domain_lead,TSF,Moirai-2 Expanded,144,69,0,75
+24,domain_lead,TSF,PatchTST,144,139,0,5
+24,domain_lead,TSF,Persistence,144,118,0,26
+24,domain_lead,TSF,Persistence Capped,144,107,0,37
+24,domain_lead,TSF,Persistence Expanded,144,105,0,39
+24,domain_lead,TSF,Ridge,144,144,0,0
+24,domain_lead,TSF,Seasonal,144,141,0,3
+24,domain_lead,TSF,Small,144,116,0,28
+24,domain_lead,TSF,Small Capped,144,66,0,78
+24,domain_lead,TSF,Small Expanded,144,60,0,84
+24,domain_lead,TSF,TSF Capped,144,43,0,101
+24,domain_lead,TSF,TSF Expanded,144,37,0,107
+24,domain_lead,TSF,Temporal only,144,101,0,43
+24,domain_lead,TSF,Time-LLM,144,144,0,0
+24,domain_lead,TSF,TimesFM-2.5,144,124,0,20
+24,domain_lead,TSF,TimesFM-2.5 Capped,144,98,0,46
+24,domain_lead,TSF,TimesFM-2.5 Expanded,144,96,0,48
+24,domain_lead,TSF,Transformer,144,135,0,9
+24,domain_lead,TSF Capped,Chronos-2,144,115,0,29
+24,domain_lead,TSF Capped,Chronos-2 Capped,144,88,0,56
+24,domain_lead,TSF Capped,Chronos-2 Expanded,144,80,0,64
+24,domain_lead,TSF Capped,Context only,144,95,0,49
+24,domain_lead,TSF Capped,DLinear,144,144,0,0
+24,domain_lead,TSF Capped,LSTM,144,144,0,0
+24,domain_lead,TSF Capped,LightGBM,144,144,0,0
+24,domain_lead,TSF Capped,Local only,144,88,0,56
+24,domain_lead,TSF Capped,Moirai-2,144,134,0,10
+24,domain_lead,TSF Capped,Moirai-2 Capped,144,112,0,32
+24,domain_lead,TSF Capped,Moirai-2 Expanded,144,100,0,44
+24,domain_lead,TSF Capped,PatchTST,144,144,0,0
+24,domain_lead,TSF Capped,Persistence,144,130,0,14
+24,domain_lead,TSF Capped,Persistence Capped,144,135,0,9
+24,domain_lead,TSF Capped,Persistence Expanded,144,118,0,26
+24,domain_lead,TSF Capped,Ridge,144,144,0,0
+24,domain_lead,TSF Capped,Seasonal,144,140,0,4
+24,domain_lead,TSF Capped,Small,144,138,0,6
+24,domain_lead,TSF Capped,Small Capped,144,111,0,33
+24,domain_lead,TSF Capped,Small Expanded,144,89,0,55
+24,domain_lead,TSF Capped,TSF,144,101,0,43
+24,domain_lead,TSF Capped,TSF Expanded,144,17,48,79
+24,domain_lead,TSF Capped,Temporal only,144,111,0,33
+24,domain_lead,TSF Capped,Time-LLM,144,144,0,0
+24,domain_lead,TSF Capped,TimesFM-2.5,144,139,0,5
+24,domain_lead,TSF Capped,TimesFM-2.5 Capped,144,131,0,13
+24,domain_lead,TSF Capped,TimesFM-2.5 Expanded,144,117,0,27
+24,domain_lead,TSF Capped,Transformer,144,142,0,2
+24,domain_lead,TSF Expanded,Chronos-2,144,123,0,21
+24,domain_lead,TSF Expanded,Chronos-2 Capped,144,96,0,48
+24,domain_lead,TSF Expanded,Chronos-2 Expanded,144,89,0,55
+24,domain_lead,TSF Expanded,Context only,144,106,0,38
+24,domain_lead,TSF Expanded,DLinear,144,144,0,0
+24,domain_lead,TSF Expanded,LSTM,144,144,0,0
+24,domain_lead,TSF Expanded,LightGBM,144,144,0,0
+24,domain_lead,TSF Expanded,Local only,144,92,0,52
+24,domain_lead,TSF Expanded,Moirai-2,144,135,0,9
+24,domain_lead,TSF Expanded,Moirai-2 Capped,144,119,0,25
+24,domain_lead,TSF Expanded,Moirai-2 Expanded,144,108,0,36
+24,domain_lead,TSF Expanded,PatchTST,144,144,0,0
+24,domain_lead,TSF Expanded,Persistence,144,128,0,16
+24,domain_lead,TSF Expanded,Persistence Capped,144,133,0,11
+24,domain_lead,TSF Expanded,Persistence Expanded,144,118,0,26
+24,domain_lead,TSF Expanded,Ridge,144,144,0,0
+24,domain_lead,TSF Expanded,Seasonal,144,140,0,4
+24,domain_lead,TSF Expanded,Small,144,138,0,6
+24,domain_lead,TSF Expanded,Small Capped,144,117,0,27
+24,domain_lead,TSF Expanded,Small Expanded,144,107,0,37
+24,domain_lead,TSF Expanded,TSF,144,107,0,37
+24,domain_lead,TSF Expanded,TSF Capped,144,79,48,17
+24,domain_lead,TSF Expanded,Temporal only,144,115,0,29
+24,domain_lead,TSF Expanded,Time-LLM,144,144,0,0
+24,domain_lead,TSF Expanded,TimesFM-2.5,144,139,0,5
+24,domain_lead,TSF Expanded,TimesFM-2.5 Capped,144,132,0,12
+24,domain_lead,TSF Expanded,TimesFM-2.5 Expanded,144,123,0,21
+24,domain_lead,TSF Expanded,Transformer,144,143,0,1
+0,domain,TSF,Chronos-2,12,8,0,4
+0,domain,TSF,Chronos-2 Capped,12,6,0,6
+0,domain,TSF,Chronos-2 Expanded,12,5,0,7
+0,domain,TSF,Context only,12,7,0,5
+0,domain,TSF,DLinear,12,12,0,0
+0,domain,TSF,LSTM,12,12,0,0
+0,domain,TSF,LightGBM,12,12,0,0
+0,domain,TSF,Local only,12,6,0,6
+0,domain,TSF,Moirai-2,12,10,0,2
+0,domain,TSF,Moirai-2 Capped,12,7,0,5
+0,domain,TSF,Moirai-2 Expanded,12,6,0,6
+0,domain,TSF,PatchTST,12,12,0,0
+0,domain,TSF,Persistence,12,11,0,1
+0,domain,TSF,Persistence Capped,12,11,0,1
+0,domain,TSF,Persistence Expanded,12,11,0,1
+0,domain,TSF,Ridge,12,12,0,0
+0,domain,TSF,Seasonal,12,12,0,0
+0,domain,TSF,Small,12,10,0,2
+0,domain,TSF,Small Capped,12,5,0,7
+0,domain,TSF,Small Expanded,12,5,0,7
+0,domain,TSF,TSF Capped,12,4,0,8
+0,domain,TSF,TSF Expanded,12,3,0,9
+0,domain,TSF,Temporal only,12,9,0,3
+0,domain,TSF,Time-LLM,12,12,0,0
+0,domain,TSF,TimesFM-2.5,12,11,0,1
+0,domain,TSF,TimesFM-2.5 Capped,12,10,0,2
+0,domain,TSF,TimesFM-2.5 Expanded,12,9,0,3
+0,domain,TSF,Transformer,12,12,0,0
+0,domain,TSF Capped,Chronos-2,12,11,0,1
+0,domain,TSF Capped,Chronos-2 Capped,12,7,0,5
+0,domain,TSF Capped,Chronos-2 Expanded,12,5,0,7
+0,domain,TSF Capped,Context only,12,9,0,3
+0,domain,TSF Capped,DLinear,12,12,0,0
+0,domain,TSF Capped,LSTM,12,12,0,0
+0,domain,TSF Capped,LightGBM,12,12,0,0
+0,domain,TSF Capped,Local only,12,7,0,5
+0,domain,TSF Capped,Moirai-2,12,11,0,1
+0,domain,TSF Capped,Moirai-2 Capped,12,11,0,1
+0,domain,TSF Capped,Moirai-2 Expanded,12,9,0,3
+0,domain,TSF Capped,PatchTST,12,12,0,0
+0,domain,TSF Capped,Persistence,12,12,0,0
+0,domain,TSF Capped,Persistence Capped,12,12,0,0
+0,domain,TSF Capped,Persistence Expanded,12,11,0,1
+0,domain,TSF Capped,Ridge,12,12,0,0
+0,domain,TSF Capped,Seasonal,12,12,0,0
+0,domain,TSF Capped,Small,12,11,0,1
+0,domain,TSF Capped,Small Capped,12,10,0,2
+0,domain,TSF Capped,Small Expanded,12,7,0,5
+0,domain,TSF Capped,TSF,12,8,0,4
+0,domain,TSF Capped,TSF Expanded,12,0,4,8
+0,domain,TSF Capped,Temporal only,12,10,0,2
+0,domain,TSF Capped,Time-LLM,12,12,0,0
+0,domain,TSF Capped,TimesFM-2.5,12,12,0,0
+0,domain,TSF Capped,TimesFM-2.5 Capped,12,12,0,0
+0,domain,TSF Capped,TimesFM-2.5 Expanded,12,10,0,2
+0,domain,TSF Capped,Transformer,12,12,0,0
+0,domain,TSF Expanded,Chronos-2,12,11,0,1
+0,domain,TSF Expanded,Chronos-2 Capped,12,9,0,3
+0,domain,TSF Expanded,Chronos-2 Expanded,12,8,0,4
+0,domain,TSF Expanded,Context only,12,11,0,1
+0,domain,TSF Expanded,DLinear,12,12,0,0
+0,domain,TSF Expanded,LSTM,12,12,0,0
+0,domain,TSF Expanded,LightGBM,12,12,0,0
+0,domain,TSF Expanded,Local only,12,8,0,4
+0,domain,TSF Expanded,Moirai-2,12,11,0,1
+0,domain,TSF Expanded,Moirai-2 Capped,12,11,0,1
+0,domain,TSF Expanded,Moirai-2 Expanded,12,10,0,2
+0,domain,TSF Expanded,PatchTST,12,12,0,0
+0,domain,TSF Expanded,Persistence,12,12,0,0
+0,domain,TSF Expanded,Persistence Capped,12,12,0,0
+0,domain,TSF Expanded,Persistence Expanded,12,11,0,1
+0,domain,TSF Expanded,Ridge,12,12,0,0
+0,domain,TSF Expanded,Seasonal,12,12,0,0
+0,domain,TSF Expanded,Small,12,12,0,0
+0,domain,TSF Expanded,Small Capped,12,11,0,1
+0,domain,TSF Expanded,Small Expanded,12,10,0,2
+0,domain,TSF Expanded,TSF,12,9,0,3
+0,domain,TSF Expanded,TSF Capped,12,8,4,0
+0,domain,TSF Expanded,Temporal only,12,10,0,2
+0,domain,TSF Expanded,Time-LLM,12,12,0,0
+0,domain,TSF Expanded,TimesFM-2.5,12,12,0,0
+0,domain,TSF Expanded,TimesFM-2.5 Capped,12,12,0,0
+0,domain,TSF Expanded,TimesFM-2.5 Expanded,12,11,0,1
+0,domain,TSF Expanded,Transformer,12,12,0,0
+0,domain_lead,TSF,Chronos-2,162,105,0,57
+0,domain_lead,TSF,Chronos-2 Capped,162,69,0,93
+0,domain_lead,TSF,Chronos-2 Expanded,162,69,0,93
+0,domain_lead,TSF,Context only,162,98,0,64
+0,domain_lead,TSF,DLinear,162,162,0,0
+0,domain_lead,TSF,LSTM,162,161,0,1
+0,domain_lead,TSF,LightGBM,162,161,0,1
+0,domain_lead,TSF,Local only,162,78,0,84
+0,domain_lead,TSF,Moirai-2,162,119,0,43
+0,domain_lead,TSF,Moirai-2 Capped,162,76,0,86
+0,domain_lead,TSF,Moirai-2 Expanded,162,77,0,85
+0,domain_lead,TSF,PatchTST,162,157,0,5
+0,domain_lead,TSF,Persistence,162,136,0,26
+0,domain_lead,TSF,Persistence Capped,162,125,0,37
+0,domain_lead,TSF,Persistence Expanded,162,122,0,40
+0,domain_lead,TSF,Ridge,162,162,0,0
+0,domain_lead,TSF,Seasonal,162,159,0,3
+0,domain_lead,TSF,Small,162,130,0,32
+0,domain_lead,TSF,Small Capped,162,71,0,91
+0,domain_lead,TSF,Small Expanded,162,64,0,98
+0,domain_lead,TSF,TSF Capped,162,47,0,115
+0,domain_lead,TSF,TSF Expanded,162,41,0,121
+0,domain_lead,TSF,Temporal only,162,113,0,49
+0,domain_lead,TSF,Time-LLM,162,162,0,0
+0,domain_lead,TSF,TimesFM-2.5,162,142,0,20
+0,domain_lead,TSF,TimesFM-2.5 Capped,162,115,0,47
+0,domain_lead,TSF,TimesFM-2.5 Expanded,162,110,0,52
+0,domain_lead,TSF,Transformer,162,153,0,9
+0,domain_lead,TSF Capped,Chronos-2,162,131,0,31
+0,domain_lead,TSF Capped,Chronos-2 Capped,162,100,0,62
+0,domain_lead,TSF Capped,Chronos-2 Expanded,162,90,0,72
+0,domain_lead,TSF Capped,Context only,162,111,0,51
+0,domain_lead,TSF Capped,DLinear,162,162,0,0
+0,domain_lead,TSF Capped,LSTM,162,162,0,0
+0,domain_lead,TSF Capped,LightGBM,162,162,0,0
+0,domain_lead,TSF Capped,Local only,162,97,0,65
+0,domain_lead,TSF Capped,Moirai-2,162,150,0,12
+0,domain_lead,TSF Capped,Moirai-2 Capped,162,125,0,37
+0,domain_lead,TSF Capped,Moirai-2 Expanded,162,111,0,51
+0,domain_lead,TSF Capped,PatchTST,162,162,0,0
+0,domain_lead,TSF Capped,Persistence,162,147,0,15
+0,domain_lead,TSF Capped,Persistence Capped,162,153,0,9
+0,domain_lead,TSF Capped,Persistence Expanded,162,135,0,27
+0,domain_lead,TSF Capped,Ridge,162,162,0,0
+0,domain_lead,TSF Capped,Seasonal,162,158,0,4
+0,domain_lead,TSF Capped,Small,162,154,0,8
+0,domain_lead,TSF Capped,Small Capped,162,123,0,39
+0,domain_lead,TSF Capped,Small Expanded,162,96,0,66
+0,domain_lead,TSF Capped,TSF,162,115,0,47
+0,domain_lead,TSF Capped,TSF Expanded,162,17,54,91
+0,domain_lead,TSF Capped,Temporal only,162,125,0,37
+0,domain_lead,TSF Capped,Time-LLM,162,162,0,0
+0,domain_lead,TSF Capped,TimesFM-2.5,162,157,0,5
+0,domain_lead,TSF Capped,TimesFM-2.5 Capped,162,149,0,13
+0,domain_lead,TSF Capped,TimesFM-2.5 Expanded,162,133,0,29
+0,domain_lead,TSF Capped,Transformer,162,160,0,2
+0,domain_lead,TSF Expanded,Chronos-2,162,140,0,22
+0,domain_lead,TSF Expanded,Chronos-2 Capped,162,112,0,50
+0,domain_lead,TSF Expanded,Chronos-2 Expanded,162,103,0,59
+0,domain_lead,TSF Expanded,Context only,162,123,0,39
+0,domain_lead,TSF Expanded,DLinear,162,162,0,0
+0,domain_lead,TSF Expanded,LSTM,162,162,0,0
+0,domain_lead,TSF Expanded,LightGBM,162,162,0,0
+0,domain_lead,TSF Expanded,Local only,162,103,0,59
+0,domain_lead,TSF Expanded,Moirai-2,162,151,0,11
+0,domain_lead,TSF Expanded,Moirai-2 Capped,162,134,0,28
+0,domain_lead,TSF Expanded,Moirai-2 Expanded,162,122,0,40
+0,domain_lead,TSF Expanded,PatchTST,162,162,0,0
+0,domain_lead,TSF Expanded,Persistence,162,145,0,17
+0,domain_lead,TSF Expanded,Persistence Capped,162,151,0,11
+0,domain_lead,TSF Expanded,Persistence Expanded,162,136,0,26
+0,domain_lead,TSF Expanded,Ridge,162,162,0,0
+0,domain_lead,TSF Expanded,Seasonal,162,158,0,4
+0,domain_lead,TSF Expanded,Small,162,156,0,6
+0,domain_lead,TSF Expanded,Small Capped,162,133,0,29
+0,domain_lead,TSF Expanded,Small Expanded,162,119,0,43
+0,domain_lead,TSF Expanded,TSF,162,121,0,41
+0,domain_lead,TSF Expanded,TSF Capped,162,91,54,17
+0,domain_lead,TSF Expanded,Temporal only,162,130,0,32
+0,domain_lead,TSF Expanded,Time-LLM,162,162,0,0
+0,domain_lead,TSF Expanded,TimesFM-2.5,162,157,0,5
+0,domain_lead,TSF Expanded,TimesFM-2.5 Capped,162,150,0,12
+0,domain_lead,TSF Expanded,TimesFM-2.5 Expanded,162,141,0,21
+0,domain_lead,TSF Expanded,Transformer,162,161,0,1
+0,lead,TSF,Chronos-2,27,26,0,1
+0,lead,TSF,Chronos-2 Capped,27,9,0,18
+0,lead,TSF,Chronos-2 Expanded,27,9,0,18
+0,lead,TSF,Context only,27,22,0,5
+0,lead,TSF,DLinear,27,27,0,0
+0,lead,TSF,LSTM,27,27,0,0
+0,lead,TSF,LightGBM,27,27,0,0
+0,lead,TSF,Local only,27,19,0,8
+0,lead,TSF,Moirai-2,27,26,0,1
+0,lead,TSF,Moirai-2 Capped,27,19,0,8
+0,lead,TSF,Moirai-2 Expanded,27,15,0,12
+0,lead,TSF,PatchTST,27,27,0,0
+0,lead,TSF,Persistence,27,27,0,0
+0,lead,TSF,Persistence Capped,27,27,0,0
+0,lead,TSF,Persistence Expanded,27,27,0,0
+0,lead,TSF,Ridge,27,27,0,0
+0,lead,TSF,Seasonal,27,27,0,0
+0,lead,TSF,Small,27,27,0,0
+0,lead,TSF,Small Capped,27,13,0,14
+0,lead,TSF,Small Expanded,27,9,0,18
+0,lead,TSF,TSF Capped,27,1,0,26
+0,lead,TSF,TSF Expanded,27,1,0,26
+0,lead,TSF,Temporal only,27,25,0,2
+0,lead,TSF,Time-LLM,27,27,0,0
+0,lead,TSF,TimesFM-2.5,27,27,0,0
+0,lead,TSF,TimesFM-2.5 Capped,27,27,0,0
+0,lead,TSF,TimesFM-2.5 Expanded,27,27,0,0
+0,lead,TSF,Transformer,27,27,0,0
+0,lead,TSF Capped,Chronos-2,27,27,0,0
+0,lead,TSF Capped,Chronos-2 Capped,27,24,0,3
+0,lead,TSF Capped,Chronos-2 Expanded,27,20,0,7
+0,lead,TSF Capped,Context only,27,27,0,0
+0,lead,TSF Capped,DLinear,27,27,0,0
+0,lead,TSF Capped,LSTM,27,27,0,0
+0,lead,TSF Capped,LightGBM,27,27,0,0
+0,lead,TSF Capped,Local only,27,21,0,6
+0,lead,TSF Capped,Moirai-2,27,27,0,0
+0,lead,TSF Capped,Moirai-2 Capped,27,26,0,1
+0,lead,TSF Capped,Moirai-2 Expanded,27,25,0,2
+0,lead,TSF Capped,PatchTST,27,27,0,0
+0,lead,TSF Capped,Persistence,27,27,0,0
+0,lead,TSF Capped,Persistence Capped,27,27,0,0
+0,lead,TSF Capped,Persistence Expanded,27,27,0,0
+0,lead,TSF Capped,Ridge,27,27,0,0
+0,lead,TSF Capped,Seasonal,27,27,0,0
+0,lead,TSF Capped,Small,27,27,0,0
+0,lead,TSF Capped,Small Capped,27,26,0,1
+0,lead,TSF Capped,Small Expanded,27,19,0,8
+0,lead,TSF Capped,TSF,27,26,0,1
+0,lead,TSF Capped,TSF Expanded,27,2,0,25
+0,lead,TSF Capped,Temporal only,27,26,0,1
+0,lead,TSF Capped,Time-LLM,27,27,0,0
+0,lead,TSF Capped,TimesFM-2.5,27,27,0,0
+0,lead,TSF Capped,TimesFM-2.5 Capped,27,27,0,0
+0,lead,TSF Capped,TimesFM-2.5 Expanded,27,27,0,0
+0,lead,TSF Capped,Transformer,27,27,0,0
+0,lead,TSF Expanded,Chronos-2,27,27,0,0
+0,lead,TSF Expanded,Chronos-2 Capped,27,26,0,1
+0,lead,TSF Expanded,Chronos-2 Expanded,27,26,0,1
+0,lead,TSF Expanded,Context only,27,27,0,0
+0,lead,TSF Expanded,DLinear,27,27,0,0
+0,lead,TSF Expanded,LSTM,27,27,0,0
+0,lead,TSF Expanded,LightGBM,27,27,0,0
+0,lead,TSF Expanded,Local only,27,25,0,2
+0,lead,TSF Expanded,Moirai-2,27,27,0,0
+0,lead,TSF Expanded,Moirai-2 Capped,27,26,0,1
+0,lead,TSF Expanded,Moirai-2 Expanded,27,26,0,1
+0,lead,TSF Expanded,PatchTST,27,27,0,0
+0,lead,TSF Expanded,Persistence,27,27,0,0
+0,lead,TSF Expanded,Persistence Capped,27,27,0,0
+0,lead,TSF Expanded,Persistence Expanded,27,27,0,0
+0,lead,TSF Expanded,Ridge,27,27,0,0
+0,lead,TSF Expanded,Seasonal,27,27,0,0
+0,lead,TSF Expanded,Small,27,27,0,0
+0,lead,TSF Expanded,Small Capped,27,27,0,0
+0,lead,TSF Expanded,Small Expanded,27,26,0,1
+0,lead,TSF Expanded,TSF,27,26,0,1
+0,lead,TSF Expanded,TSF Capped,27,25,0,2
+0,lead,TSF Expanded,Temporal only,27,26,0,1
+0,lead,TSF Expanded,Time-LLM,27,27,0,0
+0,lead,TSF Expanded,TimesFM-2.5,27,27,0,0
+0,lead,TSF Expanded,TimesFM-2.5 Capped,27,27,0,0
+0,lead,TSF Expanded,TimesFM-2.5 Expanded,27,27,0,0
+0,lead,TSF Expanded,Transformer,27,27,0,0
+0,series,TSF,Chronos-2,84,56,0,28
+0,series,TSF,Chronos-2 Capped,84,42,0,42
+0,series,TSF,Chronos-2 Expanded,84,38,0,46
+0,series,TSF,Context only,84,52,2,30
+0,series,TSF,DLinear,84,84,0,0
+0,series,TSF,LSTM,84,81,0,3
+0,series,TSF,LightGBM,84,84,0,0
+0,series,TSF,Local only,84,44,2,38
+0,series,TSF,Moirai-2,84,68,0,16
+0,series,TSF,Moirai-2 Capped,84,47,0,37
+0,series,TSF,Moirai-2 Expanded,84,45,0,39
+0,series,TSF,PatchTST,84,83,0,1
+0,series,TSF,Persistence,84,70,4,10
+0,series,TSF,Persistence Capped,84,68,4,12
+0,series,TSF,Persistence Expanded,84,64,4,16
+0,series,TSF,Ridge,84,84,0,0
+0,series,TSF,Seasonal,84,78,4,2
+0,series,TSF,Small,84,52,6,26
+0,series,TSF,Small Capped,84,40,4,40
+0,series,TSF,Small Expanded,84,35,4,45
+0,series,TSF,TSF Capped,84,27,3,54
+0,series,TSF,TSF Expanded,84,23,3,58
+0,series,TSF,Temporal only,84,54,2,28
+0,series,TSF,Time-LLM,84,84,0,0
+0,series,TSF,TimesFM-2.5,84,71,2,11
+0,series,TSF,TimesFM-2.5 Capped,84,62,2,20
+0,series,TSF,TimesFM-2.5 Expanded,84,57,2,25
+0,series,TSF,Transformer,84,81,0,3
+0,series,TSF Capped,Chronos-2,84,66,0,18
+0,series,TSF Capped,Chronos-2 Capped,84,53,0,31
+0,series,TSF Capped,Chronos-2 Expanded,84,46,0,38
+0,series,TSF Capped,Context only,84,57,2,25
+0,series,TSF Capped,DLinear,84,84,0,0
+0,series,TSF Capped,LSTM,84,82,0,2
+0,series,TSF Capped,LightGBM,84,84,0,0
+0,series,TSF Capped,Local only,84,49,2,33
+0,series,TSF Capped,Moirai-2,84,71,0,13
+0,series,TSF Capped,Moirai-2 Capped,84,59,0,25
+0,series,TSF Capped,Moirai-2 Expanded,84,51,0,33
+0,series,TSF Capped,PatchTST,84,84,0,0
+0,series,TSF Capped,Persistence,84,70,3,11
+0,series,TSF Capped,Persistence Capped,84,71,3,10
+0,series,TSF Capped,Persistence Expanded,84,66,3,15
+0,series,TSF Capped,Ridge,84,84,0,0
+0,series,TSF Capped,Seasonal,84,78,3,3
+0,series,TSF Capped,Small,84,56,3,25
+0,series,TSF Capped,Small Capped,84,51,5,28
+0,series,TSF Capped,Small Expanded,84,41,5,38
+0,series,TSF Capped,TSF,84,54,3,27
+0,series,TSF Capped,TSF Expanded,84,10,38,36
+0,series,TSF Capped,Temporal only,84,59,2,23
+0,series,TSF Capped,Time-LLM,84,84,0,0
+0,series,TSF Capped,TimesFM-2.5,84,77,2,5
+0,series,TSF Capped,TimesFM-2.5 Capped,84,69,2,13
+0,series,TSF Capped,TimesFM-2.5 Expanded,84,62,2,20
+0,series,TSF Capped,Transformer,84,83,0,1
+0,series,TSF Expanded,Chronos-2,84,72,0,12
+0,series,TSF Expanded,Chronos-2 Capped,84,62,0,22
+0,series,TSF Expanded,Chronos-2 Expanded,84,56,0,28
+0,series,TSF Expanded,Context only,84,67,2,15
+0,series,TSF Expanded,DLinear,84,84,0,0
+0,series,TSF Expanded,LSTM,84,82,0,2
+0,series,TSF Expanded,LightGBM,84,84,0,0
+0,series,TSF Expanded,Local only,84,53,2,29
+0,series,TSF Expanded,Moirai-2,84,74,0,10
+0,series,TSF Expanded,Moirai-2 Capped,84,65,0,19
+0,series,TSF Expanded,Moirai-2 Expanded,84,60,0,24
+0,series,TSF Expanded,PatchTST,84,84,0,0
+0,series,TSF Expanded,Persistence,84,68,3,13
+0,series,TSF Expanded,Persistence Capped,84,71,3,10
+0,series,TSF Expanded,Persistence Expanded,84,69,3,12
+0,series,TSF Expanded,Ridge,84,84,0,0
+0,series,TSF Expanded,Seasonal,84,78,3,3
+0,series,TSF Expanded,Small,84,65,3,16
+0,series,TSF Expanded,Small Capped,84,62,5,17
+0,series,TSF Expanded,Small Expanded,84,52,5,27
+0,series,TSF Expanded,TSF,84,58,3,23
+0,series,TSF Expanded,TSF Capped,84,36,38,10
+0,series,TSF Expanded,Temporal only,84,63,2,19
+0,series,TSF Expanded,Time-LLM,84,84,0,0
+0,series,TSF Expanded,TimesFM-2.5,84,77,2,5
+0,series,TSF Expanded,TimesFM-2.5 Capped,84,72,2,10
+0,series,TSF Expanded,TimesFM-2.5 Expanded,84,70,2,12
+0,series,TSF Expanded,Transformer,84,84,0,0
+0,unit,TSF,Chronos-2,28,19,0,9
+0,unit,TSF,Chronos-2 Capped,28,13,0,15
+0,unit,TSF,Chronos-2 Expanded,28,12,0,16
+0,unit,TSF,Context only,28,20,0,8
+0,unit,TSF,DLinear,28,28,0,0
+0,unit,TSF,LSTM,28,28,0,0
+0,unit,TSF,LightGBM,28,28,0,0
+0,unit,TSF,Local only,28,17,0,11
+0,unit,TSF,Moirai-2,28,25,0,3
+0,unit,TSF,Moirai-2 Capped,28,20,0,8
+0,unit,TSF,Moirai-2 Expanded,28,18,0,10
+0,unit,TSF,PatchTST,28,28,0,0
+0,unit,TSF,Persistence,28,23,0,5
+0,unit,TSF,Persistence Capped,28,25,0,3
+0,unit,TSF,Persistence Expanded,28,25,0,3
+0,unit,TSF,Ridge,28,28,0,0
+0,unit,TSF,Seasonal,28,28,0,0
+0,unit,TSF,Small,28,21,0,7
+0,unit,TSF,Small Capped,28,14,0,14
+0,unit,TSF,Small Expanded,28,14,0,14
+0,unit,TSF,TSF Capped,28,9,0,19
+0,unit,TSF,TSF Expanded,28,8,0,20
+0,unit,TSF,Temporal only,28,24,0,4
+0,unit,TSF,Time-LLM,28,28,0,0
+0,unit,TSF,TimesFM-2.5,28,23,0,5
+0,unit,TSF,TimesFM-2.5 Capped,28,21,0,7
+0,unit,TSF,TimesFM-2.5 Expanded,28,20,0,8
+0,unit,TSF,Transformer,28,28,0,0
+0,unit,TSF Capped,Chronos-2,28,26,0,2
+0,unit,TSF Capped,Chronos-2 Capped,28,16,0,12
+0,unit,TSF Capped,Chronos-2 Expanded,28,14,0,14
+0,unit,TSF Capped,Context only,28,22,0,6
+0,unit,TSF Capped,DLinear,28,28,0,0
+0,unit,TSF Capped,LSTM,28,28,0,0
+0,unit,TSF Capped,LightGBM,28,28,0,0
+0,unit,TSF Capped,Local only,28,18,0,10
+0,unit,TSF Capped,Moirai-2,28,26,0,2
+0,unit,TSF Capped,Moirai-2 Capped,28,23,0,5
+0,unit,TSF Capped,Moirai-2 Expanded,28,21,0,7
+0,unit,TSF Capped,PatchTST,28,28,0,0
+0,unit,TSF Capped,Persistence,28,20,0,8
+0,unit,TSF Capped,Persistence Capped,28,25,0,3
+0,unit,TSF Capped,Persistence Expanded,28,24,0,4
+0,unit,TSF Capped,Ridge,28,28,0,0
+0,unit,TSF Capped,Seasonal,28,28,0,0
+0,unit,TSF Capped,Small,28,24,0,4
+0,unit,TSF Capped,Small Capped,28,20,0,8
+0,unit,TSF Capped,Small Expanded,28,17,0,11
+0,unit,TSF Capped,TSF,28,19,0,9
+0,unit,TSF Capped,TSF Expanded,28,0,16,12
+0,unit,TSF Capped,Temporal only,28,25,0,3
+0,unit,TSF Capped,Time-LLM,28,28,0,0
+0,unit,TSF Capped,TimesFM-2.5,28,26,0,2
+0,unit,TSF Capped,TimesFM-2.5 Capped,28,23,0,5
+0,unit,TSF Capped,TimesFM-2.5 Expanded,28,21,0,7
+0,unit,TSF Capped,Transformer,28,28,0,0
+0,unit,TSF Expanded,Chronos-2,28,27,0,1
+0,unit,TSF Expanded,Chronos-2 Capped,28,19,0,9
+0,unit,TSF Expanded,Chronos-2 Expanded,28,17,0,11
+0,unit,TSF Expanded,Context only,28,23,0,5
+0,unit,TSF Expanded,DLinear,28,28,0,0
+0,unit,TSF Expanded,LSTM,28,28,0,0
+0,unit,TSF Expanded,LightGBM,28,28,0,0
+0,unit,TSF Expanded,Local only,28,21,0,7
+0,unit,TSF Expanded,Moirai-2,28,26,0,2
+0,unit,TSF Expanded,Moirai-2 Capped,28,23,0,5
+0,unit,TSF Expanded,Moirai-2 Expanded,28,22,0,6
+0,unit,TSF Expanded,PatchTST,28,28,0,0
+0,unit,TSF Expanded,Persistence,28,20,0,8
+0,unit,TSF Expanded,Persistence Capped,28,25,0,3
+0,unit,TSF Expanded,Persistence Expanded,28,24,0,4
+0,unit,TSF Expanded,Ridge,28,28,0,0
+0,unit,TSF Expanded,Seasonal,28,28,0,0
+0,unit,TSF Expanded,Small,28,25,0,3
+0,unit,TSF Expanded,Small Capped,28,24,0,4
+0,unit,TSF Expanded,Small Expanded,28,21,0,7
+0,unit,TSF Expanded,TSF,28,20,0,8
+0,unit,TSF Expanded,TSF Capped,28,12,16,0
+0,unit,TSF Expanded,Temporal only,28,27,0,1
+0,unit,TSF Expanded,Time-LLM,28,28,0,0
+0,unit,TSF Expanded,TimesFM-2.5,28,26,0,2
+0,unit,TSF Expanded,TimesFM-2.5 Capped,28,24,0,4
+0,unit,TSF Expanded,TimesFM-2.5 Expanded,28,23,0,5
+0,unit,TSF Expanded,Transformer,28,28,0,0

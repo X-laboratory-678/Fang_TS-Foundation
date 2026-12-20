@@ -1,0 +1,317 @@
+phase,d,variant,arm,sid,unit,mae,pers,fail,n
+test,electricity,blank,K0,electricity__MT_159,kW,29.676315913,4.60986438,0,42
+test,electricity,blank,K0,electricity__MT_163,kW,291.00989797,183.94777266,0,42
+test,electricity,blank,K0,electricity__MT_198,kW,98.153988182,10.052910053,0,42
+test,electricity,blank,K0,electricity__MT_203,kW,171.87993945,34.06724697,0,42
+test,electricity,blank,K0,electricity__MT_210,kW,164.36816122,39.005783192,0,42
+test,electricity,blank,K0,electricity__MT_225,kW,73.478111636,19.194734804,0,42
+test,electricity,blank,K0,electricity__MT_244,kW,46.796406251,13.121668784,0,42
+test,electricity,blank,K0,electricity__MT_264,kW,78.722786931,17.005881443,0,42
+test,electricity,blank,K0,electricity__MT_273,kW,160.47755766,33.301594277,0,41
+test,electricity,blank,K0,electricity__MT_278,kW,25.821920825,6.140036014,0,41
+test,electricity,blank,K0,electricity__MT_304,kW,20.789829762,4.8745300665,0,41
+test,electricity,blank,K0,electricity__MT_327,kW,149.60333271,34.611664445,0,41
+test,electricity,mixed,K0,electricity__MT_159,kW,4.4993716425,4.60986438,0,42
+test,electricity,mixed,K0,electricity__MT_163,kW,177.35729044,183.94777266,0,42
+test,electricity,mixed,K0,electricity__MT_198,kW,10.777640247,10.052910053,0,42
+test,electricity,mixed,K0,electricity__MT_203,kW,37.089041611,34.06724697,0,42
+test,electricity,mixed,K0,electricity__MT_210,kW,42.375036472,39.005783192,0,42
+test,electricity,mixed,K0,electricity__MT_225,kW,18.627604715,19.194734804,0,42
+test,electricity,mixed,K0,electricity__MT_244,kW,13.248923959,13.121668784,0,42
+test,electricity,mixed,K0,electricity__MT_264,kW,18.097600996,17.005881443,0,42
+test,electricity,mixed,K0,electricity__MT_273,kW,38.078729219,33.301594277,0,41
+test,electricity,mixed,K0,electricity__MT_278,kW,6.9003858813,6.140036014,0,41
+test,electricity,mixed,K0,electricity__MT_304,kW,5.1787594893,4.8745300665,0,41
+test,electricity,mixed,K0,electricity__MT_327,kW,35.723503671,34.611664445,0,41
+test,electricity,mixed,full,electricity__MT_159,kW,4.4761540014,4.60986438,0,42
+test,electricity,mixed,full,electricity__MT_163,kW,165.75125694,183.94777266,0,42
+test,electricity,mixed,full,electricity__MT_198,kW,10.792103944,10.052910053,0,42
+test,electricity,mixed,full,electricity__MT_203,kW,38.188297884,34.06724697,0,42
+test,electricity,mixed,full,electricity__MT_210,kW,42.102123597,39.005783192,1,42
+test,electricity,mixed,full,electricity__MT_225,kW,17.951180457,19.194734804,0,42
+test,electricity,mixed,full,electricity__MT_244,kW,13.578915526,13.121668784,0,42
+test,electricity,mixed,full,electricity__MT_264,kW,18.234009793,17.005881443,0,42
+test,electricity,mixed,full,electricity__MT_273,kW,35.376840311,33.301594277,0,41
+test,electricity,mixed,full,electricity__MT_278,kW,6.9193449248,6.140036014,0,41
+test,electricity,mixed,full,electricity__MT_304,kW,5.0847246973,4.8745300665,0,41
+test,electricity,mixed,full,electricity__MT_327,kW,36.259263273,34.611664445,0,41
+test,electricity,mixed,truth50,electricity__MT_159,kW,4.4312520328,4.60986438,0,42
+test,electricity,mixed,truth50,electricity__MT_163,kW,168.67145778,183.94777266,0,42
+test,electricity,mixed,truth50,electricity__MT_198,kW,10.931733814,10.052910053,0,42
+test,electricity,mixed,truth50,electricity__MT_203,kW,36.865749245,34.06724697,0,42
+test,electricity,mixed,truth50,electricity__MT_210,kW,43.879548564,39.005783192,0,42
+test,electricity,mixed,truth50,electricity__MT_225,kW,17.527407477,19.194734804,0,42
+test,electricity,mixed,truth50,electricity__MT_244,kW,13.675445369,13.121668784,0,42
+test,electricity,mixed,truth50,electricity__MT_264,kW,17.672406975,17.005881443,0,42
+test,electricity,mixed,truth50,electricity__MT_273,kW,35.645401595,33.301594277,0,41
+test,electricity,mixed,truth50,electricity__MT_278,kW,6.9564793882,6.140036014,0,41
+test,electricity,mixed,truth50,electricity__MT_304,kW,5.2686092085,4.8745300665,0,41
+test,electricity,mixed,truth50,electricity__MT_327,kW,34.273650977,34.611664445,0,41
+test,industrial,blank,K0,industrial__Motor_current,A,1.7923600053,2.1562557015,0,125
+test,industrial,blank,K0,industrial__Oil_temperature,degC,3.8197387705,3.8518065149,0,125
+test,industrial,blank,K0,industrial__TP2,bar,1.9344012646,1.818505478,0,125
+test,industrial,blank,K0,industrial__TP3,bar,0.56390620701,0.604045744,0,125
+test,industrial,mixed,K0,industrial__Motor_current,A,1.8260385128,2.1562557015,0,125
+test,industrial,mixed,K0,industrial__Oil_temperature,degC,3.1328957705,3.8518065149,0,125
+test,industrial,mixed,K0,industrial__TP2,bar,1.3002650677,1.818505478,0,125
+test,industrial,mixed,K0,industrial__TP3,bar,0.48450510605,0.604045744,0,125
+test,industrial,mixed,full,industrial__Motor_current,A,1.6979978171,2.1562557015,0,125
+test,industrial,mixed,full,industrial__Oil_temperature,degC,3.0520137025,3.8518065149,0,125
+test,industrial,mixed,full,industrial__TP2,bar,1.2685847398,1.818505478,0,125
+test,industrial,mixed,full,industrial__TP3,bar,0.4743538936,0.604045744,0,125
+test,industrial,mixed,truth50,industrial__Motor_current,A,1.5887508374,2.1562557015,0,125
+test,industrial,mixed,truth50,industrial__Oil_temperature,degC,3.0072237831,3.8518065149,0,125
+test,industrial,mixed,truth50,industrial__TP2,bar,1.2911561723,1.818505478,0,125
+test,industrial,mixed,truth50,industrial__TP3,bar,0.46769129567,0.604045744,0,125
+test,industrial,mixed,truth_matched,industrial__Motor_current,A,1.6536996997,2.1562557015,0,125
+test,industrial,mixed,truth_matched,industrial__Oil_temperature,degC,3.0940697149,3.8518065149,0,125
+test,industrial,mixed,truth_matched,industrial__TP2,bar,1.2939679642,1.818505478,0,125
+test,industrial,mixed,truth_matched,industrial__TP3,bar,0.45574218223,0.604045744,0,125
+test,mobility,blank,K0,mobility__capital_bikeshare_total,rentals/hour,405.44866667,140.576,0,500
+test,mobility,mixed,K0,mobility__capital_bikeshare_total,rentals/hour,108.64,140.576,0,500
+test,mobility,mixed,full,mobility__capital_bikeshare_total,rentals/hour,88.239333333,140.576,0,500
+test,mobility,mixed,truth50,mobility__capital_bikeshare_total,rentals/hour,93.848,140.576,0,500
+test,retail,blank,K0,retail__20675,gross recorded units/day,23.031746032,9.5634920635,0,42
+test,retail,blank,K0,retail__21465,gross recorded units/day,4.1349206349,1.1825396825,0,42
+test,retail,blank,K0,retail__22066,gross recorded units/day,42.833333333,10.46031746,0,42
+test,retail,blank,K0,retail__22098,gross recorded units/day,36.992063492,16.888888889,0,42
+test,retail,blank,K0,retail__22277,gross recorded units/day,5.0793650794,2.1428571429,0,42
+test,retail,blank,K0,retail__22451,gross recorded units/day,0.24603174603,0,0,42
+test,retail,blank,K0,retail__22594,gross recorded units/day,25.373015873,14.079365079,0,42
+test,retail,blank,K0,retail__37447,gross recorded units/day,12.103174603,2.8333333333,0,42
+test,retail,blank,K0,retail__72741,gross recorded units/day,82.406504065,28.276422764,0,41
+test,retail,blank,K0,retail__84685,gross recorded units/day,0.54471544715,0,0,41
+test,retail,blank,K0,retail__85049G,gross recorded units/day,18.008130081,7.0162601626,0,41
+test,retail,blank,K0,retail__85067,gross recorded units/day,0,0,0,41
+test,retail,mixed,K0,retail__20675,gross recorded units/day,6.0555555556,9.5634920635,0,42
+test,retail,mixed,K0,retail__21465,gross recorded units/day,0.79365079365,1.1825396825,0,42
+test,retail,mixed,K0,retail__22066,gross recorded units/day,6.6746031746,10.46031746,0,42
+test,retail,mixed,K0,retail__22098,gross recorded units/day,9.5952380952,16.888888889,0,42
+test,retail,mixed,K0,retail__22277,gross recorded units/day,1.5317460317,2.1428571429,0,42
+test,retail,mixed,K0,retail__22451,gross recorded units/day,0,0,0,42
+test,retail,mixed,K0,retail__22594,gross recorded units/day,11.642857143,14.079365079,0,42
+test,retail,mixed,K0,retail__37447,gross recorded units/day,1.6984126984,2.8333333333,0,42
+test,retail,mixed,K0,retail__72741,gross recorded units/day,21.178861789,28.276422764,0,41
+test,retail,mixed,K0,retail__84685,gross recorded units/day,0,0,0,41
+test,retail,mixed,K0,retail__85049G,gross recorded units/day,4.8048780488,7.0162601626,0,41
+test,retail,mixed,K0,retail__85067,gross recorded units/day,0,0,0,41
+test,retail,mixed,full,retail__20675,gross recorded units/day,5.9920634921,9.5634920635,0,42
+test,retail,mixed,full,retail__21465,gross recorded units/day,0.69841269841,1.1825396825,0,42
+test,retail,mixed,full,retail__22066,gross recorded units/day,6.6746031746,10.46031746,0,42
+test,retail,mixed,full,retail__22098,gross recorded units/day,9.880952381,16.888888889,0,42
+test,retail,mixed,full,retail__22277,gross recorded units/day,1.5317460317,2.1428571429,0,42
+test,retail,mixed,full,retail__22451,gross recorded units/day,0,0,0,42
+test,retail,mixed,full,retail__22594,gross recorded units/day,11.642857143,14.079365079,0,42
+test,retail,mixed,full,retail__37447,gross recorded units/day,1.6984126984,2.8333333333,0,42
+test,retail,mixed,full,retail__72741,gross recorded units/day,19.422764228,28.276422764,0,41
+test,retail,mixed,full,retail__84685,gross recorded units/day,0,0,0,41
+test,retail,mixed,full,retail__85049G,gross recorded units/day,4.8292682927,7.0162601626,0,41
+test,retail,mixed,full,retail__85067,gross recorded units/day,0,0,0,41
+test,retail,mixed,truth50,retail__20675,gross recorded units/day,5.9920634921,9.5634920635,0,42
+test,retail,mixed,truth50,retail__21465,gross recorded units/day,0.69841269841,1.1825396825,0,42
+test,retail,mixed,truth50,retail__22066,gross recorded units/day,6.6746031746,10.46031746,0,42
+test,retail,mixed,truth50,retail__22098,gross recorded units/day,9.880952381,16.888888889,0,42
+test,retail,mixed,truth50,retail__22277,gross recorded units/day,1.5317460317,2.1428571429,0,42
+test,retail,mixed,truth50,retail__22451,gross recorded units/day,0,0,0,42
+test,retail,mixed,truth50,retail__22594,gross recorded units/day,11.642857143,14.079365079,0,42
+test,retail,mixed,truth50,retail__37447,gross recorded units/day,1.6984126984,2.8333333333,0,42
+test,retail,mixed,truth50,retail__72741,gross recorded units/day,19.422764228,28.276422764,0,41
+test,retail,mixed,truth50,retail__84685,gross recorded units/day,0,0,0,41
+test,retail,mixed,truth50,retail__85049G,gross recorded units/day,4.8292682927,7.0162601626,0,41
+test,retail,mixed,truth50,retail__85067,gross recorded units/day,0,0,0,41
+test,retail,mixed,truth_matched,retail__20675,gross recorded units/day,5.9920634921,9.5634920635,0,42
+test,retail,mixed,truth_matched,retail__21465,gross recorded units/day,0.74603174603,1.1825396825,0,42
+test,retail,mixed,truth_matched,retail__22066,gross recorded units/day,6.6746031746,10.46031746,0,42
+test,retail,mixed,truth_matched,retail__22098,gross recorded units/day,9.880952381,16.888888889,0,42
+test,retail,mixed,truth_matched,retail__22277,gross recorded units/day,1.5317460317,2.1428571429,0,42
+test,retail,mixed,truth_matched,retail__22451,gross recorded units/day,0,0,0,42
+test,retail,mixed,truth_matched,retail__22594,gross recorded units/day,11.642857143,14.079365079,0,42
+test,retail,mixed,truth_matched,retail__37447,gross recorded units/day,1.6984126984,2.8333333333,0,42
+test,retail,mixed,truth_matched,retail__72741,gross recorded units/day,19.422764228,28.276422764,0,41
+test,retail,mixed,truth_matched,retail__84685,gross recorded units/day,0,0,0,41
+test,retail,mixed,truth_matched,retail__85049G,gross recorded units/day,4.8292682927,7.0162601626,0,41
+test,retail,mixed,truth_matched,retail__85067,gross recorded units/day,0,0,0,41
+val,electricity,blank,K0,electricity__MT_159,kW,42.72003005,3.9487867178,0,25
+val,electricity,blank,K0,electricity__MT_163,kW,273.25621127,95.576036866,0,25
+val,electricity,blank,K0,electricity__MT_198,kW,95.691868967,16.276159655,0,25
+val,electricity,blank,K0,electricity__MT_203,kW,126.94788961,45.906810036,0,25
+val,electricity,blank,K0,electricity__MT_210,kW,138.20659528,48.647717485,0,25
+val,electricity,blank,K0,electricity__MT_225,kW,78.04232497,21.70302439,0,25
+val,electricity,blank,K0,electricity__MT_244,kW,49.477721505,14.088561791,0,25
+val,electricity,blank,K0,electricity__MT_264,kW,64.982588211,14.150957024,0,25
+val,electricity,blank,K0,electricity__MT_273,kW,131.731732,30.830830831,0,25
+val,electricity,blank,K0,electricity__MT_278,kW,24.43541822,4.5344125583,0,25
+val,electricity,blank,K0,electricity__MT_304,kW,20.752588975,4.8208807897,0,25
+val,electricity,blank,K0,electricity__MT_327,kW,145.43986495,34.810718114,0,25
+val,electricity,mixed,K0,electricity__MT_159,kW,3.8736004149,3.9487867178,0,25
+val,electricity,mixed,K0,electricity__MT_163,kW,94.247620583,95.576036866,0,25
+val,electricity,mixed,K0,electricity__MT_198,kW,16.716286511,16.276159655,0,25
+val,electricity,mixed,K0,electricity__MT_203,kW,48.833571307,45.906810036,0,25
+val,electricity,mixed,K0,electricity__MT_210,kW,51.171224346,48.647717485,0,25
+val,electricity,mixed,K0,electricity__MT_225,kW,21.880491093,21.70302439,0,25
+val,electricity,mixed,K0,electricity__MT_244,kW,14.003686253,14.088561791,0,25
+val,electricity,mixed,K0,electricity__MT_264,kW,13.653005422,14.150957024,0,25
+val,electricity,mixed,K0,electricity__MT_273,kW,33.326660114,30.830830831,0,25
+val,electricity,mixed,K0,electricity__MT_278,kW,5.3754077613,4.5344125583,0,25
+val,electricity,mixed,K0,electricity__MT_304,kW,5.1837864417,4.8208807897,0,25
+val,electricity,mixed,K0,electricity__MT_327,kW,41.104078222,34.810718114,0,25
+val,electricity,mixed,full,electricity__MT_159,kW,3.9358537572,3.9487867178,0,25
+val,electricity,mixed,full,electricity__MT_163,kW,92.82558614,95.576036866,0,25
+val,electricity,mixed,full,electricity__MT_198,kW,16.69179524,16.276159655,0,25
+val,electricity,mixed,full,electricity__MT_203,kW,47.2098925,45.906810036,0,25
+val,electricity,mixed,full,electricity__MT_210,kW,48.808944085,48.647717485,0,25
+val,electricity,mixed,full,electricity__MT_225,kW,21.289649345,21.70302439,0,25
+val,electricity,mixed,full,electricity__MT_244,kW,13.922445297,14.088561791,0,25
+val,electricity,mixed,full,electricity__MT_264,kW,13.019060742,14.150957024,0,25
+val,electricity,mixed,full,electricity__MT_273,kW,32.832832892,30.830830831,0,25
+val,electricity,mixed,full,electricity__MT_278,kW,5.0971546025,4.5344125583,0,25
+val,electricity,mixed,full,electricity__MT_304,kW,4.7874789046,4.8208807897,0,25
+val,electricity,mixed,full,electricity__MT_327,kW,38.026318318,34.810718114,0,25
+val,electricity,mixed,truth50,electricity__MT_159,kW,3.9995457953,3.9487867178,0,25
+val,electricity,mixed,truth50,electricity__MT_163,kW,87.89946646,95.576036866,0,25
+val,electricity,mixed,truth50,electricity__MT_198,kW,16.667117276,16.276159655,0,25
+val,electricity,mixed,truth50,electricity__MT_203,kW,48.058393082,45.906810036,0,25
+val,electricity,mixed,truth50,electricity__MT_210,kW,49.36695249,48.647717485,0,25
+val,electricity,mixed,truth50,electricity__MT_225,kW,21.927562287,21.70302439,0,25
+val,electricity,mixed,truth50,electricity__MT_244,kW,14.196615235,14.088561791,0,25
+val,electricity,mixed,truth50,electricity__MT_264,kW,13.530596208,14.150957024,0,25
+val,electricity,mixed,truth50,electricity__MT_273,kW,32.992993064,30.830830831,0,25
+val,electricity,mixed,truth50,electricity__MT_278,kW,5.1075769406,4.5344125583,0,25
+val,electricity,mixed,truth50,electricity__MT_304,kW,5.1636535563,4.8208807897,0,25
+val,electricity,mixed,truth50,electricity__MT_327,kW,39.467390992,34.810718114,0,25
+val,industrial,blank,K0,industrial__Motor_current,A,1.6980871248,1.8333133708,0,75
+val,industrial,blank,K0,industrial__Oil_temperature,degC,3.5202667561,3.2278218891,0,75
+val,industrial,blank,K0,industrial__TP2,bar,2.0795120274,1.7017269138,0,75
+val,industrial,blank,K0,industrial__TP3,bar,0.45716927942,0.54396568033,0,75
+val,industrial,mixed,K0,industrial__Motor_current,A,1.6084470899,1.8333133708,0,75
+val,industrial,mixed,K0,industrial__Oil_temperature,degC,2.6130349253,3.2278218891,0,75
+val,industrial,mixed,K0,industrial__TP2,bar,1.495946942,1.7017269138,0,75
+val,industrial,mixed,K0,industrial__TP3,bar,0.4316493267,0.54396568033,0,75
+val,industrial,mixed,full,industrial__Motor_current,A,1.4570702289,1.8333133708,0,75
+val,industrial,mixed,full,industrial__Oil_temperature,degC,2.5166088647,3.2278218891,0,75
+val,industrial,mixed,full,industrial__TP2,bar,1.3248180267,1.7017269138,0,75
+val,industrial,mixed,full,industrial__TP3,bar,0.39762589544,0.54396568033,0,75
+val,industrial,mixed,truth50,industrial__Motor_current,A,1.3300830349,1.8333133708,0,75
+val,industrial,mixed,truth50,industrial__Oil_temperature,degC,2.4338167713,3.2278218891,0,75
+val,industrial,mixed,truth50,industrial__TP2,bar,1.2869718264,1.7017269138,0,75
+val,industrial,mixed,truth50,industrial__TP3,bar,0.38117000091,0.54396568033,0,75
+val,industrial,mixed,truth_matched,industrial__Motor_current,A,1.3845170881,1.8333133708,0,75
+val,industrial,mixed,truth_matched,industrial__Oil_temperature,degC,2.4555372872,3.2278218891,0,75
+val,industrial,mixed,truth_matched,industrial__TP2,bar,1.317399509,1.7017269138,0,75
+val,industrial,mixed,truth_matched,industrial__TP3,bar,0.39757757172,0.54396568033,0,75
+val,mobility,blank,K0,mobility__capital_bikeshare_total,rentals/hour,422.55888889,164.92444444,0,300
+val,mobility,mixed,K0,mobility__capital_bikeshare_total,rentals/hour,132.81444444,164.92444444,0,300
+val,mobility,mixed,full,mobility__capital_bikeshare_total,rentals/hour,105.49222222,164.92444444,0,300
+val,mobility,mixed,truth50,mobility__capital_bikeshare_total,rentals/hour,110.41444444,164.92444444,0,300
+val,retail,blank,K0,retail__20675,gross recorded units/day,39.866666667,10.72,0,25
+val,retail,blank,K0,retail__21465,gross recorded units/day,4.2266666667,1.44,0,25
+val,retail,blank,K0,retail__22066,gross recorded units/day,38.96,18.16,0,25
+val,retail,blank,K0,retail__22098,gross recorded units/day,8.0266666667,2.7733333333,0,25
+val,retail,blank,K0,retail__22277,gross recorded units/day,3.1866666667,1.5066666667,0,25
+val,retail,blank,K0,retail__22451,gross recorded units/day,4.4533333333,0.2,0,25
+val,retail,blank,K0,retail__22594,gross recorded units/day,4.7466666667,1.04,0,25
+val,retail,blank,K0,retail__37447,gross recorded units/day,16.12,4.6266666667,0,25
+val,retail,blank,K0,retail__72741,gross recorded units/day,50.906666667,37.173333333,0,25
+val,retail,blank,K0,retail__84685,gross recorded units/day,1.2666666667,0.2,0,25
+val,retail,blank,K0,retail__85049G,gross recorded units/day,18.586666667,5.88,0,25
+val,retail,blank,K0,retail__85067,gross recorded units/day,0.08,0,0,25
+val,retail,mixed,K0,retail__20675,gross recorded units/day,7.1733333333,10.72,0,25
+val,retail,mixed,K0,retail__21465,gross recorded units/day,0.97333333333,1.44,0,25
+val,retail,mixed,K0,retail__22066,gross recorded units/day,9.84,18.16,0,25
+val,retail,mixed,K0,retail__22098,gross recorded units/day,2.16,2.7733333333,0,25
+val,retail,mixed,K0,retail__22277,gross recorded units/day,0.89333333333,1.5066666667,0,25
+val,retail,mixed,K0,retail__22451,gross recorded units/day,0.13333333333,0.2,0,25
+val,retail,mixed,K0,retail__22594,gross recorded units/day,0.52,1.04,0,25
+val,retail,mixed,K0,retail__37447,gross recorded units/day,3.0666666667,4.6266666667,0,25
+val,retail,mixed,K0,retail__72741,gross recorded units/day,15.573333333,37.173333333,0,25
+val,retail,mixed,K0,retail__84685,gross recorded units/day,0.16,0.2,0,25
+val,retail,mixed,K0,retail__85049G,gross recorded units/day,4.0266666667,5.88,0,25
+val,retail,mixed,K0,retail__85067,gross recorded units/day,0,0,0,25
+val,retail,mixed,full,retail__20675,gross recorded units/day,7.16,10.72,0,25
+val,retail,mixed,full,retail__21465,gross recorded units/day,0.97333333333,1.44,0,25
+val,retail,mixed,full,retail__22066,gross recorded units/day,9.84,18.16,0,25
+val,retail,mixed,full,retail__22098,gross recorded units/day,2.1466666667,2.7733333333,0,25
+val,retail,mixed,full,retail__22277,gross recorded units/day,0.8,1.5066666667,0,25
+val,retail,mixed,full,retail__22451,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,full,retail__22594,gross recorded units/day,0.52,1.04,0,25
+val,retail,mixed,full,retail__37447,gross recorded units/day,3.0666666667,4.6266666667,0,25
+val,retail,mixed,full,retail__72741,gross recorded units/day,15.573333333,37.173333333,0,25
+val,retail,mixed,full,retail__84685,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,full,retail__85049G,gross recorded units/day,4.0266666667,5.88,0,25
+val,retail,mixed,full,retail__85067,gross recorded units/day,0,0,0,25
+val,retail,mixed,truth50,retail__20675,gross recorded units/day,7.16,10.72,0,25
+val,retail,mixed,truth50,retail__21465,gross recorded units/day,0.97333333333,1.44,0,25
+val,retail,mixed,truth50,retail__22066,gross recorded units/day,9.84,18.16,0,25
+val,retail,mixed,truth50,retail__22098,gross recorded units/day,2.1466666667,2.7733333333,0,25
+val,retail,mixed,truth50,retail__22277,gross recorded units/day,0.8,1.5066666667,0,25
+val,retail,mixed,truth50,retail__22451,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,truth50,retail__22594,gross recorded units/day,0.52,1.04,0,25
+val,retail,mixed,truth50,retail__37447,gross recorded units/day,3.0666666667,4.6266666667,0,25
+val,retail,mixed,truth50,retail__72741,gross recorded units/day,15.573333333,37.173333333,0,25
+val,retail,mixed,truth50,retail__84685,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,truth50,retail__85049G,gross recorded units/day,4.0266666667,5.88,0,25
+val,retail,mixed,truth50,retail__85067,gross recorded units/day,0,0,0,25
+val,retail,mixed,truth_matched,retail__20675,gross recorded units/day,7.16,10.72,0,25
+val,retail,mixed,truth_matched,retail__21465,gross recorded units/day,0.97333333333,1.44,0,25
+val,retail,mixed,truth_matched,retail__22066,gross recorded units/day,9.84,18.16,0,25
+val,retail,mixed,truth_matched,retail__22098,gross recorded units/day,2.1466666667,2.7733333333,0,25
+val,retail,mixed,truth_matched,retail__22277,gross recorded units/day,0.8,1.5066666667,0,25
+val,retail,mixed,truth_matched,retail__22451,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,truth_matched,retail__22594,gross recorded units/day,0.52,1.04,0,25
+val,retail,mixed,truth_matched,retail__37447,gross recorded units/day,3.0666666667,4.6266666667,0,25
+val,retail,mixed,truth_matched,retail__72741,gross recorded units/day,15.573333333,37.173333333,0,25
+val,retail,mixed,truth_matched,retail__84685,gross recorded units/day,0.12,0.2,0,25
+val,retail,mixed,truth_matched,retail__85049G,gross recorded units/day,4.0266666667,5.88,0,25
+val,retail,mixed,truth_matched,retail__85067,gross recorded units/day,0,0,0,25
+val,environment,blank,K0,environment__Aotizhongxin,ug/m^3,114.6,14.133333333,0,50
+val,environment,blank,K0,environment__Changping,ug/m^3,77.266666667,13.04,0,50
+val,environment,blank,K0,environment__Dongsi,ug/m^3,107.52666667,29.946666667,0,50
+val,environment,blank,K0,environment__Gucheng,ug/m^3,93.713333333,20.633333333,0,50
+val,environment,blank,K0,environment__Nongzhanguan,ug/m^3,104.29288889,24.6,0,50
+val,environment,blank,K0,environment__Wanliu,ug/m^3,100.94,11.393333333,0,50
+val,environment,mixed,K0,environment__Aotizhongxin,ug/m^3,17.84,14.133333333,0,50
+val,environment,mixed,K0,environment__Changping,ug/m^3,17.04,13.04,0,50
+val,environment,mixed,K0,environment__Dongsi,ug/m^3,34.3,29.946666667,0,50
+val,environment,mixed,K0,environment__Gucheng,ug/m^3,26.66,20.633333333,0,50
+val,environment,mixed,K0,environment__Nongzhanguan,ug/m^3,33.64,24.6,0,50
+val,environment,mixed,K0,environment__Wanliu,ug/m^3,13.953333333,11.393333333,0,50
+val,environment,mixed,full,environment__Aotizhongxin,ug/m^3,16.153333333,14.133333333,0,50
+val,environment,mixed,full,environment__Changping,ug/m^3,13.453333333,13.04,0,50
+val,environment,mixed,full,environment__Dongsi,ug/m^3,30.306666667,29.946666667,0,50
+val,environment,mixed,full,environment__Gucheng,ug/m^3,25.686666667,20.633333333,0,50
+val,environment,mixed,full,environment__Nongzhanguan,ug/m^3,27.006666667,24.6,0,50
+val,environment,mixed,full,environment__Wanliu,ug/m^3,13.76,11.393333333,0,50
+val,environment,mixed,truth50,environment__Aotizhongxin,ug/m^3,16.246666667,14.133333333,0,50
+val,environment,mixed,truth50,environment__Changping,ug/m^3,13.88,13.04,0,50
+val,environment,mixed,truth50,environment__Dongsi,ug/m^3,28.813333333,29.946666667,0,50
+val,environment,mixed,truth50,environment__Gucheng,ug/m^3,25.933333333,20.633333333,0,50
+val,environment,mixed,truth50,environment__Nongzhanguan,ug/m^3,28.766666667,24.6,0,50
+val,environment,mixed,truth50,environment__Wanliu,ug/m^3,13.553333333,11.393333333,0,50
+val,finance,blank,K0,finance__EUR_AUD,AUD/EUR,0.03493255814,0.0081279069767,0,43
+val,finance,mixed,K0,finance__EUR_AUD,AUD/EUR,0.0091837209302,0.0081279069767,0,43
+val,finance,mixed,full,finance__EUR_AUD,AUD/EUR,0.0083201550388,0.0081279069767,0,43
+val,finance,mixed,truth50,finance__EUR_AUD,AUD/EUR,0.0085046511628,0.0081279069767,0,43
+val,finance,blank,K0,finance__EUR_CAD,CAD/EUR,0.027762015504,0.0071736434109,0,43
+val,finance,mixed,K0,finance__EUR_CAD,CAD/EUR,0.0077379844961,0.0071736434109,0,43
+val,finance,mixed,full,finance__EUR_CAD,CAD/EUR,0.0074937984496,0.0071736434109,0,43
+val,finance,mixed,truth50,finance__EUR_CAD,CAD/EUR,0.0074131782946,0.0071736434109,0,43
+val,finance,blank,K0,finance__EUR_CHF,CHF/EUR,0.01361627907,0.0028341085271,0,43
+val,finance,mixed,K0,finance__EUR_CHF,CHF/EUR,0.0029713178295,0.0028341085271,0,43
+val,finance,mixed,full,finance__EUR_CHF,CHF/EUR,0.0029945736434,0.0028341085271,0,43
+val,finance,mixed,truth50,finance__EUR_CHF,CHF/EUR,0.0030224806202,0.0028341085271,0,43
+val,finance,blank,K0,finance__EUR_GBP,GBP/EUR,0.014302248062,0.0035520930233,0,43
+val,finance,mixed,K0,finance__EUR_GBP,GBP/EUR,0.0038418604651,0.0035520930233,0,43
+val,finance,mixed,full,finance__EUR_GBP,GBP/EUR,0.0037948062016,0.0035520930233,0,43
+val,finance,mixed,truth50,finance__EUR_GBP,GBP/EUR,0.0037719379845,0.0035520930233,0,43
+val,finance,blank,K0,finance__EUR_JPY,JPY/EUR,4.4335659147,0.69224806202,0,43
+val,finance,mixed,K0,finance__EUR_JPY,JPY/EUR,0.81108527132,0.69224806202,0,43
+val,finance,mixed,full,finance__EUR_JPY,JPY/EUR,0.79705426357,0.69224806202,0,43
+val,finance,mixed,truth50,finance__EUR_JPY,JPY/EUR,0.84968992248,0.69224806202,0,43
+val,finance,blank,K0,finance__EUR_SEK,SEK/EUR,0.11932015504,0.030504651163,0,43
+val,finance,mixed,K0,finance__EUR_SEK,SEK/EUR,0.033458139535,0.030504651163,0,43
+val,finance,mixed,full,finance__EUR_SEK,SEK/EUR,0.031359689922,0.030504651163,0,43
+val,finance,mixed,truth50,finance__EUR_SEK,SEK/EUR,0.032569767442,0.030504651163,0,43
+val,finance,blank,K0,finance__EUR_USD,USD/EUR,0.01999047619,0.0062873015873,0,42
+val,finance,mixed,K0,finance__EUR_USD,USD/EUR,0.0072182539683,0.0062873015873,0,42
+val,finance,mixed,full,finance__EUR_USD,USD/EUR,0.0067992063492,0.0062873015873,0,42
+val,finance,mixed,truth50,finance__EUR_USD,USD/EUR,0.0065714285714,0.0062873015873,0,42

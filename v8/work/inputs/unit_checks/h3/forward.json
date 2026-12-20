@@ -1,0 +1,91 @@
+{
+  "arch": "llama",
+  "h": 3,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu126",
+  "numpy": "2.2.6",
+  "batch": 64,
+  "origins": 3000,
+  "init_sec": 23.458135960972868,
+  "prepare_sec": 0.1767612029798329,
+  "runs": [
+    {
+      "run": "llama_v25_h3_s11",
+      "load_sec": 0.163707371102646,
+      "forward_sec": 50.66776721191127,
+      "ms_per_origin": 16.889255737303756,
+      "peak_allocated_GiB": 9.047442436218262,
+      "reference": {
+        "max_abs": 0.0,
+        "elements": 45000,
+        "changed": 0,
+        "mean_abs": 0.0,
+        "max_abs_mean_gate": 0.0
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 0.07273483276367188,
+          "max_gate_diff": 0.002726256847381592
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 0.02951232910156243,
+          "max_gate_diff": 0.001991093158721924
+        }
+      ]
+    },
+    {
+      "run": "llama_v25_h3_s29",
+      "load_sec": 0.2252021940657869,
+      "forward_sec": 50.80538833595347,
+      "ms_per_origin": 16.935129445317823,
+      "peak_allocated_GiB": 9.047442436218262,
+      "reference": {
+        "max_abs": 0.0,
+        "elements": 45000,
+        "changed": 0,
+        "mean_abs": 0.0,
+        "max_abs_mean_gate": 0.0
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 0.04628944396972656,
+          "max_gate_diff": 0.003921151161193848
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 0.005455169677734517,
+          "max_gate_diff": 0.0025975704193115234
+        }
+      ]
+    },
+    {
+      "run": "llama_v25_h3_s47",
+      "load_sec": 0.3790811609942466,
+      "forward_sec": 50.921013150014915,
+      "ms_per_origin": 16.97367105000497,
+      "peak_allocated_GiB": 9.047442436218262,
+      "reference": {
+        "max_abs": 0.0,
+        "elements": 45000,
+        "changed": 0,
+        "mean_abs": 0.0,
+        "max_abs_mean_gate": 0.0
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 0.05872058868408203,
+          "max_gate_diff": 0.001967906951904297
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 0.007274169921875018,
+          "max_gate_diff": 0.001967906951904297
+        }
+      ]
+    }
+  ]
+}

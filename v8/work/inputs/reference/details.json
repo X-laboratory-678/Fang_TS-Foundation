@@ -1,0 +1,481 @@
+{
+  "quality": {
+    "electricity": {
+      "candidates": 370,
+      "eligible": 156,
+      "selected": 12
+    },
+    "mobility": {
+      "candidates": 1,
+      "eligible": 1,
+      "selected": 1
+    },
+    "retail": {
+      "candidates": 4873,
+      "eligible": 1284,
+      "selected": 12
+    },
+    "environment": {
+      "candidates": 12,
+      "eligible": 12,
+      "selected": 6
+    },
+    "finance": {
+      "candidates": 8,
+      "eligible": 7,
+      "selected": 7
+    },
+    "industrial": {
+      "candidates": 4,
+      "eligible": 4,
+      "selected": 4
+    }
+  },
+  "datasets": [
+    {
+      "domain": "electricity",
+      "dataset": "ElectricityLoadDiagrams20112014",
+      "selected_series": 12,
+      "frequency": "15min",
+      "start": "2011-01-01 00:15:00",
+      "end": "2015-01-01 00:00:00",
+      "series_ids": "electricity__MT_273;electricity__MT_244;electricity__MT_159;electricity__MT_264;electricity__MT_210;electricity__MT_198;electricity__MT_163;electricity__MT_225;electricity__MT_304;electricity__MT_278;electricity__MT_203;electricity__MT_327",
+      "source_url": "https://archive.ics.uci.edu/dataset/321/electricityloaddiagrams20112014",
+      "doi": "10.24432/C58C86",
+      "license": "CC-BY-4.0",
+      "raw_sha256": "f6c4d0e0df12ecdb9ea008dd6eef3518adb52c559d04a9bac2e1b81dcfc8d4e1",
+      "download_bytes": 261335609
+    },
+    {
+      "domain": "environment",
+      "dataset": "Beijing Multi-Site Air Quality",
+      "selected_series": 6,
+      "frequency": "1h",
+      "start": "2013-03-01 00:00:00",
+      "end": "2017-02-28 23:00:00",
+      "series_ids": "environment__Nongzhanguan;environment__Aotizhongxin;environment__Gucheng;environment__Wanliu;environment__Changping;environment__Dongsi",
+      "source_url": "https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data",
+      "doi": "10.24432/C5RK5G",
+      "license": "CC-BY-4.0",
+      "raw_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+      "download_bytes": 8192212
+    },
+    {
+      "domain": "mobility",
+      "dataset": "Bike Sharing",
+      "selected_series": 1,
+      "frequency": "1h",
+      "start": "2011-01-01 00:00:00",
+      "end": "2012-12-31 23:00:00",
+      "series_ids": "mobility__capital_bikeshare_total",
+      "source_url": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+      "doi": "10.24432/C5W894",
+      "license": "CC-BY-4.0",
+      "raw_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+      "download_bytes": 279992
+    },
+    {
+      "domain": "retail",
+      "dataset": "Online Retail II",
+      "selected_series": 12,
+      "frequency": "1D",
+      "start": "2009-12-01 00:00:00",
+      "end": "2011-12-09 00:00:00",
+      "series_ids": "retail__72741;retail__22066;retail__20675;retail__85049G;retail__37447;retail__21465;retail__85067;retail__84685;retail__22451;retail__22098;retail__22277;retail__22594",
+      "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+      "doi": "10.24432/C5CG6D",
+      "license": "CC-BY-4.0",
+      "raw_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+      "download_bytes": 45622418
+    },
+    {
+      "domain": "industrial",
+      "dataset": "MetroPT-3",
+      "selected_series": 4,
+      "frequency": "5min",
+      "start": "2020-02-01 00:00:00",
+      "end": "2020-09-01 04:00:00",
+      "series_ids": "industrial__TP3;industrial__Oil_temperature;industrial__TP2;industrial__Motor_current",
+      "source_url": "https://archive.ics.uci.edu/dataset/791/metropt+3+dataset",
+      "doi": "10.24432/C5VW3R",
+      "license": "CC-BY-4.0",
+      "raw_sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+      "download_bytes": 218381995
+    },
+    {
+      "domain": "finance",
+      "dataset": "ECB Euro foreign exchange reference rates",
+      "selected_series": 7,
+      "frequency": "business_observation",
+      "start": "1999-01-04 00:00:00",
+      "end": "2024-12-31 00:00:00",
+      "series_ids": "finance__EUR_CHF;finance__EUR_CAD;finance__EUR_SEK;finance__EUR_AUD;finance__EUR_JPY;finance__EUR_USD;finance__EUR_GBP",
+      "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "doi": "",
+      "license": "ECB/ESCB statistics reuse policy; retain original snapshot, cite source and label derived research files",
+      "raw_sha256": "f2369ec0c2d1c44bc8196161123a43e313bfffddf22c9947e44bf3780df512aa",
+      "download_bytes": 644801
+    }
+  ],
+  "splits": {
+    "electricity": {
+      "sft": {
+        "start": "2011-01-01 00:15:00",
+        "end": "2012-12-31 12:00:00",
+        "idx_start": 0,
+        "idx_end": 70128
+      },
+      "preference_train": {
+        "start": "2012-12-31 12:15:00",
+        "end": "2013-08-07 15:30:00",
+        "idx_start": 70128,
+        "idx_end": 91166
+      },
+      "validation": {
+        "start": "2013-08-07 15:45:00",
+        "end": "2014-03-14 19:00:00",
+        "idx_start": 91166,
+        "idx_end": 112204
+      },
+      "test": {
+        "start": "2014-03-14 19:15:00",
+        "end": "2015-01-01 00:00:00",
+        "idx_start": 112204,
+        "idx_end": 140256
+      }
+    },
+    "environment": {
+      "sft": {
+        "start": "2013-03-01 00:00:00",
+        "end": "2015-03-01 11:00:00",
+        "idx_start": 0,
+        "idx_end": 17532
+      },
+      "preference_train": {
+        "start": "2015-03-01 12:00:00",
+        "end": "2015-10-06 14:00:00",
+        "idx_start": 17532,
+        "idx_end": 22791
+      },
+      "validation": {
+        "start": "2015-10-06 15:00:00",
+        "end": "2016-05-12 18:00:00",
+        "idx_start": 22791,
+        "idx_end": 28051
+      },
+      "test": {
+        "start": "2016-05-12 19:00:00",
+        "end": "2017-02-28 23:00:00",
+        "idx_start": 28051,
+        "idx_end": 35064
+      }
+    },
+    "finance": {
+      "sft": {
+        "start": "1999-01-04 00:00:00",
+        "end": "2011-12-28 00:00:00",
+        "idx_start": 0,
+        "idx_end": 3329
+      },
+      "preference_train": {
+        "start": "2011-12-29 00:00:00",
+        "end": "2015-11-24 00:00:00",
+        "idx_start": 3329,
+        "idx_end": 4327
+      },
+      "validation": {
+        "start": "2015-11-25 00:00:00",
+        "end": "2019-10-21 00:00:00",
+        "idx_start": 4327,
+        "idx_end": 5326
+      },
+      "test": {
+        "start": "2019-10-22 00:00:00",
+        "end": "2024-12-31 00:00:00",
+        "idx_start": 5326,
+        "idx_end": 6658
+      }
+    },
+    "industrial": {
+      "sft": {
+        "start": "2020-02-01 00:00:00",
+        "end": "2020-05-17 13:55:00",
+        "idx_start": 0,
+        "idx_end": 30696
+      },
+      "preference_train": {
+        "start": "2020-05-17 14:00:00",
+        "end": "2020-06-18 13:20:00",
+        "idx_start": 30696,
+        "idx_end": 39905
+      },
+      "validation": {
+        "start": "2020-06-18 13:25:00",
+        "end": "2020-07-20 12:45:00",
+        "idx_start": 39905,
+        "idx_end": 49114
+      },
+      "test": {
+        "start": "2020-07-20 12:50:00",
+        "end": "2020-09-01 04:00:00",
+        "idx_start": 49114,
+        "idx_end": 61393
+      }
+    },
+    "mobility": {
+      "sft": {
+        "start": "2011-01-01 00:00:00",
+        "end": "2012-01-01 11:00:00",
+        "idx_start": 0,
+        "idx_end": 8772
+      },
+      "preference_train": {
+        "start": "2012-01-01 12:00:00",
+        "end": "2012-04-20 02:00:00",
+        "idx_start": 8772,
+        "idx_end": 11403
+      },
+      "validation": {
+        "start": "2012-04-20 03:00:00",
+        "end": "2012-08-07 18:00:00",
+        "idx_start": 11403,
+        "idx_end": 14035
+      },
+      "test": {
+        "start": "2012-08-07 19:00:00",
+        "end": "2012-12-31 23:00:00",
+        "idx_start": 14035,
+        "idx_end": 17544
+      }
+    },
+    "retail": {
+      "sft": {
+        "start": "2009-12-01 00:00:00",
+        "end": "2010-12-04 00:00:00",
+        "idx_start": 0,
+        "idx_end": 369
+      },
+      "preference_train": {
+        "start": "2010-12-05 00:00:00",
+        "end": "2011-03-25 00:00:00",
+        "idx_start": 369,
+        "idx_end": 480
+      },
+      "validation": {
+        "start": "2011-03-26 00:00:00",
+        "end": "2011-07-14 00:00:00",
+        "idx_start": 480,
+        "idx_end": 591
+      },
+      "test": {
+        "start": "2011-07-15 00:00:00",
+        "end": "2011-12-09 00:00:00",
+        "idx_start": 591,
+        "idx_end": 739
+      }
+    }
+  },
+  "params": {
+    "llama_backbone_total": 8030261248,
+    "direct_lora_r16": 41943040,
+    "direct_proj_head_h3": 12759563,
+    "direct_proj_head_h24": 12845579,
+    "direct_trainable_h3": 54702603,
+    "direct_trainable_h24": 54788619,
+    "text_lora_r8": 20971520,
+    "nollm_trainable_h3": 3289611,
+    "nollm_trainable_h24": 3294987
+  },
+  "run": {
+    "v4_llama_domain_h24_s11": {
+      "best_ep": 4,
+      "stage1_train_seconds": 9497.341997060983,
+      "test_infer_ms_per_window": 20.58785344862588,
+      "epochs": 10
+    },
+    "v4_llama_domain_h3_s11": {
+      "best_ep": 9,
+      "stage1_train_seconds": 7376.566128874023,
+      "test_infer_ms_per_window": 15.738608532682216,
+      "epochs": 10
+    },
+    "v4_no_llm_domain_h24_s11": {
+      "best_ep": 13,
+      "stage1_train_seconds": 176.8690697469865,
+      "test_infer_ms_per_window": 0.08285806497747619,
+      "epochs": 20
+    },
+    "v4_no_llm_domain_h3_s11": {
+      "best_ep": 18,
+      "stage1_train_seconds": 179.25273735495284,
+      "test_infer_ms_per_window": 0.06951784934305276,
+      "epochs": 20
+    },
+    "v4shift6_llama_domain_h3_s29": {
+      "best_ep": 6,
+      "stage1_train_seconds": 7360.521548470017,
+      "test_infer_ms_per_window": 13.53494651299358,
+      "epochs": 6
+    },
+    "v4shift_llama_blank_h24_s11": {
+      "best_ep": 5,
+      "stage1_train_seconds": 7292.722687787027,
+      "test_infer_ms_per_window": 13.690714666515774,
+      "epochs": 6
+    },
+    "v4shift_llama_blank_h24_s47": {
+      "best_ep": 4,
+      "stage1_train_seconds": 5825.705809029983,
+      "test_infer_ms_per_window": 13.096071316792091,
+      "epochs": 5
+    },
+    "v4shift_llama_blank_h3_s11": {
+      "best_ep": 6,
+      "stage1_train_seconds": 5180.627557110041,
+      "test_infer_ms_per_window": 9.487978801014833,
+      "epochs": 6
+    },
+    "v4shift_llama_domain_h24_s11": {
+      "best_ep": 3,
+      "stage1_train_seconds": 10115.658940214023,
+      "test_infer_ms_per_window": 19.044270764934446,
+      "epochs": 6
+    },
+    "v4shift_llama_domain_h24_s29": {
+      "best_ep": 4,
+      "stage1_train_seconds": 8015.98801869608,
+      "test_infer_ms_per_window": 18.125178427164027,
+      "epochs": 5
+    },
+    "v4shift_llama_domain_h24_s47": {
+      "best_ep": 4,
+      "stage1_train_seconds": 11834.102961663972,
+      "test_infer_ms_per_window": 29.60302407786115,
+      "epochs": 5
+    },
+    "v4shift_llama_domain_h3_s11": {
+      "best_ep": 7,
+      "stage1_train_seconds": 10191.384022802056,
+      "test_infer_ms_per_window": 14.047181810019538,
+      "epochs": 8
+    },
+    "v4shift_llama_domain_h3_s29": {
+      "best_ep": -1,
+      "stage1_train_seconds": 25.693477935972624,
+      "test_infer_ms_per_window": 14.045099278989559,
+      "epochs": 6
+    },
+    "v4shift_llama_domain_h3_s47": {
+      "best_ep": 6,
+      "stage1_train_seconds": 7645.13442841603,
+      "test_infer_ms_per_window": 14.057681975342954,
+      "epochs": 6
+    },
+    "v4shift_no_llm_domain_h24_s11": {
+      "best_ep": 13,
+      "stage1_train_seconds": 349.8024611499859,
+      "test_infer_ms_per_window": 0.06875064166381108,
+      "epochs": 20
+    },
+    "v4shift_no_llm_domain_h24_s29": {
+      "best_ep": 8,
+      "stage1_train_seconds": 77.97750373696908,
+      "test_infer_ms_per_window": 0.03850075776247789,
+      "epochs": 8
+    },
+    "v4shift_no_llm_domain_h24_s47": {
+      "best_ep": 7,
+      "stage1_train_seconds": 82.76159734098474,
+      "test_infer_ms_per_window": 0.03825562780948131,
+      "epochs": 8
+    },
+    "v4shift_no_llm_domain_h3_s11": {
+      "best_ep": 20,
+      "stage1_train_seconds": 350.97068064298946,
+      "test_infer_ms_per_window": 0.07032225034587707,
+      "epochs": 20
+    },
+    "v4shift_no_llm_domain_h3_s29": {
+      "best_ep": 8,
+      "stage1_train_seconds": 85.26497095200466,
+      "test_infer_ms_per_window": 0.037577456348420434,
+      "epochs": 8
+    },
+    "v4shift_no_llm_domain_h3_s47": {
+      "best_ep": 8,
+      "stage1_train_seconds": 84.68264721700689,
+      "test_infer_ms_per_window": 0.037770371340836086,
+      "epochs": 8
+    }
+  },
+  "epoch": {
+    "24": {
+      "k50_sft": {
+        "electricity": 0,
+        "environment": 10,
+        "finance": 10,
+        "industrial": 1,
+        "mobility": 9,
+        "retail": 3
+      },
+      "k50_pref": {
+        "electricity": 10,
+        "environment": 10,
+        "finance": 10,
+        "industrial": 1,
+        "mobility": 7,
+        "retail": 3
+      },
+      "k512_sft": {
+        "electricity": 4,
+        "environment": 4,
+        "finance": 9,
+        "industrial": 9,
+        "mobility": 9,
+        "retail": 10
+      },
+      "k512_pref": {
+        "electricity": 4,
+        "environment": 4,
+        "finance": 9,
+        "industrial": 9,
+        "mobility": 10,
+        "retail": 10
+      }
+    },
+    "3": {
+      "k50_sft": {
+        "electricity": 0,
+        "environment": 4,
+        "finance": 2,
+        "industrial": 0,
+        "mobility": 3,
+        "retail": 9
+      },
+      "k50_pref": {
+        "electricity": 0,
+        "environment": 4,
+        "finance": 2,
+        "industrial": 0,
+        "mobility": 3,
+        "retail": 10
+      },
+      "k512_sft": {
+        "electricity": 0,
+        "environment": 0,
+        "finance": 9,
+        "industrial": 7,
+        "mobility": 1,
+        "retail": 6
+      },
+      "k512_pref": {
+        "electricity": 0,
+        "environment": 0,
+        "finance": 9,
+        "industrial": 8,
+        "mobility": 1,
+        "retail": 6
+      }
+    }
+  }
+}

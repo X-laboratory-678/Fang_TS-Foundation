@@ -1,0 +1,82 @@
+{
+  "horizon": 24,
+  "history_length": 96,
+  "total_windows": 1078,
+  "total_series": 262,
+  "tasks": [
+    {
+      "task": "ett1/H",
+      "domain": "energy",
+      "frequency": "1h",
+      "period": 24,
+      "arrow_sha256": "e4f9484726edb0c28581df4d03b255239bab9b2c0ea14acfdb1fea69d79dd325",
+      "eligible_series": 7,
+      "selected_series": 7,
+      "windows": 224
+    },
+    {
+      "task": "jena_weather/H",
+      "domain": "nature",
+      "frequency": "1h",
+      "period": 24,
+      "arrow_sha256": "e05536806d1e723c9481c7a37d3897ed9561f92cfc7fb4b26e32657c3627ded7",
+      "eligible_series": 21,
+      "selected_series": 21,
+      "windows": 210
+    },
+    {
+      "task": "bizitobs_l2c/H",
+      "domain": "cloudops",
+      "frequency": "1h",
+      "period": 24,
+      "arrow_sha256": "0fbdf78cd13228941dd873f3cf0443c8beb70bd40104c1de01582f4e401db2be",
+      "eligible_series": 7,
+      "selected_series": 7,
+      "windows": 77
+    },
+    {
+      "task": "SZ_TAXI/15T",
+      "domain": "transport",
+      "frequency": "15min",
+      "period": 96,
+      "arrow_sha256": "e7a1a1e04611e58299b678ce29f381481108462b02d05024d1f66778854f7f26",
+      "eligible_series": 156,
+      "selected_series": 24,
+      "windows": 240
+    },
+    {
+      "task": "covid_deaths",
+      "domain": "healthcare",
+      "frequency": "1D",
+      "period": 7,
+      "arrow_sha256": "867d9fda8f2bead714a4a4878d80c7383164243c5be5c93bb8061cd2e60cfbd1",
+      "eligible_series": 231,
+      "selected_series": 120,
+      "windows": 120
+    },
+    {
+      "task": "restaurant",
+      "domain": "sales",
+      "frequency": "1D",
+      "period": 7,
+      "arrow_sha256": "b53da5e2af5dc2ec61a3ddd9b828eb392b60f8068bd94961d206477f4409ac6d",
+      "eligible_series": 23,
+      "selected_series": 23,
+      "windows": 27
+    },
+    {
+      "task": "m4_hourly",
+      "domain": "multi",
+      "frequency": "1h",
+      "period": 24,
+      "arrow_sha256": "44f0f708d4ab5f8008fb7d656c02b6990752cf8009ea2655f97cb01fadde5bb2",
+      "eligible_series": 414,
+      "selected_series": 60,
+      "windows": 180
+    }
+  ],
+  "histories_sha": "647e134ad4946f01bc129d3ca7c3be4825c5b2dbd4b629f1057457b6f1057720",
+  "inputs_h24_sha": "7f2d05b58de04ea3cb8095adfd89dfdd13f9894a91a62b4db7849ce759763a2d",
+  "targets_sha": "95c329639650f541de5f678c62ec9d32428be12a2b24cc4e22d3540b70af8f3b",
+  "attributes_sha": "cf85d42eb21e2b0643e1264243735f9cb7ba95f50c843880470754673bf8cf7a"
+}

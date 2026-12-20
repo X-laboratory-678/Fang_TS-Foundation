@@ -1,3 +1,5 @@
+> Historical documentation. For the current models and scoring commands, use the [reproduction guide](../v8/README.md).
+
 # Model Registry and Experimental Specifications
 
 This document summarizes every model family, mechanistic ablation, and baseline evaluated in the revised study, clarifying the exact relationship between the text-mode diagnostic branch (`TS-Foundation`) and the continuous multimodal branch (`TS-Foundation-Direct`).

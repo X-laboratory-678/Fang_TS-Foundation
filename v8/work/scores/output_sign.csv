@@ -1,0 +1,57 @@
+h,group,d,unit,n,n_nonneg,n_negative_targets,n_negative_medians
+3,ensemble,electricity,kW,500,500,0,0
+3,ensemble,environment,ug/m^3,500,500,0,0
+3,ensemble,finance,AUD/EUR,72,72,0,0
+3,ensemble,finance,CAD/EUR,72,72,0,0
+3,ensemble,finance,CHF/EUR,72,72,0,0
+3,ensemble,finance,GBP/EUR,71,71,0,0
+3,ensemble,finance,JPY/EUR,71,71,0,0
+3,ensemble,finance,SEK/EUR,71,71,0,0
+3,ensemble,finance,USD/EUR,71,71,0,0
+3,ensemble,industrial,A,125,125,0,0
+3,ensemble,industrial,bar,250,125,241,129
+3,ensemble,industrial,degC,125,125,0,0
+3,ensemble,mobility,rentals/hour,500,500,0,0
+3,ensemble,retail,gross recorded units/day,500,500,0,0
+3,singles,electricity,kW,500,500,0,0
+3,singles,environment,ug/m^3,500,500,0,0
+3,singles,finance,AUD/EUR,72,72,0,0
+3,singles,finance,CAD/EUR,72,72,0,0
+3,singles,finance,CHF/EUR,72,72,0,0
+3,singles,finance,GBP/EUR,71,71,0,0
+3,singles,finance,JPY/EUR,71,71,0,0
+3,singles,finance,SEK/EUR,71,71,0,0
+3,singles,finance,USD/EUR,71,71,0,0
+3,singles,industrial,A,125,125,0,0
+3,singles,industrial,bar,250,125,241,398
+3,singles,industrial,degC,125,125,0,0
+3,singles,mobility,rentals/hour,500,500,0,0
+3,singles,retail,gross recorded units/day,500,500,0,0
+24,ensemble,electricity,kW,500,500,0,0
+24,ensemble,environment,ug/m^3,500,500,0,0
+24,ensemble,finance,AUD/EUR,55,55,0,0
+24,ensemble,finance,CAD/EUR,55,55,0,0
+24,ensemble,finance,CHF/EUR,55,55,0,0
+24,ensemble,finance,GBP/EUR,55,55,0,0
+24,ensemble,finance,JPY/EUR,55,55,0,0
+24,ensemble,finance,SEK/EUR,55,55,0,0
+24,ensemble,finance,USD/EUR,55,55,0,0
+24,ensemble,industrial,A,125,125,0,0
+24,ensemble,industrial,bar,250,125,1906,864
+24,ensemble,industrial,degC,125,125,0,0
+24,ensemble,mobility,rentals/hour,136,136,0,0
+24,ensemble,retail,gross recorded units/day,72,72,0,0
+24,singles,electricity,kW,500,500,0,0
+24,singles,environment,ug/m^3,500,500,0,0
+24,singles,finance,AUD/EUR,55,55,0,0
+24,singles,finance,CAD/EUR,55,55,0,0
+24,singles,finance,CHF/EUR,55,55,0,0
+24,singles,finance,GBP/EUR,55,55,0,0
+24,singles,finance,JPY/EUR,55,55,0,0
+24,singles,finance,SEK/EUR,55,55,0,0
+24,singles,finance,USD/EUR,55,55,0,0
+24,singles,industrial,A,125,125,0,0
+24,singles,industrial,bar,250,125,1906,2919
+24,singles,industrial,degC,125,125,0,0
+24,singles,mobility,rentals/hour,136,136,0,0
+24,singles,retail,gross recorded units/day,72,72,0,0

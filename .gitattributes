@@ -1,0 +1,10 @@
+# These records are hashed byte for byte. Retain the original newline convention.
+*.csv -text whitespace=cr-at-eol
+*.npz -text
+*.zip -text
+*.gz -text
+*.json -text
+*.tsv -text
+*.py text eol=lf
+*.md text eol=lf
+*.svg text eol=lf

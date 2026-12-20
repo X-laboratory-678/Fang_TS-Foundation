@@ -1,0 +1,296 @@
+{
+ "LOOP_SEATTLE/H": {
+  "TSF": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.6041278449820053,
+   "selected": 1.5010344545647958,
+   "penalized": 1.5090550937897058,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.5204674124190747,
+   "selected": 1.4656008101044768,
+   "penalized": 1.4732031471665723,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.719524972413822,
+   "selected": 1.5519027796942557,
+   "penalized": 1.5605004045563249,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Daily profile",
+   "weight": 0.25,
+   "original": 1.428041976821996,
+   "selected": 1.4186432304206413,
+   "penalized": 1.4204282828916688,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.4704472913047402,
+   "selected": 1.4248746082480837,
+   "penalized": 1.4322268447046074,
+   "n": 21
+  }
+ },
+ "M_DENSE/H": {
+  "TSF": {
+   "candidate": "Previous forecast",
+   "weight": 0.0,
+   "original": 0.891024533985451,
+   "selected": 0.891024533985451,
+   "penalized": 0.891024533985451,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Previous forecast",
+   "weight": 0.0,
+   "original": 0.9018512982946291,
+   "selected": 0.9018512982946291,
+   "penalized": 0.9018512982946291,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Previous forecast",
+   "weight": 0.0,
+   "original": 0.8444999977057581,
+   "selected": 0.8444999977057581,
+   "penalized": 0.8444999977057581,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Daily profile",
+   "weight": 0.125,
+   "original": 0.8998218125178802,
+   "selected": 0.8991249729119624,
+   "penalized": 0.8994061672283742,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Previous forecast",
+   "weight": 0.0,
+   "original": 0.9551022301243915,
+   "selected": 0.9551022301243915,
+   "penalized": 0.9551022301243915,
+   "n": 21
+  }
+ },
+ "bitbrains_fast_storage/H": {
+  "TSF": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.3143008046129634,
+   "selected": 1.1665488744507735,
+   "penalized": 1.1731203784738382,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.3145192409823787,
+   "selected": 1.1633569771276764,
+   "penalized": 1.1699295733325883,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Daily profile",
+   "weight": 0.375,
+   "original": 1.1090268543875819,
+   "selected": 1.0837066797513655,
+   "penalized": 1.0868258177793306,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Daily profile",
+   "weight": 0.375,
+   "original": 1.0774887426759783,
+   "selected": 1.054232426738886,
+   "penalized": 1.0572628638276622,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.3248258195227423,
+   "selected": 1.1520302801629398,
+   "penalized": 1.1586544092605535,
+   "n": 21
+  }
+ },
+ "bitbrains_rnd/H": {
+  "TSF": {
+   "candidate": "Latest day",
+   "weight": 0.5,
+   "original": 1.0508471489245197,
+   "selected": 0.9254059778277111,
+   "penalized": 0.9306602135723336,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Latest day",
+   "weight": 0.5,
+   "original": 1.1224724366725154,
+   "selected": 0.9743257637478169,
+   "penalized": 0.9799381259311795,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Latest day",
+   "weight": 0.375,
+   "original": 0.9315741051914094,
+   "selected": 0.8980955095642619,
+   "penalized": 0.9007155617351127,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Latest day",
+   "weight": 0.25,
+   "original": 0.8836467450015473,
+   "selected": 0.8632158116231587,
+   "penalized": 0.8643203700544106,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Latest day",
+   "weight": 0.5,
+   "original": 1.265643591565227,
+   "selected": 1.0419107871706572,
+   "penalized": 1.0482390051284833,
+   "n": 21
+  }
+ },
+ "ett2/H": {
+  "TSF": {
+   "candidate": "Latest day",
+   "weight": 0.125,
+   "original": 0.764877349952127,
+   "selected": 0.7611762005952609,
+   "penalized": 0.761415224767121,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 0.8048185767578392,
+   "selected": 0.775024089190825,
+   "penalized": 0.7790481820746142,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 0.8607510600061526,
+   "selected": 0.793840083345483,
+   "penalized": 0.7981438386455137,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Daily profile",
+   "weight": 0.125,
+   "original": 0.7630745364636032,
+   "selected": 0.7610728037197146,
+   "penalized": 0.7613112645123595,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Daily profile",
+   "weight": 0.25,
+   "original": 0.7646841243597182,
+   "selected": 0.7596025721879485,
+   "penalized": 0.7605584273433981,
+   "n": 21
+  }
+ },
+ "kdd_cup_2018_with_missing/H": {
+  "TSF": {
+   "candidate": "Recent median",
+   "weight": 0.5,
+   "original": 1.0888456359534189,
+   "selected": 1.0560409521564194,
+   "penalized": 1.0614851803361864,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Recent median",
+   "weight": 0.25,
+   "original": 1.0363433814830878,
+   "selected": 1.0259925042807074,
+   "penalized": 1.0272879335075613,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Recent median",
+   "weight": 0.5,
+   "original": 1.0847635588032012,
+   "selected": 1.0430418239057135,
+   "penalized": 1.0484656416997296,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Previous forecast",
+   "weight": 0.25,
+   "original": 0.9966944845320609,
+   "selected": 0.9910960745562031,
+   "penalized": 0.9923419426618681,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Previous forecast",
+   "weight": 0.375,
+   "original": 1.017677978407616,
+   "selected": 1.0076444159704632,
+   "penalized": 1.0105066352847345,
+   "n": 21
+  }
+ },
+ "solar/H": {
+  "TSF": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.1405636909040795,
+   "selected": 1.0630950715729475,
+   "penalized": 1.068797890027468,
+   "n": 21
+  },
+  "Small": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.4230106376105123,
+   "selected": 1.1944410522872286,
+   "penalized": 1.2015561054752812,
+   "n": 21
+  },
+  "Chronos-2": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.2532680671283905,
+   "selected": 1.120150066824426,
+   "penalized": 1.126416407160068,
+   "n": 21
+  },
+  "Moirai-2": {
+   "candidate": "Daily profile",
+   "weight": 0.375,
+   "original": 1.0504087902775285,
+   "selected": 1.040002592988155,
+   "penalized": 1.0429568677108105,
+   "n": 21
+  },
+  "TimesFM-2.5": {
+   "candidate": "Daily profile",
+   "weight": 0.5,
+   "original": 1.4980675318647165,
+   "selected": 1.253373374764493,
+   "penalized": 1.2608637124238167,
+   "n": 21
+  }
+ }
+}

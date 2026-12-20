@@ -1,0 +1,91 @@
+{
+  "arch": "llama",
+  "h": 24,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu126",
+  "numpy": "2.2.6",
+  "batch": 64,
+  "origins": 2093,
+  "init_sec": 31.36285795609001,
+  "prepare_sec": 0.2257288199616596,
+  "runs": [
+    {
+      "run": "llama_v25_h24_s11",
+      "load_sec": 0.3995729610323906,
+      "forward_sec": 43.8576575210318,
+      "ms_per_origin": 20.95444697612604,
+      "peak_allocated_GiB": 9.401655673980713,
+      "reference": {
+        "max_abs": 5.62353515625,
+        "elements": 251160,
+        "changed": 234565,
+        "mean_abs": 0.06986539719062976,
+        "max_abs_mean_gate": 0.0003179311752319336
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 24.28374356031418,
+          "max_gate_diff": 0.005208909511566162
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 2.2691796875000136,
+          "max_gate_diff": 0.006643950939178467
+        }
+      ]
+    },
+    {
+      "run": "llama_v25_h24_s29",
+      "load_sec": 0.3940320030087605,
+      "forward_sec": 43.5162421859568,
+      "ms_per_origin": 20.79132450356273,
+      "peak_allocated_GiB": 9.401655673980713,
+      "reference": {
+        "max_abs": 0.0,
+        "elements": 251160,
+        "changed": 0,
+        "mean_abs": 0.0,
+        "max_abs_mean_gate": 0.0
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 10.530467927455902,
+          "max_gate_diff": 0.004436790943145752
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 1.2549462890624454,
+          "max_gate_diff": 0.015004992485046387
+        }
+      ]
+    },
+    {
+      "run": "llama_v25_h24_s47",
+      "load_sec": 0.28488751396071166,
+      "forward_sec": 43.44931369100232,
+      "ms_per_origin": 20.759347200670003,
+      "peak_allocated_GiB": 9.401655673980713,
+      "reference": {
+        "max_abs": 0.0,
+        "elements": 251160,
+        "changed": 0,
+        "mean_abs": 0.0,
+        "max_abs_mean_gate": 0.0
+      },
+      "changes": [
+        {
+          "multiplier": 0.01,
+          "max_abs": 40.28884041309357,
+          "max_gate_diff": 0.004330754280090332
+        },
+        {
+          "multiplier": 100.0,
+          "max_abs": 1.2513378906251091,
+          "max_gate_diff": 0.004167675971984863
+        }
+      ]
+    }
+  ]
+}

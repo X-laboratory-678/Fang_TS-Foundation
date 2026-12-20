@@ -1,0 +1,316 @@
+task,mase,model,seed
+SZ_TAXI/15T,0.53508196252,Chronos-2,11
+bizitobs_l2c/H,0.68012389168,Chronos-2,11
+covid_deaths,6.9508762459,Chronos-2,11
+ett1/H,0.86203498055,Chronos-2,11
+jena_weather/H,0.42489260775,Chronos-2,11
+m4_hourly,0.77893283292,Chronos-2,11
+restaurant,0.75385888081,Chronos-2,11
+SZ_TAXI/15T,0.53542183175,Chronos-2,29
+bizitobs_l2c/H,0.68340249967,Chronos-2,29
+covid_deaths,6.9147345528,Chronos-2,29
+ett1/H,0.86096315949,Chronos-2,29
+jena_weather/H,0.42877633867,Chronos-2,29
+m4_hourly,0.79352373404,Chronos-2,29
+restaurant,0.75357539054,Chronos-2,29
+SZ_TAXI/15T,0.53536527914,Chronos-2,47
+bizitobs_l2c/H,0.68420492677,Chronos-2,47
+covid_deaths,6.9225578064,Chronos-2,47
+ett1/H,0.86003354244,Chronos-2,47
+jena_weather/H,0.42592546762,Chronos-2,47
+m4_hourly,0.80876697758,Chronos-2,47
+restaurant,0.75167372948,Chronos-2,47
+SZ_TAXI/15T,0.54402872398,TimesFM-2.5,11
+bizitobs_l2c/H,0.77178394672,TimesFM-2.5,11
+covid_deaths,7.9515537735,TimesFM-2.5,11
+ett1/H,0.87897328525,TimesFM-2.5,11
+jena_weather/H,0.42035420817,TimesFM-2.5,11
+m4_hourly,1.0320213202,TimesFM-2.5,11
+restaurant,0.78921899052,TimesFM-2.5,11
+SZ_TAXI/15T,0.54141097261,TimesFM-2.5,29
+bizitobs_l2c/H,0.75593276141,TimesFM-2.5,29
+covid_deaths,7.8998038921,TimesFM-2.5,29
+ett1/H,0.8718669937,TimesFM-2.5,29
+jena_weather/H,0.43192721439,TimesFM-2.5,29
+m4_hourly,0.99727208406,TimesFM-2.5,29
+restaurant,0.77226556696,TimesFM-2.5,29
+SZ_TAXI/15T,0.53939976002,TimesFM-2.5,47
+bizitobs_l2c/H,0.75748603327,TimesFM-2.5,47
+covid_deaths,8.0905186071,TimesFM-2.5,47
+ett1/H,0.86867666441,TimesFM-2.5,47
+jena_weather/H,0.41989655324,TimesFM-2.5,47
+m4_hourly,0.98884333077,TimesFM-2.5,47
+restaurant,0.77622941914,TimesFM-2.5,47
+SZ_TAXI/15T,0.53598409346,Moirai-2,11
+bizitobs_l2c/H,0.58282654218,Moirai-2,11
+covid_deaths,7.9735694374,Moirai-2,11
+ett1/H,0.88008755709,Moirai-2,11
+jena_weather/H,0.42610702606,Moirai-2,11
+m4_hourly,1.2653638577,Moirai-2,11
+restaurant,0.73221469581,Moirai-2,11
+SZ_TAXI/15T,0.53764476467,Moirai-2,29
+bizitobs_l2c/H,0.57147874007,Moirai-2,29
+covid_deaths,8.2028591216,Moirai-2,29
+ett1/H,0.85879650345,Moirai-2,29
+jena_weather/H,0.42595748588,Moirai-2,29
+m4_hourly,1.0129332084,Moirai-2,29
+restaurant,0.7224312216,Moirai-2,29
+SZ_TAXI/15T,0.54197679337,Moirai-2,47
+bizitobs_l2c/H,0.55469575648,Moirai-2,47
+covid_deaths,8.0294434221,Moirai-2,47
+ett1/H,0.90510785469,Moirai-2,47
+jena_weather/H,0.4308526357,Moirai-2,47
+m4_hourly,1.2713035738,Moirai-2,47
+restaurant,0.73473763103,Moirai-2,47
+SZ_TAXI/15T,0.58560606535,DLinear,11
+bizitobs_l2c/H,0.96792502924,DLinear,11
+covid_deaths,14.492047845,DLinear,11
+ett1/H,0.9969837004,DLinear,11
+jena_weather/H,0.58825377589,DLinear,11
+m4_hourly,3.3384310103,DLinear,11
+restaurant,0.93160152057,DLinear,11
+SZ_TAXI/15T,0.58592482669,DLinear,29
+bizitobs_l2c/H,0.9329626136,DLinear,29
+covid_deaths,14.189771008,DLinear,29
+ett1/H,0.99730393812,DLinear,29
+jena_weather/H,0.56499167527,DLinear,29
+m4_hourly,3.4699301017,DLinear,29
+restaurant,0.92167548088,DLinear,29
+SZ_TAXI/15T,0.58769028979,DLinear,47
+bizitobs_l2c/H,0.91774752806,DLinear,47
+covid_deaths,14.191109159,DLinear,47
+ett1/H,0.99320115052,DLinear,47
+jena_weather/H,0.57108568296,DLinear,47
+m4_hourly,3.7048374897,DLinear,47
+restaurant,0.92977867505,DLinear,47
+SZ_TAXI/15T,0.57348448287,PatchTST,11
+bizitobs_l2c/H,0.82483882904,PatchTST,11
+covid_deaths,11.075679099,PatchTST,11
+ett1/H,1.2292471761,PatchTST,11
+jena_weather/H,0.56866519772,PatchTST,11
+m4_hourly,8.08845252,PatchTST,11
+restaurant,0.8643737243,PatchTST,11
+SZ_TAXI/15T,0.57153185812,PatchTST,29
+bizitobs_l2c/H,0.83139526862,PatchTST,29
+covid_deaths,12.645847547,PatchTST,29
+ett1/H,1.1117797169,PatchTST,29
+jena_weather/H,0.52378141793,PatchTST,29
+m4_hourly,8.477435615,PatchTST,29
+restaurant,0.88321345442,PatchTST,29
+SZ_TAXI/15T,0.56639761773,PatchTST,47
+bizitobs_l2c/H,0.826494518,PatchTST,47
+covid_deaths,12.279846687,PatchTST,47
+ett1/H,1.2435488596,PatchTST,47
+jena_weather/H,0.58811505728,PatchTST,47
+m4_hourly,7.9192063688,PatchTST,47
+restaurant,0.87537372833,PatchTST,47
+SZ_TAXI/15T,0.67280646277,LSTM,11
+bizitobs_l2c/H,0.93329186902,LSTM,11
+covid_deaths,10.864984163,LSTM,11
+ett1/H,1.8201813843,LSTM,11
+jena_weather/H,0.65121915135,LSTM,11
+m4_hourly,9.2075165064,LSTM,11
+restaurant,0.90820265509,LSTM,11
+SZ_TAXI/15T,0.65056125451,LSTM,29
+bizitobs_l2c/H,0.86600588444,LSTM,29
+covid_deaths,10.999476868,LSTM,29
+ett1/H,1.7120244163,LSTM,29
+jena_weather/H,0.67720303866,LSTM,29
+m4_hourly,9.0093357422,LSTM,29
+restaurant,0.89940958163,LSTM,29
+SZ_TAXI/15T,0.62129839046,LSTM,47
+bizitobs_l2c/H,0.88955524658,LSTM,47
+covid_deaths,11.003119596,LSTM,47
+ett1/H,1.8509230819,LSTM,47
+jena_weather/H,0.64499215937,LSTM,47
+m4_hourly,9.4964012947,LSTM,47
+restaurant,0.90976806762,LSTM,47
+SZ_TAXI/15T,0.6272329773,Transformer,11
+bizitobs_l2c/H,0.81035069155,Transformer,11
+covid_deaths,12.359374023,Transformer,11
+ett1/H,1.3941569534,Transformer,11
+jena_weather/H,0.62761568087,Transformer,11
+m4_hourly,7.8472761683,Transformer,11
+restaurant,0.98683043761,Transformer,11
+SZ_TAXI/15T,0.60882497902,Transformer,29
+bizitobs_l2c/H,0.73300465902,Transformer,29
+covid_deaths,12.243960681,Transformer,29
+ett1/H,1.4503688171,Transformer,29
+jena_weather/H,0.6420254555,Transformer,29
+m4_hourly,7.4832520992,Transformer,29
+restaurant,1.0216867049,Transformer,29
+SZ_TAXI/15T,0.61482596188,Transformer,47
+bizitobs_l2c/H,0.88142905379,Transformer,47
+covid_deaths,12.304806968,Transformer,47
+ett1/H,1.4940615064,Transformer,47
+jena_weather/H,0.66192941935,Transformer,47
+m4_hourly,7.3508525953,Transformer,47
+restaurant,1.0292470766,Transformer,47
+SZ_TAXI/15T,0.5759535411,Time-LLM,11
+bizitobs_l2c/H,1.0982831318,Time-LLM,11
+covid_deaths,16.529648522,Time-LLM,11
+ett1/H,1.0424611061,Time-LLM,11
+jena_weather/H,0.61855228311,Time-LLM,11
+m4_hourly,4.7680558901,Time-LLM,11
+restaurant,0.93888910134,Time-LLM,11
+SZ_TAXI/15T,0.58010285101,Time-LLM,29
+bizitobs_l2c/H,1.1165172674,Time-LLM,29
+covid_deaths,16.551990477,Time-LLM,29
+ett1/H,1.1130630869,Time-LLM,29
+jena_weather/H,0.637215065,Time-LLM,29
+m4_hourly,5.2055001341,Time-LLM,29
+restaurant,0.97166247635,Time-LLM,29
+SZ_TAXI/15T,0.58993215715,Time-LLM,47
+bizitobs_l2c/H,1.1131773355,Time-LLM,47
+covid_deaths,16.17426308,Time-LLM,47
+ett1/H,1.1530836504,Time-LLM,47
+jena_weather/H,0.62906449763,Time-LLM,47
+m4_hourly,5.7534958035,Time-LLM,47
+restaurant,0.92155512251,Time-LLM,47
+SZ_TAXI/15T,0.59215603993,TSF,11
+bizitobs_l2c/H,0.73333919064,TSF,11
+covid_deaths,7.8628686107,TSF,11
+ett1/H,0.87010831979,TSF,11
+jena_weather/H,0.50375972417,TSF,11
+m4_hourly,1.1196430666,TSF,11
+restaurant,0.74107962685,TSF,11
+SZ_TAXI/15T,0.58260058422,TSF,29
+bizitobs_l2c/H,0.77879562856,TSF,29
+covid_deaths,8.130294954,TSF,29
+ett1/H,0.86070043346,TSF,29
+jena_weather/H,0.50439430249,TSF,29
+m4_hourly,0.92165585568,TSF,29
+restaurant,0.73326220051,TSF,29
+SZ_TAXI/15T,0.5881798665,TSF,47
+bizitobs_l2c/H,0.72585492661,TSF,47
+covid_deaths,7.6270154549,TSF,47
+ett1/H,0.87028946175,TSF,47
+jena_weather/H,0.51176496522,TSF,47
+m4_hourly,0.85589135097,TSF,47
+restaurant,0.74142702518,TSF,47
+SZ_TAXI/15T,0.58093051391,Small,11
+bizitobs_l2c/H,0.94772031215,Small,11
+covid_deaths,8.8403061394,Small,11
+ett1/H,0.90622674518,Small,11
+jena_weather/H,0.49053181627,Small,11
+m4_hourly,0.8854417465,Small,11
+restaurant,0.78260756799,Small,11
+SZ_TAXI/15T,0.5811428716,Small,29
+bizitobs_l2c/H,1.0570261161,Small,29
+covid_deaths,8.7727384553,Small,29
+ett1/H,0.88460545538,Small,29
+jena_weather/H,0.48099880964,Small,29
+m4_hourly,1.0011117179,Small,29
+restaurant,0.76104115711,Small,29
+SZ_TAXI/15T,0.55732658022,Small,47
+bizitobs_l2c/H,1.0646179382,Small,47
+covid_deaths,8.3165249064,Small,47
+ett1/H,0.87012015114,Small,47
+jena_weather/H,0.45950928681,Small,47
+m4_hourly,1.0034396069,Small,47
+restaurant,0.7542219867,Small,47
+SZ_TAXI/15T,0.53796295353,TSF 512,11
+bizitobs_l2c/H,0.57377442348,TSF 512,11
+covid_deaths,5.5336781174,TSF 512,11
+ett1/H,0.81800282054,TSF 512,11
+jena_weather/H,0.4600109107,TSF 512,11
+m4_hourly,0.70476094175,TSF 512,11
+restaurant,0.74115235275,TSF 512,11
+SZ_TAXI/15T,0.53287223433,TSF 512,29
+bizitobs_l2c/H,0.59466392661,TSF 512,29
+covid_deaths,5.8081481967,TSF 512,29
+ett1/H,0.82145845882,TSF 512,29
+jena_weather/H,0.47877019909,TSF 512,29
+m4_hourly,0.7042170888,TSF 512,29
+restaurant,0.72467200871,TSF 512,29
+SZ_TAXI/15T,0.53513884604,TSF 512,47
+bizitobs_l2c/H,0.58982621234,TSF 512,47
+covid_deaths,5.5444552702,TSF 512,47
+ett1/H,0.81851517954,TSF 512,47
+jena_weather/H,0.45244819906,TSF 512,47
+m4_hourly,0.69718965227,TSF 512,47
+restaurant,0.71678687722,TSF 512,47
+SZ_TAXI/15T,0.53879797022,Small 512,11
+bizitobs_l2c/H,0.63581532364,Small 512,11
+covid_deaths,5.743226792,Small 512,11
+ett1/H,0.80319603307,Small 512,11
+jena_weather/H,0.45407181263,Small 512,11
+m4_hourly,0.74120317256,Small 512,11
+restaurant,0.7250853876,Small 512,11
+SZ_TAXI/15T,0.52974168561,Small 512,29
+bizitobs_l2c/H,0.62448109113,Small 512,29
+covid_deaths,5.6083711571,Small 512,29
+ett1/H,0.82606790536,Small 512,29
+jena_weather/H,0.44690914448,Small 512,29
+m4_hourly,0.72843252353,Small 512,29
+restaurant,0.72150215624,Small 512,29
+SZ_TAXI/15T,0.52902119767,Small 512,47
+bizitobs_l2c/H,0.61685981176,Small 512,47
+covid_deaths,5.86332051,Small 512,47
+ett1/H,0.81644187892,Small 512,47
+jena_weather/H,0.45949531993,Small 512,47
+m4_hourly,0.72827586215,Small 512,47
+restaurant,0.7206019279,Small 512,47
+SZ_TAXI/15T,0.52771292941,Chronos-2 512,11
+bizitobs_l2c/H,0.65375442526,Chronos-2 512,11
+covid_deaths,6.357518914,Chronos-2 512,11
+ett1/H,0.85526906919,Chronos-2 512,11
+jena_weather/H,0.42196394812,Chronos-2 512,11
+m4_hourly,0.71782601264,Chronos-2 512,11
+restaurant,0.74946915748,Chronos-2 512,11
+SZ_TAXI/15T,0.52870784795,Chronos-2 512,29
+bizitobs_l2c/H,0.65765774169,Chronos-2 512,29
+covid_deaths,6.3572892452,Chronos-2 512,29
+ett1/H,0.854929206,Chronos-2 512,29
+jena_weather/H,0.42537687643,Chronos-2 512,29
+m4_hourly,0.71859709338,Chronos-2 512,29
+restaurant,0.74840870567,Chronos-2 512,29
+SZ_TAXI/15T,0.52803685354,Chronos-2 512,47
+bizitobs_l2c/H,0.65545762834,Chronos-2 512,47
+covid_deaths,6.3467786041,Chronos-2 512,47
+ett1/H,0.85361995085,Chronos-2 512,47
+jena_weather/H,0.42263131265,Chronos-2 512,47
+m4_hourly,0.71330615425,Chronos-2 512,47
+restaurant,0.74736610397,Chronos-2 512,47
+SZ_TAXI/15T,0.52090485622,Moirai-2 512,11
+bizitobs_l2c/H,0.54652386318,Moirai-2 512,11
+covid_deaths,6.0683334999,Moirai-2 512,11
+ett1/H,0.84353843118,Moirai-2 512,11
+jena_weather/H,0.41905747739,Moirai-2 512,11
+m4_hourly,0.82331014338,Moirai-2 512,11
+restaurant,0.71648664807,Moirai-2 512,11
+SZ_TAXI/15T,0.52187868405,Moirai-2 512,29
+bizitobs_l2c/H,0.53689715307,Moirai-2 512,29
+covid_deaths,6.2006578898,Moirai-2 512,29
+ett1/H,0.85879650051,Moirai-2 512,29
+jena_weather/H,0.4259574847,Moirai-2 512,29
+m4_hourly,0.83464216821,Moirai-2 512,29
+restaurant,0.71658679286,Moirai-2 512,29
+SZ_TAXI/15T,0.52180582944,Moirai-2 512,47
+bizitobs_l2c/H,0.55021237669,Moirai-2 512,47
+covid_deaths,6.0488380788,Moirai-2 512,47
+ett1/H,0.90510785121,Moirai-2 512,47
+jena_weather/H,0.42957869901,Moirai-2 512,47
+m4_hourly,0.78762509788,Moirai-2 512,47
+restaurant,0.72281039772,Moirai-2 512,47
+SZ_TAXI/15T,0.52734564632,TimesFM-2.5 512,11
+bizitobs_l2c/H,0.64427122215,TimesFM-2.5 512,11
+covid_deaths,5.8228763722,TimesFM-2.5 512,11
+ett1/H,0.85271722577,TimesFM-2.5 512,11
+jena_weather/H,0.420354209,TimesFM-2.5 512,11
+m4_hourly,0.8332180524,TimesFM-2.5 512,11
+restaurant,0.740840951,TimesFM-2.5 512,11
+SZ_TAXI/15T,0.52648376834,TimesFM-2.5 512,29
+bizitobs_l2c/H,0.62845007594,TimesFM-2.5 512,29
+covid_deaths,5.7392084184,TimesFM-2.5 512,29
+ett1/H,0.84808725527,TimesFM-2.5 512,29
+jena_weather/H,0.42448362601,TimesFM-2.5 512,29
+m4_hourly,0.87423872207,TimesFM-2.5 512,29
+restaurant,0.73698870445,TimesFM-2.5 512,29
+SZ_TAXI/15T,0.53117526171,TimesFM-2.5 512,47
+bizitobs_l2c/H,0.627094528,TimesFM-2.5 512,47
+covid_deaths,5.8526068629,TimesFM-2.5 512,47
+ett1/H,0.86867666441,TimesFM-2.5 512,47
+jena_weather/H,0.41989655463,TimesFM-2.5 512,47
+m4_hourly,0.84462154449,TimesFM-2.5 512,47
+restaurant,0.74241590812,TimesFM-2.5 512,47

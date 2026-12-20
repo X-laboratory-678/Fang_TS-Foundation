@@ -1,0 +1,610 @@
+model,reference,statistic,omitted,delta
+Adapted TSF,Adapted Small,geometric,LOOP_SEATTLE/H,0.015044907935
+Adapted TSF,Adapted Small,geometric,M_DENSE/H,0.022606238661
+Adapted TSF,Adapted Small,geometric,bitbrains_fast_storage/H,0.022260559118
+Adapted TSF,Adapted Small,geometric,bitbrains_rnd/H,0.025667107571
+Adapted TSF,Adapted Small,geometric,ett2/H,0.020524041763
+Adapted TSF,Adapted Small,geometric,kdd_cup_2018_with_missing/H,0.010737022285
+Adapted TSF,Adapted Small,geometric,solar/H,0.013661939895
+Adapted TSF,Adapted Small,mean,LOOP_SEATTLE/H,-0.019238181244
+Adapted TSF,Adapted Small,mean,M_DENSE/H,-0.011964837588
+Adapted TSF,Adapted Small,mean,bitbrains_fast_storage/H,-0.012485864796
+Adapted TSF,Adapted Small,mean,bitbrains_rnd/H,0.026008079627
+Adapted TSF,Adapted Small,mean,ett2/H,-0.013955295988
+Adapted TSF,Adapted Small,mean,kdd_cup_2018_with_missing/H,-0.021339922305
+Adapted TSF,Adapted Small,mean,solar/H,-0.018795389098
+Adapted TSF,Adapted Small,median,LOOP_SEATTLE/H,0.029705949912
+Adapted TSF,Adapted Small,median,M_DENSE/H,0.029705949912
+Adapted TSF,Adapted Small,median,bitbrains_fast_storage/H,0.028142868288
+Adapted TSF,Adapted Small,median,bitbrains_rnd/H,0.029705949912
+Adapted TSF,Adapted Small,median,ett2/H,0.0015806957604
+Adapted TSF,Adapted Small,median,kdd_cup_2018_with_missing/H,0.0015806957604
+Adapted TSF,Adapted Small,median,solar/H,0.0015806957604
+Adapted TSF,Adapted Chronos-2,geometric,LOOP_SEATTLE/H,-0.033560721453
+Adapted TSF,Adapted Chronos-2,geometric,M_DENSE/H,-0.046893112466
+Adapted TSF,Adapted Chronos-2,geometric,bitbrains_fast_storage/H,-0.012359948347
+Adapted TSF,Adapted Chronos-2,geometric,bitbrains_rnd/H,-0.053929781272
+Adapted TSF,Adapted Chronos-2,geometric,ett2/H,-0.079034357115
+Adapted TSF,Adapted Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.07769296287
+Adapted TSF,Adapted Chronos-2,geometric,solar/H,-0.052949230539
+Adapted TSF,Adapted Chronos-2,mean,LOOP_SEATTLE/H,0.001045044409
+Adapted TSF,Adapted Chronos-2,mean,M_DENSE/H,-0.012552446743
+Adapted TSF,Adapted Chronos-2,mean,bitbrains_fast_storage/H,0.011438655337
+Adapted TSF,Adapted Chronos-2,mean,bitbrains_rnd/H,-0.059850792688
+Adapted TSF,Adapted Chronos-2,mean,ett2/H,-0.032900649769
+Adapted TSF,Adapted Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.03741366419
+Adapted TSF,Adapted Chronos-2,mean,solar/H,-0.017812744645
+Adapted TSF,Adapted Chronos-2,median,LOOP_SEATTLE/H,-0.041619668388
+Adapted TSF,Adapted Chronos-2,median,M_DENSE/H,-0.041619668388
+Adapted TSF,Adapted Chronos-2,median,bitbrains_fast_storage/H,0.0018517345099
+Adapted TSF,Adapted Chronos-2,median,bitbrains_rnd/H,-0.041619668388
+Adapted TSF,Adapted Chronos-2,median,ett2/H,-0.030457617756
+Adapted TSF,Adapted Chronos-2,median,kdd_cup_2018_with_missing/H,-0.11620332073
+Adapted TSF,Adapted Chronos-2,median,solar/H,-0.030457617756
+Adapted TSF,Adapted Moirai-2,geometric,LOOP_SEATTLE/H,-0.012546724352
+Adapted TSF,Adapted Moirai-2,geometric,M_DENSE/H,-0.022886197345
+Adapted TSF,Adapted Moirai-2,geometric,bitbrains_fast_storage/H,0.012610297492
+Adapted TSF,Adapted Moirai-2,geometric,bitbrains_rnd/H,-0.027808784039
+Adapted TSF,Adapted Moirai-2,geometric,ett2/H,-0.033386828857
+Adapted TSF,Adapted Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.028756789862
+Adapted TSF,Adapted Moirai-2,geometric,solar/H,-0.024790006587
+Adapted TSF,Adapted Moirai-2,mean,LOOP_SEATTLE/H,0.028225026524
+Adapted TSF,Adapted Moirai-2,mean,M_DENSE/H,0.018144222437
+Adapted TSF,Adapted Moirai-2,mean,bitbrains_fast_storage/H,0.044554195588
+Adapted TSF,Adapted Moirai-2,mean,bitbrains_rnd/H,-0.030781624177
+Adapted TSF,Adapted Moirai-2,mean,ett2/H,0.012958959871
+Adapted TSF,Adapted Moirai-2,mean,kdd_cup_2018_with_missing/H,0.013980633865
+Adapted TSF,Adapted Moirai-2,mean,solar/H,0.017200566265
+Adapted TSF,Adapted Moirai-2,median,LOOP_SEATTLE/H,-0.048513916621
+Adapted TSF,Adapted Moirai-2,median,M_DENSE/H,-0.048513916621
+Adapted TSF,Adapted Moirai-2,median,bitbrains_fast_storage/H,0.0079074114682
+Adapted TSF,Adapted Moirai-2,median,bitbrains_rnd/H,-0.048513916621
+Adapted TSF,Adapted Moirai-2,median,ett2/H,-0.024401940798
+Adapted TSF,Adapted Moirai-2,median,kdd_cup_2018_with_missing/H,-0.061004682336
+Adapted TSF,Adapted Moirai-2,median,solar/H,-0.024401940798
+Adapted TSF,Adapted TimesFM-2.5,geometric,LOOP_SEATTLE/H,0.10902744028
+Adapted TSF,Adapted TimesFM-2.5,geometric,M_DENSE/H,0.092885373155
+Adapted TSF,Adapted TimesFM-2.5,geometric,bitbrains_fast_storage/H,0.091756449519
+Adapted TSF,Adapted TimesFM-2.5,geometric,bitbrains_rnd/H,0.056265898076
+Adapted TSF,Adapted TimesFM-2.5,geometric,ett2/H,0.091950469431
+Adapted TSF,Adapted TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,0.079004652429
+Adapted TSF,Adapted TimesFM-2.5,geometric,solar/H,0.057804125639
+Adapted TSF,Adapted TimesFM-2.5,mean,LOOP_SEATTLE/H,0.16371547936
+Adapted TSF,Adapted TimesFM-2.5,mean,M_DENSE/H,0.14727091317
+Adapted TSF,Adapted TimesFM-2.5,mean,bitbrains_fast_storage/H,0.14574436512
+Adapted TSF,Adapted TimesFM-2.5,mean,bitbrains_rnd/H,0.051638588532
+Adapted TSF,Adapted TimesFM-2.5,mean,ett2/H,0.14469849652
+Adapted TSF,Adapted TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,0.13591180906
+Adapted TSF,Adapted TimesFM-2.5,mean,solar/H,0.12007331897
+Adapted TSF,Adapted TimesFM-2.5,median,LOOP_SEATTLE/H,0.084656974129
+Adapted TSF,Adapted TimesFM-2.5,median,M_DENSE/H,0.084656974129
+Adapted TSF,Adapted TimesFM-2.5,median,bitbrains_fast_storage/H,0.080077329982
+Adapted TSF,Adapted TimesFM-2.5,median,bitbrains_rnd/H,0.084656974129
+Adapted TSF,Adapted TimesFM-2.5,median,ett2/H,0.047767977715
+Adapted TSF,Adapted TimesFM-2.5,median,kdd_cup_2018_with_missing/H,0.047767977715
+Adapted TSF,Adapted TimesFM-2.5,median,solar/H,0.030007135862
+Adapted TSF,Persistence,geometric,LOOP_SEATTLE/H,0.66316681726
+Adapted TSF,Persistence,geometric,M_DENSE/H,0.46659686768
+Adapted TSF,Persistence,geometric,bitbrains_fast_storage/H,0.67540291162
+Adapted TSF,Persistence,geometric,bitbrains_rnd/H,0.55899472948
+Adapted TSF,Persistence,geometric,ett2/H,0.66977169001
+Adapted TSF,Persistence,geometric,kdd_cup_2018_with_missing/H,0.65920006652
+Adapted TSF,Persistence,geometric,solar/H,0.50711511707
+Adapted TSF,Persistence,mean,LOOP_SEATTLE/H,0.63477318869
+Adapted TSF,Persistence,mean,M_DENSE/H,0.42065380426
+Adapted TSF,Persistence,mean,bitbrains_fast_storage/H,0.63511173708
+Adapted TSF,Persistence,mean,bitbrains_rnd/H,0.6237953366
+Adapted TSF,Persistence,mean,ett2/H,0.62560638956
+Adapted TSF,Persistence,mean,kdd_cup_2018_with_missing/H,0.62287152304
+Adapted TSF,Persistence,mean,solar/H,0.49482420639
+Adapted TSF,Persistence,median,LOOP_SEATTLE/H,0.64529670071
+Adapted TSF,Persistence,median,M_DENSE/H,0.41605723452
+Adapted TSF,Persistence,median,bitbrains_fast_storage/H,0.72561636007
+Adapted TSF,Persistence,median,bitbrains_rnd/H,0.41605723452
+Adapted TSF,Persistence,median,ett2/H,0.69330700781
+Adapted TSF,Persistence,median,kdd_cup_2018_with_missing/H,0.69330700781
+Adapted TSF,Persistence,median,solar/H,0.33610800219
+Adapted TSF,Seasonal,geometric,LOOP_SEATTLE/H,0.17475701484
+Adapted TSF,Seasonal,geometric,M_DENSE/H,0.11202643387
+Adapted TSF,Seasonal,geometric,bitbrains_fast_storage/H,0.17037320497
+Adapted TSF,Seasonal,geometric,bitbrains_rnd/H,0.11477887175
+Adapted TSF,Seasonal,geometric,ett2/H,0.13661371255
+Adapted TSF,Seasonal,geometric,kdd_cup_2018_with_missing/H,0.095835551275
+Adapted TSF,Seasonal,geometric,solar/H,0.18500851822
+Adapted TSF,Seasonal,mean,LOOP_SEATTLE/H,0.20762087368
+Adapted TSF,Seasonal,mean,M_DENSE/H,0.14818243237
+Adapted TSF,Seasonal,mean,bitbrains_fast_storage/H,0.19844926453
+Adapted TSF,Seasonal,mean,bitbrains_rnd/H,0.12024295989
+Adapted TSF,Seasonal,mean,ett2/H,0.17552395219
+Adapted TSF,Seasonal,mean,kdd_cup_2018_with_missing/H,0.1379306852
+Adapted TSF,Seasonal,mean,solar/H,0.20539194448
+Adapted TSF,Seasonal,median,LOOP_SEATTLE/H,0.18420226313
+Adapted TSF,Seasonal,median,M_DENSE/H,0.13879623405
+Adapted TSF,Seasonal,median,bitbrains_fast_storage/H,0.24040273972
+Adapted TSF,Seasonal,median,bitbrains_rnd/H,0.13879623405
+Adapted TSF,Seasonal,median,ett2/H,0.20809338745
+Adapted TSF,Seasonal,median,kdd_cup_2018_with_missing/H,0.058847001718
+Adapted TSF,Seasonal,median,solar/H,0.20809338745
+Adapted TSF,Native Chronos-2,geometric,LOOP_SEATTLE/H,-0.045668683597
+Adapted TSF,Native Chronos-2,geometric,M_DENSE/H,-0.055929377389
+Adapted TSF,Native Chronos-2,geometric,bitbrains_fast_storage/H,-0.030273911455
+Adapted TSF,Native Chronos-2,geometric,bitbrains_rnd/H,-0.068648325473
+Adapted TSF,Native Chronos-2,geometric,ett2/H,-0.097616476894
+Adapted TSF,Native Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.10033285572
+Adapted TSF,Native Chronos-2,geometric,solar/H,-0.046657850885
+Adapted TSF,Native Chronos-2,mean,LOOP_SEATTLE/H,0.0065229306103
+Adapted TSF,Native Chronos-2,mean,M_DENSE/H,-0.0045554362782
+Adapted TSF,Native Chronos-2,mean,bitbrains_fast_storage/H,0.012788459069
+Adapted TSF,Native Chronos-2,mean,bitbrains_rnd/H,-0.073556324464
+Adapted TSF,Native Chronos-2,mean,ett2/H,-0.031788892713
+Adapted TSF,Native Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.041145379958
+Adapted TSF,Native Chronos-2,mean,solar/H,-0.00049859963441
+Adapted TSF,Native Chronos-2,median,LOOP_SEATTLE/H,-0.076983079408
+Adapted TSF,Native Chronos-2,median,M_DENSE/H,-0.0471624807
+Adapted TSF,Native Chronos-2,median,bitbrains_fast_storage/H,0.0048692053406
+Adapted TSF,Native Chronos-2,median,bitbrains_rnd/H,-0.076983079408
+Adapted TSF,Native Chronos-2,median,ett2/H,-0.027440146926
+Adapted TSF,Native Chronos-2,median,kdd_cup_2018_with_missing/H,-0.15693231174
+Adapted TSF,Native Chronos-2,median,solar/H,-0.027440146926
+Adapted TSF,Native Moirai-2,geometric,LOOP_SEATTLE/H,0.013199401349
+Adapted TSF,Native Moirai-2,geometric,M_DENSE/H,-0.013522870301
+Adapted TSF,Native Moirai-2,geometric,bitbrains_fast_storage/H,0.039996902887
+Adapted TSF,Native Moirai-2,geometric,bitbrains_rnd/H,-0.01622534577
+Adapted TSF,Native Moirai-2,geometric,ett2/H,-0.027292156904
+Adapted TSF,Native Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.036640142924
+Adapted TSF,Native Moirai-2,geometric,solar/H,-0.0074539826371
+Adapted TSF,Native Moirai-2,mean,LOOP_SEATTLE/H,0.050767872912
+Adapted TSF,Native Moirai-2,mean,M_DENSE/H,0.025251132579
+Adapted TSF,Native Moirai-2,mean,bitbrains_fast_storage/H,0.064374489932
+Adapted TSF,Native Moirai-2,mean,bitbrains_rnd/H,-0.0194475469
+Adapted TSF,Native Moirai-2,mean,ett2/H,0.019460479892
+Adapted TSF,Native Moirai-2,mean,kdd_cup_2018_with_missing/H,0.0072748141953
+Adapted TSF,Native Moirai-2,mean,solar/H,0.03068678622
+Adapted TSF,Native Moirai-2,median,LOOP_SEATTLE/H,0.0052309309796
+Adapted TSF,Native Moirai-2,median,M_DENSE/H,0.0052309309796
+Adapted TSF,Native Moirai-2,median,bitbrains_fast_storage/H,0.080790188507
+Adapted TSF,Native Moirai-2,median,bitbrains_rnd/H,0.0052309309796
+Adapted TSF,Native Moirai-2,median,ett2/H,0.048480836241
+Adapted TSF,Native Moirai-2,median,kdd_cup_2018_with_missing/H,-0.048698024172
+Adapted TSF,Native Moirai-2,median,solar/H,0.048480836241
+Adapted TSF,Native TimesFM-2.5,geometric,LOOP_SEATTLE/H,0.035180895063
+Adapted TSF,Native TimesFM-2.5,geometric,M_DENSE/H,-0.001953897859
+Adapted TSF,Native TimesFM-2.5,geometric,bitbrains_fast_storage/H,0.043084062715
+Adapted TSF,Native TimesFM-2.5,geometric,bitbrains_rnd/H,-0.010540582676
+Adapted TSF,Native TimesFM-2.5,geometric,ett2/H,-0.018503034827
+Adapted TSF,Native TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,-0.019301732511
+Adapted TSF,Native TimesFM-2.5,geometric,solar/H,-0.013572049406
+Adapted TSF,Native TimesFM-2.5,mean,LOOP_SEATTLE/H,0.076418618524
+Adapted TSF,Native TimesFM-2.5,mean,M_DENSE/H,0.041648766552
+Adapted TSF,Native TimesFM-2.5,mean,bitbrains_fast_storage/H,0.074742258818
+Adapted TSF,Native TimesFM-2.5,mean,bitbrains_rnd/H,-0.017314893851
+Adapted TSF,Native TimesFM-2.5,mean,ett2/H,0.033505370746
+Adapted TSF,Native TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,0.028411347915
+Adapted TSF,Native TimesFM-2.5,mean,solar/H,0.033814724137
+Adapted TSF,Native TimesFM-2.5,median,LOOP_SEATTLE/H,0.025295680079
+Adapted TSF,Native TimesFM-2.5,median,M_DENSE/H,0.025295680079
+Adapted TSF,Native TimesFM-2.5,median,bitbrains_fast_storage/H,0.040451597545
+Adapted TSF,Native TimesFM-2.5,median,bitbrains_rnd/H,0.025295680079
+Adapted TSF,Native TimesFM-2.5,median,ett2/H,0.0081422452791
+Adapted TSF,Native TimesFM-2.5,median,kdd_cup_2018_with_missing/H,-0.035010827726
+Adapted TSF,Native TimesFM-2.5,median,solar/H,0.0081422452791
+Adapted TSF,Shared TSF,geometric,LOOP_SEATTLE/H,0.24525786665
+Adapted TSF,Shared TSF,geometric,M_DENSE/H,0.22695172425
+Adapted TSF,Shared TSF,geometric,bitbrains_fast_storage/H,0.23547515345
+Adapted TSF,Shared TSF,geometric,bitbrains_rnd/H,0.18148146711
+Adapted TSF,Shared TSF,geometric,ett2/H,0.24458023211
+Adapted TSF,Shared TSF,geometric,kdd_cup_2018_with_missing/H,0.23216019366
+Adapted TSF,Shared TSF,geometric,solar/H,0.097580254615
+Adapted TSF,Shared TSF,mean,LOOP_SEATTLE/H,0.26083121544
+Adapted TSF,Shared TSF,mean,M_DENSE/H,0.24224217061
+Adapted TSF,Shared TSF,mean,bitbrains_fast_storage/H,0.24768157458
+Adapted TSF,Shared TSF,mean,bitbrains_rnd/H,0.19816832193
+Adapted TSF,Shared TSF,mean,ett2/H,0.24919002017
+Adapted TSF,Shared TSF,mean,kdd_cup_2018_with_missing/H,0.24451924406
+Adapted TSF,Shared TSF,mean,solar/H,0.12235474585
+Adapted TSF,Shared TSF,median,LOOP_SEATTLE/H,0.17516528939
+Adapted TSF,Shared TSF,median,M_DENSE/H,0.20311345892
+Adapted TSF,Shared TSF,median,bitbrains_fast_storage/H,0.21943167084
+Adapted TSF,Shared TSF,median,bitbrains_rnd/H,0.17516528939
+Adapted TSF,Shared TSF,median,ett2/H,0.18712231857
+Adapted TSF,Shared TSF,median,kdd_cup_2018_with_missing/H,0.18712231857
+Adapted TSF,Shared TSF,median,solar/H,0.095216057055
+Corrected TSF,Corrected Small,geometric,LOOP_SEATTLE/H,-0.0040151420338
+Corrected TSF,Corrected Small,geometric,M_DENSE/H,0.0029622966622
+Corrected TSF,Corrected Small,geometric,bitbrains_fast_storage/H,0.0019533218247
+Corrected TSF,Corrected Small,geometric,bitbrains_rnd/H,0.0075974788569
+Corrected TSF,Corrected Small,geometric,ett2/H,-0.0019487486196
+Corrected TSF,Corrected Small,geometric,kdd_cup_2018_with_missing/H,0.00037279169445
+Corrected TSF,Corrected Small,geometric,solar/H,0.0090718381846
+Corrected TSF,Corrected Small,mean,LOOP_SEATTLE/H,-0.024579732442
+Corrected TSF,Corrected Small,mean,M_DENSE/H,-0.017608974775
+Corrected TSF,Corrected Small,mean,bitbrains_fast_storage/H,-0.018424382738
+Corrected TSF,Corrected Small,mean,bitbrains_rnd/H,0.0086373199136
+Corrected TSF,Corrected Small,mean,ett2/H,-0.020401101586
+Corrected TSF,Corrected Small,mean,kdd_cup_2018_with_missing/H,-0.019722745188
+Corrected TSF,Corrected Small,mean,solar/H,-0.0135366177
+Corrected TSF,Corrected Small,median,LOOP_SEATTLE/H,0.0088051492603
+Corrected TSF,Corrected Small,median,M_DENSE/H,0.0088051492603
+Corrected TSF,Corrected Small,median,bitbrains_fast_storage/H,0.0063589253736
+Corrected TSF,Corrected Small,median,bitbrains_rnd/H,0.0088051492603
+Corrected TSF,Corrected Small,median,ett2/H,0.0063589253736
+Corrected TSF,Corrected Small,median,kdd_cup_2018_with_missing/H,0.0024638380233
+Corrected TSF,Corrected Small,median,solar/H,0.0063589253736
+Corrected TSF,Corrected Chronos-2,geometric,LOOP_SEATTLE/H,-0.038924722693
+Corrected TSF,Corrected Chronos-2,geometric,M_DENSE/H,-0.048059277209
+Corrected TSF,Corrected Chronos-2,geometric,bitbrains_fast_storage/H,-0.026212483466
+Corrected TSF,Corrected Chronos-2,geometric,bitbrains_rnd/H,-0.052350044728
+Corrected TSF,Corrected Chronos-2,geometric,ett2/H,-0.076335656246
+Corrected TSF,Corrected Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.070905365384
+Corrected TSF,Corrected Chronos-2,geometric,solar/H,-0.050630045775
+Corrected TSF,Corrected Chronos-2,mean,LOOP_SEATTLE/H,-0.01157895664
+Corrected TSF,Corrected Chronos-2,mean,M_DENSE/H,-0.020689510922
+Corrected TSF,Corrected Chronos-2,mean,bitbrains_fast_storage/H,-0.0062277661811
+Corrected TSF,Corrected Chronos-2,mean,bitbrains_rnd/H,-0.056081451293
+Corrected TSF,Corrected Chronos-2,mean,ett2/H,-0.038722666275
+Corrected TSF,Corrected Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.039994548043
+Corrected TSF,Corrected Chronos-2,mean,solar/H,-0.023574084009
+Corrected TSF,Corrected Chronos-2,median,LOOP_SEATTLE/H,-0.055764989761
+Corrected TSF,Corrected Chronos-2,median,M_DENSE/H,-0.047036655695
+Corrected TSF,Corrected Chronos-2,median,bitbrains_fast_storage/H,-0.014816806468
+Corrected TSF,Corrected Chronos-2,median,bitbrains_rnd/H,-0.055764989761
+Corrected TSF,Corrected Chronos-2,median,ett2/H,-0.014816806468
+Corrected TSF,Corrected Chronos-2,median,kdd_cup_2018_with_missing/H,-0.10495176706
+Corrected TSF,Corrected Chronos-2,median,solar/H,-0.014816806468
+Corrected TSF,Corrected Moirai-2,geometric,LOOP_SEATTLE/H,-0.015203502027
+Corrected TSF,Corrected Moirai-2,geometric,M_DENSE/H,-0.019000434441
+Corrected TSF,Corrected Moirai-2,geometric,bitbrains_fast_storage/H,0.0062352061612
+Corrected TSF,Corrected Moirai-2,geometric,bitbrains_rnd/H,-0.022397225772
+Corrected TSF,Corrected Moirai-2,geometric,ett2/H,-0.030282856788
+Corrected TSF,Corrected Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.014788377609
+Corrected TSF,Corrected Moirai-2,geometric,solar/H,-0.024169630475
+Corrected TSF,Corrected Moirai-2,mean,LOOP_SEATTLE/H,0.014224574443
+Corrected TSF,Corrected Moirai-2,mean,M_DENSE/H,0.010632973131
+Corrected TSF,Corrected Moirai-2,mean,bitbrains_fast_storage/H,0.028835372834
+Corrected TSF,Corrected Moirai-2,mean,bitbrains_rnd/H,-0.024238209278
+Corrected TSF,Corrected Moirai-2,mean,ett2/H,0.0046453963271
+Corrected TSF,Corrected Moirai-2,mean,kdd_cup_2018_with_missing/H,0.014088398734
+Corrected TSF,Corrected Moirai-2,mean,solar/H,0.0072125007346
+Corrected TSF,Corrected Moirai-2,median,LOOP_SEATTLE/H,-0.049375259969
+Corrected TSF,Corrected Moirai-2,median,M_DENSE/H,-0.049375259969
+Corrected TSF,Corrected Moirai-2,median,bitbrains_fast_storage/H,-0.01876310867
+Corrected TSF,Corrected Moirai-2,median,bitbrains_rnd/H,-0.049375259969
+Corrected TSF,Corrected Moirai-2,median,ett2/H,-0.01876310867
+Corrected TSF,Corrected Moirai-2,median,kdd_cup_2018_with_missing/H,-0.039008983159
+Corrected TSF,Corrected Moirai-2,median,solar/H,-0.01876310867
+Corrected TSF,Corrected TimesFM-2.5,geometric,LOOP_SEATTLE/H,0.068714549928
+Corrected TSF,Corrected TimesFM-2.5,geometric,M_DENSE/H,0.056165191818
+Corrected TSF,Corrected TimesFM-2.5,geometric,bitbrains_fast_storage/H,0.060506747305
+Corrected TSF,Corrected TimesFM-2.5,geometric,bitbrains_rnd/H,0.033829978504
+Corrected TSF,Corrected TimesFM-2.5,geometric,ett2/H,0.052970696812
+Corrected TSF,Corrected TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,0.054475600988
+Corrected TSF,Corrected TimesFM-2.5,geometric,solar/H,0.035371135065
+Corrected TSF,Corrected TimesFM-2.5,mean,LOOP_SEATTLE/H,0.10785805412
+Corrected TSF,Corrected TimesFM-2.5,mean,M_DENSE/H,0.095673957734
+Corrected TSF,Corrected TimesFM-2.5,mean,bitbrains_fast_storage/H,0.0984855231
+Corrected TSF,Corrected TimesFM-2.5,mean,bitbrains_rnd/H,0.030032778816
+Corrected TSF,Corrected TimesFM-2.5,mean,ett2/H,0.093209598502
+Corrected TSF,Corrected TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,0.094050133077
+Corrected TSF,Corrected TimesFM-2.5,mean,solar/H,0.080161192768
+Corrected TSF,Corrected TimesFM-2.5,median,LOOP_SEATTLE/H,0.035963692097
+Corrected TSF,Corrected TimesFM-2.5,median,M_DENSE/H,0.035963692097
+Corrected TSF,Corrected TimesFM-2.5,median,bitbrains_fast_storage/H,0.030298965687
+Corrected TSF,Corrected TimesFM-2.5,median,bitbrains_rnd/H,0.035963692097
+Corrected TSF,Corrected TimesFM-2.5,median,ett2/H,0.030298965687
+Corrected TSF,Corrected TimesFM-2.5,median,kdd_cup_2018_with_missing/H,0.031092218124
+Corrected TSF,Corrected TimesFM-2.5,median,solar/H,0.030298965687
+Corrected TSF,Persistence,geometric,LOOP_SEATTLE/H,0.66095651223
+Corrected TSF,Persistence,geometric,M_DENSE/H,0.47220767541
+Corrected TSF,Persistence,geometric,bitbrains_fast_storage/H,0.6702820321
+Corrected TSF,Persistence,geometric,bitbrains_rnd/H,0.56609743062
+Corrected TSF,Persistence,geometric,ett2/H,0.67533539368
+Corrected TSF,Persistence,geometric,kdd_cup_2018_with_missing/H,0.67821450764
+Corrected TSF,Persistence,geometric,solar/H,0.50959633868
+Corrected TSF,Persistence,mean,LOOP_SEATTLE/H,0.62186741705
+Corrected TSF,Persistence,mean,M_DENSE/H,0.4155254127
+Corrected TSF,Persistence,mean,bitbrains_fast_storage/H,0.62154834054
+Corrected TSF,Persistence,mean,bitbrains_rnd/H,0.63230844861
+Corrected TSF,Persistence,mean,ett2/H,0.62023188163
+Corrected TSF,Persistence,mean,kdd_cup_2018_with_missing/H,0.62799728316
+Corrected TSF,Persistence,mean,solar/H,0.48738705256
+Corrected TSF,Persistence,median,LOOP_SEATTLE/H,0.6398392606
+Corrected TSF,Persistence,median,M_DENSE/H,0.41059979441
+Corrected TSF,Persistence,median,bitbrains_fast_storage/H,0.69485390504
+Corrected TSF,Persistence,median,bitbrains_rnd/H,0.41059979441
+Corrected TSF,Persistence,median,ett2/H,0.69485390504
+Corrected TSF,Persistence,median,kdd_cup_2018_with_missing/H,0.71861202273
+Corrected TSF,Persistence,median,solar/H,0.33765489942
+Corrected TSF,Seasonal,geometric,LOOP_SEATTLE/H,0.17254670981
+Corrected TSF,Seasonal,geometric,M_DENSE/H,0.1176372416
+Corrected TSF,Seasonal,geometric,bitbrains_fast_storage/H,0.16525232546
+Corrected TSF,Seasonal,geometric,bitbrains_rnd/H,0.12188157289
+Corrected TSF,Seasonal,geometric,ett2/H,0.14217741622
+Corrected TSF,Seasonal,geometric,kdd_cup_2018_with_missing/H,0.1148499924
+Corrected TSF,Seasonal,geometric,solar/H,0.18748973982
+Corrected TSF,Seasonal,mean,LOOP_SEATTLE/H,0.19471510204
+Corrected TSF,Seasonal,mean,M_DENSE/H,0.1430540408
+Corrected TSF,Seasonal,mean,bitbrains_fast_storage/H,0.18488586799
+Corrected TSF,Seasonal,mean,bitbrains_rnd/H,0.12875607189
+Corrected TSF,Seasonal,mean,ett2/H,0.17014944425
+Corrected TSF,Seasonal,mean,kdd_cup_2018_with_missing/H,0.14305644531
+Corrected TSF,Seasonal,mean,solar/H,0.19795479065
+Corrected TSF,Seasonal,median,LOOP_SEATTLE/H,0.17874482302
+Corrected TSF,Seasonal,median,M_DENSE/H,0.13333879394
+Corrected TSF,Seasonal,median,bitbrains_fast_storage/H,0.20964028468
+Corrected TSF,Seasonal,median,bitbrains_rnd/H,0.13333879394
+Corrected TSF,Seasonal,median,ett2/H,0.20964028468
+Corrected TSF,Seasonal,median,kdd_cup_2018_with_missing/H,0.084152016646
+Corrected TSF,Seasonal,median,solar/H,0.20964028468
+Corrected TSF,Native Chronos-2,geometric,LOOP_SEATTLE/H,-0.047878988626
+Corrected TSF,Native Chronos-2,geometric,M_DENSE/H,-0.05031856966
+Corrected TSF,Native Chronos-2,geometric,bitbrains_fast_storage/H,-0.035394790971
+Corrected TSF,Native Chronos-2,geometric,bitbrains_rnd/H,-0.061545624337
+Corrected TSF,Native Chronos-2,geometric,ett2/H,-0.092052773225
+Corrected TSF,Native Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.081318414598
+Corrected TSF,Native Chronos-2,geometric,solar/H,-0.04417662928
+Corrected TSF,Native Chronos-2,mean,LOOP_SEATTLE/H,-0.0063828410256
+Corrected TSF,Native Chronos-2,mean,M_DENSE/H,-0.0096838278423
+Corrected TSF,Native Chronos-2,mean,bitbrains_fast_storage/H,-0.00077493747104
+Corrected TSF,Native Chronos-2,mean,bitbrains_rnd/H,-0.065043212456
+Corrected TSF,Native Chronos-2,mean,ett2/H,-0.037163400645
+Corrected TSF,Native Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.036019619844
+Corrected TSF,Native Chronos-2,mean,solar/H,-0.0079357534687
+Corrected TSF,Native Chronos-2,median,LOOP_SEATTLE/H,-0.082440519515
+Corrected TSF,Native Chronos-2,median,M_DENSE/H,-0.052619920808
+Corrected TSF,Native Chronos-2,median,bitbrains_fast_storage/H,-0.025893249694
+Corrected TSF,Native Chronos-2,median,bitbrains_rnd/H,-0.082440519515
+Corrected TSF,Native Chronos-2,median,ett2/H,-0.025893249694
+Corrected TSF,Native Chronos-2,median,kdd_cup_2018_with_missing/H,-0.13162729681
+Corrected TSF,Native Chronos-2,median,solar/H,-0.025893249694
+Corrected TSF,Native Moirai-2,geometric,LOOP_SEATTLE/H,0.01098909632
+Corrected TSF,Native Moirai-2,geometric,M_DENSE/H,-0.0079120625716
+Corrected TSF,Native Moirai-2,geometric,bitbrains_fast_storage/H,0.034876023372
+Corrected TSF,Native Moirai-2,geometric,bitbrains_rnd/H,-0.0091226446343
+Corrected TSF,Native Moirai-2,geometric,ett2/H,-0.021728453235
+Corrected TSF,Native Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.0176257018
+Corrected TSF,Native Moirai-2,geometric,solar/H,-0.0049727610319
+Corrected TSF,Native Moirai-2,mean,LOOP_SEATTLE/H,0.037862101276
+Corrected TSF,Native Moirai-2,mean,M_DENSE/H,0.020122741015
+Corrected TSF,Native Moirai-2,mean,bitbrains_fast_storage/H,0.050811093392
+Corrected TSF,Native Moirai-2,mean,bitbrains_rnd/H,-0.010934434892
+Corrected TSF,Native Moirai-2,mean,ett2/H,0.01408597196
+Corrected TSF,Native Moirai-2,mean,kdd_cup_2018_with_missing/H,0.012400574309
+Corrected TSF,Native Moirai-2,mean,solar/H,0.023249632386
+Corrected TSF,Native Moirai-2,median,LOOP_SEATTLE/H,-0.00022650912763
+Corrected TSF,Native Moirai-2,median,M_DENSE/H,-0.00022650912763
+Corrected TSF,Native Moirai-2,median,bitbrains_fast_storage/H,0.050027733473
+Corrected TSF,Native Moirai-2,median,bitbrains_rnd/H,-0.00022650912763
+Corrected TSF,Native Moirai-2,median,ett2/H,0.050027733473
+Corrected TSF,Native Moirai-2,median,kdd_cup_2018_with_missing/H,-0.023393009245
+Corrected TSF,Native Moirai-2,median,solar/H,0.050027733473
+Corrected TSF,Native TimesFM-2.5,geometric,LOOP_SEATTLE/H,0.032970590034
+Corrected TSF,Native TimesFM-2.5,geometric,M_DENSE/H,0.0036569098704
+Corrected TSF,Native TimesFM-2.5,geometric,bitbrains_fast_storage/H,0.0379631832
+Corrected TSF,Native TimesFM-2.5,geometric,bitbrains_rnd/H,-0.0034378815397
+Corrected TSF,Native TimesFM-2.5,geometric,ett2/H,-0.012939331158
+Corrected TSF,Native TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,-0.00028729138684
+Corrected TSF,Native TimesFM-2.5,geometric,solar/H,-0.011090827801
+Corrected TSF,Native TimesFM-2.5,mean,LOOP_SEATTLE/H,0.063512846888
+Corrected TSF,Native TimesFM-2.5,mean,M_DENSE/H,0.036520374988
+Corrected TSF,Native TimesFM-2.5,mean,bitbrains_fast_storage/H,0.061178862278
+Corrected TSF,Native TimesFM-2.5,mean,bitbrains_rnd/H,-0.0088017818435
+Corrected TSF,Native TimesFM-2.5,mean,ett2/H,0.028130862814
+Corrected TSF,Native TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,0.033537108029
+Corrected TSF,Native TimesFM-2.5,mean,solar/H,0.026377570303
+Corrected TSF,Native TimesFM-2.5,median,LOOP_SEATTLE/H,0.019838239972
+Corrected TSF,Native TimesFM-2.5,median,M_DENSE/H,0.019838239972
+Corrected TSF,Native TimesFM-2.5,median,bitbrains_fast_storage/H,0.0096891425107
+Corrected TSF,Native TimesFM-2.5,median,bitbrains_rnd/H,0.019838239972
+Corrected TSF,Native TimesFM-2.5,median,ett2/H,0.0096891425107
+Corrected TSF,Native TimesFM-2.5,median,kdd_cup_2018_with_missing/H,-0.0097058127987
+Corrected TSF,Native TimesFM-2.5,median,solar/H,0.0096891425107
+Corrected TSF,Adapted TSF,geometric,LOOP_SEATTLE/H,-0.002210305029
+Corrected TSF,Adapted TSF,geometric,M_DENSE/H,0.0056108077294
+Corrected TSF,Adapted TSF,geometric,bitbrains_fast_storage/H,-0.0051208795158
+Corrected TSF,Adapted TSF,geometric,bitbrains_rnd/H,0.0071027011361
+Corrected TSF,Adapted TSF,geometric,ett2/H,0.0055637036689
+Corrected TSF,Adapted TSF,geometric,kdd_cup_2018_with_missing/H,0.019014441124
+Corrected TSF,Adapted TSF,geometric,solar/H,0.0024812216052
+Corrected TSF,Adapted TSF,mean,LOOP_SEATTLE/H,-0.012905771636
+Corrected TSF,Adapted TSF,mean,M_DENSE/H,-0.0051283915641
+Corrected TSF,Adapted TSF,mean,bitbrains_fast_storage/H,-0.01356339654
+Corrected TSF,Adapted TSF,mean,bitbrains_rnd/H,0.0085131120076
+Corrected TSF,Adapted TSF,mean,ett2/H,-0.0053745079321
+Corrected TSF,Adapted TSF,mean,kdd_cup_2018_with_missing/H,0.0051257601141
+Corrected TSF,Adapted TSF,mean,solar/H,-0.0074371538343
+Corrected TSF,Adapted TSF,median,LOOP_SEATTLE/H,-0.0054574401072
+Corrected TSF,Adapted TSF,median,M_DENSE/H,-0.0054574401072
+Corrected TSF,Adapted TSF,median,bitbrains_fast_storage/H,-0.030762455035
+Corrected TSF,Adapted TSF,median,bitbrains_rnd/H,-0.0054574401072
+Corrected TSF,Adapted TSF,median,ett2/H,0.0015468972316
+Corrected TSF,Adapted TSF,median,kdd_cup_2018_with_missing/H,0.025305014927
+Corrected TSF,Adapted TSF,median,solar/H,0.0015468972316
+Shared TSF,Shared Small,geometric,LOOP_SEATTLE/H,-0.074739700295
+Shared TSF,Shared Small,geometric,M_DENSE/H,-0.085142524026
+Shared TSF,Shared Small,geometric,bitbrains_fast_storage/H,-0.097171086591
+Shared TSF,Shared Small,geometric,bitbrains_rnd/H,-0.053664444905
+Shared TSF,Shared Small,geometric,ett2/H,-0.086841423167
+Shared TSF,Shared Small,geometric,kdd_cup_2018_with_missing/H,-0.0941002788
+Shared TSF,Shared Small,geometric,solar/H,0.044573304472
+Shared TSF,Shared Small,mean,LOOP_SEATTLE/H,-0.0984092662
+Shared TSF,Shared Small,mean,M_DENSE/H,-0.10716146626
+Shared TSF,Shared Small,mean,bitbrains_fast_storage/H,-0.1150012632
+Shared TSF,Shared Small,mean,bitbrains_rnd/H,-0.072644962354
+Shared TSF,Shared Small,mean,ett2/H,-0.10172198356
+Shared TSF,Shared Small,mean,kdd_cup_2018_with_missing/H,-0.11140102056
+Shared TSF,Shared Small,mean,solar/H,0.014388593136
+Shared TSF,Shared Small,median,LOOP_SEATTLE/H,0.00047502963388
+Shared TSF,Shared Small,median,M_DENSE/H,-0.027473139902
+Shared TSF,Shared Small,median,bitbrains_fast_storage/H,-0.050992530739
+Shared TSF,Shared Small,median,bitbrains_rnd/H,0.00047502963388
+Shared TSF,Shared Small,median,ett2/H,-0.017369442131
+Shared TSF,Shared Small,median,kdd_cup_2018_with_missing/H,-0.017369442131
+Shared TSF,Shared Small,median,solar/H,0.074536819386
+Shared TSF,Shared Chronos-2,geometric,LOOP_SEATTLE/H,-0.26482921336
+Shared TSF,Shared Chronos-2,geometric,M_DENSE/H,-0.26127375391
+Shared TSF,Shared Chronos-2,geometric,bitbrains_fast_storage/H,-0.22763258051
+Shared TSF,Shared Chronos-2,geometric,bitbrains_rnd/H,-0.22085748618
+Shared TSF,Shared Chronos-2,geometric,ett2/H,-0.30571715472
+Shared TSF,Shared Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.29441855964
+Shared TSF,Shared Chronos-2,geometric,solar/H,-0.13115822559
+Shared TSF,Shared Chronos-2,mean,LOOP_SEATTLE/H,-0.24672370694
+Shared TSF,Shared Chronos-2,mean,M_DENSE/H,-0.24277429698
+Shared TSF,Shared Chronos-2,mean,bitbrains_fast_storage/H,-0.21834897664
+Shared TSF,Shared Chronos-2,mean,bitbrains_rnd/H,-0.24201423134
+Shared TSF,Shared Chronos-2,mean,ett2/H,-0.26569463219
+Shared TSF,Shared Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.26741485901
+Shared TSF,Shared Chronos-2,mean,solar/H,-0.12269953217
+Shared TSF,Shared Chronos-2,median,LOOP_SEATTLE/H,-0.20537932479
+Shared TSF,Shared Chronos-2,median,M_DENSE/H,-0.23332749432
+Shared TSF,Shared Chronos-2,median,bitbrains_fast_storage/H,-0.18983138948
+Shared TSF,Shared Chronos-2,median,bitbrains_rnd/H,-0.20537932479
+Shared TSF,Shared Chronos-2,median,ett2/H,-0.18983138948
+Shared TSF,Shared Chronos-2,median,kdd_cup_2018_with_missing/H,-0.28442681972
+Shared TSF,Shared Chronos-2,median,solar/H,-0.09792512796
+Shared TSF,Shared Moirai-2,geometric,LOOP_SEATTLE/H,-0.17374561208
+Shared TSF,Shared Moirai-2,geometric,M_DENSE/H,-0.19807219103
+Shared TSF,Shared Moirai-2,geometric,bitbrains_fast_storage/H,-0.14870000837
+Shared TSF,Shared Moirai-2,geometric,bitbrains_rnd/H,-0.15586407592
+Shared TSF,Shared Moirai-2,geometric,ett2/H,-0.21641930496
+Shared TSF,Shared Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.21163592997
+Shared TSF,Shared Moirai-2,geometric,solar/H,-0.077964314651
+Shared TSF,Shared Moirai-2,mean,LOOP_SEATTLE/H,-0.15902160375
+Shared TSF,Shared Moirai-2,mean,M_DENSE/H,-0.18035356513
+Shared TSF,Shared Moirai-2,mean,bitbrains_fast_storage/H,-0.14205451968
+Shared TSF,Shared Moirai-2,mean,bitbrains_rnd/H,-0.1766320886
+Shared TSF,Shared Moirai-2,mean,ett2/H,-0.1832205665
+Shared TSF,Shared Moirai-2,mean,kdd_cup_2018_with_missing/H,-0.18771675709
+Shared TSF,Shared Moirai-2,mean,solar/H,-0.06526905564
+Shared TSF,Shared Moirai-2,median,LOOP_SEATTLE/H,-0.10536298127
+Shared TSF,Shared Moirai-2,median,M_DENSE/H,-0.13331115081
+Shared TSF,Shared Moirai-2,median,bitbrains_fast_storage/H,-0.14083352654
+Shared TSF,Shared Moirai-2,median,bitbrains_rnd/H,-0.10536298127
+Shared TSF,Shared Moirai-2,median,ett2/H,-0.14083352654
+Shared TSF,Shared Moirai-2,median,kdd_cup_2018_with_missing/H,-0.16862608059
+Shared TSF,Shared Moirai-2,median,solar/H,-0.04892726502
+Shared TSF,Shared TimesFM-2.5,geometric,LOOP_SEATTLE/H,-0.016223396511
+Shared TSF,Shared TimesFM-2.5,geometric,M_DENSE/H,-0.061561470077
+Shared TSF,Shared TimesFM-2.5,geometric,bitbrains_fast_storage/H,-0.039878206945
+Shared TSF,Shared TimesFM-2.5,geometric,bitbrains_rnd/H,-0.047995085936
+Shared TSF,Shared TimesFM-2.5,geometric,ett2/H,-0.050034767343
+Shared TSF,Shared TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,-0.062431376793
+Shared TSF,Shared TimesFM-2.5,geometric,solar/H,-0.007632889
+Shared TSF,Shared TimesFM-2.5,mean,LOOP_SEATTLE/H,0.012998368817
+Shared TSF,Shared TimesFM-2.5,mean,M_DENSE/H,-0.024937612191
+Shared TSF,Shared TimesFM-2.5,mean,bitbrains_fast_storage/H,-0.0065848406942
+Shared TSF,Shared TimesFM-2.5,mean,bitbrains_rnd/H,-0.059877829319
+Shared TSF,Shared TimesFM-2.5,mean,ett2/H,-0.012625038098
+Shared TSF,Shared TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,-0.023004888188
+Shared TSF,Shared TimesFM-2.5,mean,solar/H,0.030211730377
+Shared TSF,Shared TimesFM-2.5,median,LOOP_SEATTLE/H,0.037185031158
+Shared TSF,Shared TimesFM-2.5,median,M_DENSE/H,-0.076622911868
+Shared TSF,Shared TimesFM-2.5,median,bitbrains_fast_storage/H,-0.048002379173
+Shared TSF,Shared TimesFM-2.5,median,bitbrains_rnd/H,-0.048674742332
+Shared TSF,Shared TimesFM-2.5,median,ett2/H,-0.048002379173
+Shared TSF,Shared TimesFM-2.5,median,kdd_cup_2018_with_missing/H,-0.048002379173
+Shared TSF,Shared TimesFM-2.5,median,solar/H,-0.048674742332
+Shared TSF,Persistence,geometric,LOOP_SEATTLE/H,0.41790895061
+Shared TSF,Persistence,geometric,M_DENSE/H,0.23964514343
+Shared TSF,Persistence,geometric,bitbrains_fast_storage/H,0.43992775817
+Shared TSF,Persistence,geometric,bitbrains_rnd/H,0.37751326237
+Shared TSF,Persistence,geometric,ett2/H,0.4251914579
+Shared TSF,Persistence,geometric,kdd_cup_2018_with_missing/H,0.42703987286
+Shared TSF,Persistence,geometric,solar/H,0.40953486246
+Shared TSF,Persistence,mean,LOOP_SEATTLE/H,0.37394197325
+Shared TSF,Persistence,mean,M_DENSE/H,0.17841163365
+Shared TSF,Persistence,mean,bitbrains_fast_storage/H,0.3874301625
+Shared TSF,Persistence,mean,bitbrains_rnd/H,0.42562701467
+Shared TSF,Persistence,mean,ett2/H,0.37641636939
+Shared TSF,Persistence,mean,kdd_cup_2018_with_missing/H,0.37835227899
+Shared TSF,Persistence,mean,solar/H,0.37246946055
+Shared TSF,Persistence,median,LOOP_SEATTLE/H,0.47013141132
+Shared TSF,Persistence,median,M_DENSE/H,0.2129437756
+Shared TSF,Persistence,median,bitbrains_fast_storage/H,0.50618468923
+Shared TSF,Persistence,median,bitbrains_rnd/H,0.24089194513
+Shared TSF,Persistence,median,ett2/H,0.50618468923
+Shared TSF,Persistence,median,kdd_cup_2018_with_missing/H,0.50618468923
+Shared TSF,Persistence,median,solar/H,0.24089194513
+Shared TSF,Seasonal,geometric,LOOP_SEATTLE/H,-0.070500851813
+Shared TSF,Seasonal,geometric,M_DENSE/H,-0.11492529038
+Shared TSF,Seasonal,geometric,bitbrains_fast_storage/H,-0.065101948473
+Shared TSF,Seasonal,geometric,bitbrains_rnd/H,-0.066702595357
+Shared TSF,Seasonal,geometric,ett2/H,-0.10796651956
+Shared TSF,Seasonal,geometric,kdd_cup_2018_with_missing/H,-0.13632464238
+Shared TSF,Seasonal,geometric,solar/H,0.087428263603
+Shared TSF,Seasonal,mean,LOOP_SEATTLE/H,-0.053210341763
+Shared TSF,Seasonal,mean,M_DENSE/H,-0.094059738246
+Shared TSF,Seasonal,mean,bitbrains_fast_storage/H,-0.04923231005
+Shared TSF,Seasonal,mean,bitbrains_rnd/H,-0.077925362046
+Shared TSF,Seasonal,mean,ett2/H,-0.073666067987
+Shared TSF,Seasonal,mean,kdd_cup_2018_with_missing/H,-0.10658855886
+Shared TSF,Seasonal,mean,solar/H,0.083037198635
+Shared TSF,Seasonal,median,LOOP_SEATTLE/H,0.0090369737416
+Shared TSF,Seasonal,median,M_DENSE/H,-0.064317224873
+Shared TSF,Seasonal,median,bitbrains_fast_storage/H,0.02097106888
+Shared TSF,Seasonal,median,bitbrains_rnd/H,-0.036369055337
+Shared TSF,Seasonal,median,ett2/H,0.02097106888
+Shared TSF,Seasonal,median,kdd_cup_2018_with_missing/H,-0.12827531685
+Shared TSF,Seasonal,median,solar/H,0.1128773304
+Shared TSF,Native Chronos-2,geometric,LOOP_SEATTLE/H,-0.29092655025
+Shared TSF,Native Chronos-2,geometric,M_DENSE/H,-0.28288110164
+Shared TSF,Native Chronos-2,geometric,bitbrains_fast_storage/H,-0.2657490649
+Shared TSF,Native Chronos-2,geometric,bitbrains_rnd/H,-0.25012979258
+Shared TSF,Native Chronos-2,geometric,ett2/H,-0.34219670901
+Shared TSF,Native Chronos-2,geometric,kdd_cup_2018_with_missing/H,-0.33249304938
+Shared TSF,Native Chronos-2,geometric,solar/H,-0.1442381055
+Shared TSF,Native Chronos-2,mean,LOOP_SEATTLE/H,-0.25430828483
+Shared TSF,Native Chronos-2,mean,M_DENSE/H,-0.24679760689
+Shared TSF,Native Chronos-2,mean,bitbrains_fast_storage/H,-0.23489311552
+Shared TSF,Native Chronos-2,mean,bitbrains_rnd/H,-0.27172464639
+Shared TSF,Native Chronos-2,mean,ett2/H,-0.28097891289
+Shared TSF,Native Chronos-2,mean,kdd_cup_2018_with_missing/H,-0.28566462401
+Shared TSF,Native Chronos-2,mean,solar/H,-0.12285334548
+Shared TSF,Native Chronos-2,median,LOOP_SEATTLE/H,-0.25214836879
+Shared TSF,Native Chronos-2,median,M_DENSE/H,-0.25027593962
+Shared TSF,Native Chronos-2,median,bitbrains_fast_storage/H,-0.2145624655
+Shared TSF,Native Chronos-2,median,bitbrains_rnd/H,-0.25214836879
+Shared TSF,Native Chronos-2,median,ett2/H,-0.2145624655
+Shared TSF,Native Chronos-2,median,kdd_cup_2018_with_missing/H,-0.34405463031
+Shared TSF,Native Chronos-2,median,solar/H,-0.12265620398
+Shared TSF,Native Moirai-2,geometric,LOOP_SEATTLE/H,-0.2320584653
+Shared TSF,Native Moirai-2,geometric,M_DENSE/H,-0.24047459455
+Shared TSF,Native Moirai-2,geometric,bitbrains_fast_storage/H,-0.19547825056
+Shared TSF,Native Moirai-2,geometric,bitbrains_rnd/H,-0.19770681288
+Shared TSF,Native Moirai-2,geometric,ett2/H,-0.27187238902
+Shared TSF,Native Moirai-2,geometric,kdd_cup_2018_with_missing/H,-0.26880033658
+Shared TSF,Native Moirai-2,geometric,solar/H,-0.10503423725
+Shared TSF,Native Moirai-2,mean,LOOP_SEATTLE/H,-0.21006334253
+Shared TSF,Native Moirai-2,mean,M_DENSE/H,-0.21699103803
+Shared TSF,Native Moirai-2,mean,bitbrains_fast_storage/H,-0.18330708465
+Shared TSF,Native Moirai-2,mean,bitbrains_rnd/H,-0.21761586883
+Shared TSF,Native Moirai-2,mean,ett2/H,-0.22972954028
+Shared TSF,Native Moirai-2,mean,kdd_cup_2018_with_missing/H,-0.23724442986
+Shared TSF,Native Moirai-2,mean,solar/H,-0.091667959627
+Shared TSF,Native Moirai-2,median,LOOP_SEATTLE/H,-0.16993435841
+Shared TSF,Native Moirai-2,median,M_DENSE/H,-0.19788252794
+Shared TSF,Native Moirai-2,median,bitbrains_fast_storage/H,-0.13864148233
+Shared TSF,Native Moirai-2,median,bitbrains_rnd/H,-0.16993435841
+Shared TSF,Native Moirai-2,median,ett2/H,-0.13864148233
+Shared TSF,Native Moirai-2,median,kdd_cup_2018_with_missing/H,-0.23582034274
+Shared TSF,Native Moirai-2,median,solar/H,-0.046735220814
+Shared TSF,Native TimesFM-2.5,geometric,LOOP_SEATTLE/H,-0.21007697159
+Shared TSF,Native TimesFM-2.5,geometric,M_DENSE/H,-0.22890562211
+Shared TSF,Native TimesFM-2.5,geometric,bitbrains_fast_storage/H,-0.19239109073
+Shared TSF,Native TimesFM-2.5,geometric,bitbrains_rnd/H,-0.19202204978
+Shared TSF,Native TimesFM-2.5,geometric,ett2/H,-0.26308326694
+Shared TSF,Native TimesFM-2.5,geometric,kdd_cup_2018_with_missing/H,-0.25146192617
+Shared TSF,Native TimesFM-2.5,geometric,solar/H,-0.11115230402
+Shared TSF,Native TimesFM-2.5,mean,LOOP_SEATTLE/H,-0.18441259692
+Shared TSF,Native TimesFM-2.5,mean,M_DENSE/H,-0.20059340406
+Shared TSF,Native TimesFM-2.5,mean,bitbrains_fast_storage/H,-0.17293931577
+Shared TSF,Native TimesFM-2.5,mean,bitbrains_rnd/H,-0.21548321578
+Shared TSF,Native TimesFM-2.5,mean,ett2/H,-0.21568464943
+Shared TSF,Native TimesFM-2.5,mean,kdd_cup_2018_with_missing/H,-0.21610789614
+Shared TSF,Native TimesFM-2.5,mean,solar/H,-0.088540021709
+Shared TSF,Native TimesFM-2.5,median,LOOP_SEATTLE/H,-0.14986960931
+Shared TSF,Native TimesFM-2.5,median,M_DENSE/H,-0.17781777884
+Shared TSF,Native TimesFM-2.5,median,bitbrains_fast_storage/H,-0.17898007329
+Shared TSF,Native TimesFM-2.5,median,bitbrains_rnd/H,-0.14986960931
+Shared TSF,Native TimesFM-2.5,median,ett2/H,-0.17898007329
+Shared TSF,Native TimesFM-2.5,median,kdd_cup_2018_with_missing/H,-0.2221331463
+Shared TSF,Native TimesFM-2.5,median,solar/H,-0.087073811776
