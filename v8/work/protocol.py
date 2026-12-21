@@ -1,4 +1,4 @@
-"""Experiment registry for v8 (TS-Foundation v2.5). NumPy is not needed to list training commands."""
+"""Experiment registry for TS-Foundation numerical schedules. NumPy is not needed to list training commands."""
 from dataclasses import dataclass, asdict
 from pathlib import Path
 import argparse

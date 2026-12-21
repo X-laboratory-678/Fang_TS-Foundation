@@ -1,22 +1,79 @@
 # Reproducing TS-Foundation
 
-Run the examples below from the repository root, in a clean checkout. The companion archive places the same analysis in `work/` and the source recipe in `evidence/`. The CPU scoring path requires no authentication or network after installation.
+Use a clean checkout and run the repository commands from its root. The paper cites [the original scoring revision](https://github.com/X-laboratory-678/Fang_TS-Foundation/tree/9d17cb9e1bf9413e04f2939985f4d39a94291805). The commands below use the current branch. The `v8` and `v25` path components keep existing configurations and archived forecasts readable.
 
-## 1. Check the saved evidence
+## 1. Verify scores and figures
+
+### From the public records
+
+Use Python 3.11 and a new or empty output directory. Leave Python assertions enabled.
 
 ```bash
 python3 -m pip install -r v8/requirements-cpu.txt
-sha256sum --check --quiet SHA256SUMS
 python3 -I -B scripts/verify_reproducibility.py --out recomputed
-python3 -I -B v8/work/figures.py --out generated_figures
 ```
 
-Use a new or empty directory for `--out`. The shorter command `python3 -I -B scripts/verify_reproducibility.py` uses a temporary directory. Leave Python assertions enabled. The [evidence index](../docs/REVIEWER_REPRODUCTION_MAP.md) links the scientific comparisons to the regenerated tables.
+Omit `--out recomputed` to use temporary storage. The verifier checks `SHA256SUMS` and [the data manifest](work/DATA_SHA256SUMS), then rebuilds 136 tables and figure inputs and checks the identities of 37 archived references. The source records include timings and historical controls. New timing measurements require running the corresponding fits or inference jobs.
 
-* `work/DATA_SHA256SUMS` covers every score, input record and calibration artifact, plus the two prediction archives under `evidence/`.
-* `work/reproduce.py` checks these digests, runs `rescore.py` and compares the new values to the supplied tables. It also checks the schedule inventory, chronological boundaries, decision records and complete outcome coverage.
-* `work/inputs/reference` contains fixed source records, including hardware measurements and historical controls. Their checks establish file identity. They cannot reproduce elapsed time or a training trajectory. Recalculated comparisons use archived point or quantile forecasts, errors, validation records and aggregation weights.
-* For the main comparison use the files prefixed `matched_`. The unprefixed tables preserve the original reference fits and secondary controls. Paired comparisons of individual model fits and forecasts averaged before scoring answer different questions.
+The [article checks](work/paper_checks.py) write a separate `recomputed/paper/` directory after the original scoring checks pass.
+
+| File | What to check |
+| --- | --- |
+| `table_1.csv` | One row per predictor and horizon. A blank run mean or SD identifies a single predictor. The TS-Foundation row has no comparison against itself. |
+| `paired_intervals.csv` | All 26 public Table 1 comparisons. A positive difference means lower MASE for TS-Foundation. |
+| `lodo_intervals.csv` | Paired comparisons for domain exclusion using the main and shorter training schedules. The five-domain summary omits rentals from the average. |
+| `forecast_quartiles.json` | The inner band for Figure 1B. Match its window to `../examples.json` for the observations, median and outer band. |
+| `paired_errors.csv` | The two signed errors per origin before and after adaptation, in the order used by Figure 2B. |
+
+The article uses 30,000 paired draws. Each draw resamples 14-origin circular blocks from the single rental series and whole series in the other domains. The original `matched_intervals.csv` and `lodo_v25_paired.csv` retain the earlier whole-series method. Use the files in `paper/` for the intervals in Tables 1 and S6B.
+
+### With Data S1
+
+Use the original ZIP distributed with the article. The verifier checks the archive against SHA-256 `acadb62f45d68628d4d240dc4b0f938b45b19dc59e70de4a1e032ba03b0f554b` before extracting it to a temporary directory.
+
+```bash
+python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip --out paper_run --plot
+```
+
+Omit `--plot` to check the data and export the 16 predictors in Table 1 without rendering graphics. The reported scores and intervals for `nmae_4000` and `Prompt` come from `controlled_primary.csv` and `controlled_intervals.csv` in Data S1. Their original forecast arrays are in the separate analysis archive.
+
+The article plots and their source values appear under `paper_run/paper/figures/`. For the submission typography use Liberation Sans regular and bold as system fonts and set `TSF_ARIAL_DIR` to a local directory with licensed Arial regular and bold fonts. On the submission system, Figures 1–2 and S2–S3 used Liberation Sans, while Figures 3–6 and S1 used Arial. Other font installations can change text metrics. The wrapper passes the extra font directory to the first group of plots and uses system fonts for S2–S3.
+
+For the standalone plotting route in Table S10, run the following commands **inside the extracted `Data_S1/` directory**. The optional print step uses `pypdf` to scale the artwork to 174 mm.
+
+```bash
+sha256sum --check --quiet SHA256SUMS
+python3 -I -B work/figures.py --out new_figures --values
+python3 -m pip install pypdf
+python3 -I -B prepare_figures.py new_figures print
+```
+
+The standalone renderer uses the same available font list for all nine figures. To apply the print step to the repository output, replace `new_figures` in the last command with the path to `paper_run/paper/figures`. The older [score plots](work/figures.py) remain available through `--plot` without `--data-s1`.
+
+### With the complete analysis archive
+
+Extract `Data_S1.zip` and `TS-Foundation_Analysis.zip` side by side. Run these commands **inside `analysis/`**, using the programs shipped with that archive.
+
+```bash
+sha256sum --check --quiet SHA256SUMS
+python3 -I -B work/reproduce.py --out recomputed
+python3 -I -B verify_counts.py recomputed checked_totals.json
+python3 -I -B verify_figures.py recomputed checked_panels.json
+python3 -I -B checks/rebuild.py --out paired
+python3 -I -B ../Data_S1/diagram_data.py --analysis .
+```
+
+This route rebuilds the added controls and sensitivity checks and verifies the histories, weights and quantiles behind the diagrams. The [evidence index](../docs/REVIEWER_REPRODUCTION_MAP.md) maps each comparison to the relevant files. The paper's lead contact provides the analysis and two parameter archives under the stated access terms. The trained states are needed for checkpoint inference. All CPU scoring commands above run from saved records.
+
+### Regression tests
+
+From the repository root, install pytest and run the tests against the same public command. The optional article test uses the original supplement. Without it, the remaining tests still cover score reconstruction, training labels and the paired intervals.
+
+```bash
+python3 -m pip install "pytest>=7.4"
+python3 -m pytest tests/test_reproducibility.py
+TSF_DATA_S1=/path/to/Data_S1.zip python3 -m pytest tests/test_reproducibility.py
+```
 
 ## 2. Rebuild historical inputs
 
@@ -78,4 +135,4 @@ The training, selection and forecast programs use the input directory. The paire
 
 ## Reproducibility boundary
 
-The public materials are sufficient for the offline score and plot commands and for inspecting the numerical model training code. They do not replace the provider datasets, reproduce each proprietary or gated upstream environment, regenerate the previously trained model states, or establish that upstream pretraining excluded these data. The repository’s earlier demos, checkpoint identifiers and logs are retained solely for tracing their respective analyses. Do not combine those predictions with the primary evaluation without matching the window and predictor identifiers.
+The repository supports CPU replay from saved forecasts. Data S1 supplies the article renderer and additional summaries. The complete analysis archive provides the remaining records for the controlled comparisons. New fitting requires the provider data and compatible upstream environments. The available records cannot establish whether upstream pretraining included a particular series. Match window and predictor identifiers before comparing any earlier release to this study.

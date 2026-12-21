@@ -1,4 +1,4 @@
-"""TS-Foundation v2.5 architectures: Ordered 12-Basis Gated LLM and Matched Small Encoder."""
+"""TS-Foundation numerical architectures: Ordered 12-Basis Gated Language Model and Matched Compact Encoder."""
 from typing import Optional
 import torch
 import torch.nn as nn
@@ -9,7 +9,7 @@ from features_v25 import N_BASIS_V25
 
 
 class SpectralBasisGatedLLMv25(nn.Module):
-    """Llama-3-8B multimodal forecaster with 12-basis state-space physical gating & monotone quantiles."""
+    """8B language-backbone multimodal forecaster with 12-basis dynamic gating and nondecreasing quantiles."""
 
     def __init__(self, backbone: nn.Module, horizon: int, n_quantiles: int = 5, active_basis_k: int = N_BASIS_V25):
         super().__init__()
@@ -78,7 +78,7 @@ class SpectralBasisGatedLLMv25(nn.Module):
 
 
 class MatchedTransformerForecasterv25(nn.Module):
-    """Matched 3.3M Small Encoder ablation sharing identical v2.5 12-basis features & conditional lower bound and ordered head."""
+    """Matched 3.3M compact encoder ablation sharing identical 12-basis features, conditional lower bound, and ordered quantile head."""
 
     def __init__(self, horizon: int, d_model: int = 256, n_quantiles: int = 5, active_basis_k: int = N_BASIS_V25):
         super().__init__()

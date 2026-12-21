@@ -1,7 +1,7 @@
 """Fit the common auxiliary forecaster to earlier target observations.
 
 This experiment is separate from evaluation without target-specific updates. The
-temporal auxiliary starts from the primary numerical branch. Llama weights are fixed.
+temporal auxiliary starts from the primary numerical branch. Language-backbone weights are fixed.
 All matched-combination references receive the same per-task auxiliary outputs.
 """
 from pathlib import Path

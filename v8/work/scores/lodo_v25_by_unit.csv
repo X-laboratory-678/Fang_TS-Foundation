@@ -1,127 +1,127 @@
 d,unit,method,training,mae,mase
-electricity,kW,Chronos-2,context only,34.63045586,0.71562669933
-electricity,kW,DLinear,context only,49.444977662,1.2984420511
-electricity,kW,Moirai-2,context only,36.284883059,0.76426762181
-electricity,kW,PatchTST,context only,40.744434916,0.98999928315
+electricity,kW,Chronos-2,pooled all domains,34.63045586,0.71562669933
+electricity,kW,DLinear,pooled all domains,49.444977662,1.2984420511
+electricity,kW,Moirai-2,pooled all domains,36.284883059,0.76426762181
+electricity,kW,PatchTST,pooled all domains,40.744434916,0.98999928315
 electricity,kW,Small_v25_LODO,target excluded,57.359360463,1.5736754925
 electricity,kW,TSF_v25_LODO,target excluded,36.711935474,0.8167714816
-electricity,kW,TimesFM-2.5,context only,40.342265445,0.93891985517
+electricity,kW,TimesFM-2.5,pooled all domains,40.342265445,0.93891985517
 electricity,kW,persistence,context only,73.519060491,2.0383599004
 electricity,kW,seasonal,context only,44.008798059,0.85145816676
-environment,ug/m^3,Chronos-2,context only,43.278997702,0.68229514583
-environment,ug/m^3,DLinear,context only,50.267739021,0.79229904595
-environment,ug/m^3,Moirai-2,context only,42.674226363,0.67290633205
-environment,ug/m^3,PatchTST,context only,45.540404074,0.71779736785
+environment,ug/m^3,Chronos-2,pooled all domains,43.278997702,0.68229514583
+environment,ug/m^3,DLinear,pooled all domains,50.267739021,0.79229904595
+environment,ug/m^3,Moirai-2,pooled all domains,42.674226363,0.67290633205
+environment,ug/m^3,PatchTST,pooled all domains,45.540404074,0.71779736785
 environment,ug/m^3,Small_v25_LODO,target excluded,47.914198665,0.75551936678
 environment,ug/m^3,TSF_v25_LODO,target excluded,42.563138238,0.67122448225
-environment,ug/m^3,TimesFM-2.5,context only,42.975629781,0.67757480304
+environment,ug/m^3,TimesFM-2.5,pooled all domains,42.975629781,0.67757480304
 environment,ug/m^3,persistence,context only,42.884190532,0.67597784923
 environment,ug/m^3,seasonal,context only,59.229097939,0.93387625799
-finance,AUD/EUR,Chronos-2,context only,0.01983698938,1.0197451154
-finance,AUD/EUR,DLinear,context only,0.024563497194,1.2627171291
-finance,AUD/EUR,Moirai-2,context only,0.019649467633,1.0101053268
-finance,AUD/EUR,PatchTST,context only,0.021902359582,1.1259180399
+finance,AUD/EUR,Chronos-2,pooled all domains,0.01983698938,1.0197451154
+finance,AUD/EUR,DLinear,pooled all domains,0.024563497194,1.2627171291
+finance,AUD/EUR,Moirai-2,pooled all domains,0.019649467633,1.0101053268
+finance,AUD/EUR,PatchTST,pooled all domains,0.021902359582,1.1259180399
 finance,AUD/EUR,Small_v25_LODO,target excluded,0.020983786183,1.0786976316
 finance,AUD/EUR,TSF_v25_LODO,target excluded,0.01969510711,1.0124514808
-finance,AUD/EUR,TimesFM-2.5,context only,0.02067115696,1.0626265375
+finance,AUD/EUR,TimesFM-2.5,pooled all domains,0.02067115696,1.0626265375
 finance,AUD/EUR,persistence,context only,0.019837272727,1.0197596812
 finance,AUD/EUR,seasonal,context only,0.021796666667,1.1204847641
-finance,CAD/EUR,Chronos-2,context only,0.014963390174,0.85922171714
-finance,CAD/EUR,DLinear,context only,0.021813390956,1.2525596817
-finance,CAD/EUR,Moirai-2,context only,0.014859168581,0.85323714714
-finance,CAD/EUR,PatchTST,context only,0.018486154936,1.0615044855
+finance,CAD/EUR,Chronos-2,pooled all domains,0.014963390174,0.85922171714
+finance,CAD/EUR,DLinear,pooled all domains,0.021813390956,1.2525596817
+finance,CAD/EUR,Moirai-2,pooled all domains,0.014859168581,0.85323714714
+finance,CAD/EUR,PatchTST,pooled all domains,0.018486154936,1.0615044855
 finance,CAD/EUR,Small_v25_LODO,target excluded,0.016398598167,0.94163364799
 finance,CAD/EUR,TSF_v25_LODO,target excluded,0.013861261932,0.79593575656
-finance,CAD/EUR,TimesFM-2.5,context only,0.015528228165,0.89165561503
+finance,CAD/EUR,TimesFM-2.5,pooled all domains,0.015528228165,0.89165561503
 finance,CAD/EUR,persistence,context only,0.013634772727,0.78293038539
 finance,CAD/EUR,seasonal,context only,0.015016287879,0.86225918769
-finance,CHF/EUR,Chronos-2,context only,0.0085619909625,1.0831648448
-finance,CHF/EUR,DLinear,context only,0.034368451013,4.3479020326
-finance,CHF/EUR,Moirai-2,context only,0.0084494781335,1.0689310129
-finance,CHF/EUR,PatchTST,context only,0.0087009558155,1.1007450834
+finance,CHF/EUR,Chronos-2,pooled all domains,0.0085619909625,1.0831648448
+finance,CHF/EUR,DLinear,pooled all domains,0.034368451013,4.3479020326
+finance,CHF/EUR,Moirai-2,pooled all domains,0.0084494781335,1.0689310129
+finance,CHF/EUR,PatchTST,pooled all domains,0.0087009558155,1.1007450834
 finance,CHF/EUR,Small_v25_LODO,target excluded,0.0090132468395,1.1402525601
 finance,CHF/EUR,TSF_v25_LODO,target excluded,0.0083295604483,1.0537604034
-finance,CHF/EUR,TimesFM-2.5,context only,0.0090893244595,1.1498770276
+finance,CHF/EUR,TimesFM-2.5,pooled all domains,0.0090893244595,1.1498770276
 finance,CHF/EUR,persistence,context only,0.0082381818182,1.0422002277
 finance,CHF/EUR,seasonal,context only,0.0089406060606,1.1310628823
-finance,GBP/EUR,Chronos-2,context only,0.0068550254399,1.0802879569
-finance,GBP/EUR,DLinear,context only,0.011258251482,1.774195238
-finance,GBP/EUR,Moirai-2,context only,0.0066212729595,1.0434507501
-finance,GBP/EUR,PatchTST,context only,0.0079745372993,1.2567125654
+finance,GBP/EUR,Chronos-2,pooled all domains,0.0068550254399,1.0802879569
+finance,GBP/EUR,DLinear,pooled all domains,0.011258251482,1.774195238
+finance,GBP/EUR,Moirai-2,pooled all domains,0.0066212729595,1.0434507501
+finance,GBP/EUR,PatchTST,pooled all domains,0.0079745372993,1.2567125654
 finance,GBP/EUR,Small_v25_LODO,target excluded,0.0075423679486,1.1886067138
 finance,GBP/EUR,TSF_v25_LODO,target excluded,0.0065060016994,1.0252850766
-finance,GBP/EUR,TimesFM-2.5,context only,0.0070632121451,1.1130962364
+finance,GBP/EUR,TimesFM-2.5,pooled all domains,0.0070632121451,1.1130962364
 finance,GBP/EUR,persistence,context only,0.0061688181818,0.97214810486
 finance,GBP/EUR,seasonal,context only,0.0071954621212,1.1339375969
-finance,JPY/EUR,Chronos-2,context only,2.0147461462,1.2111788972
-finance,JPY/EUR,DLinear,context only,2.8602658414,1.7194690428
-finance,JPY/EUR,Moirai-2,context only,2.0030284297,1.204134709
-finance,JPY/EUR,PatchTST,context only,2.5638989562,1.5413059934
+finance,JPY/EUR,Chronos-2,pooled all domains,2.0147461462,1.2111788972
+finance,JPY/EUR,DLinear,pooled all domains,2.8602658414,1.7194690428
+finance,JPY/EUR,Moirai-2,pooled all domains,2.0030284297,1.204134709
+finance,JPY/EUR,PatchTST,pooled all domains,2.5638989562,1.5413059934
 finance,JPY/EUR,Small_v25_LODO,target excluded,2.2105762979,1.3289035781
 finance,JPY/EUR,TSF_v25_LODO,target excluded,1.9384602747,1.1653191059
-finance,JPY/EUR,TimesFM-2.5,context only,2.0168650906,1.2124527156
+finance,JPY/EUR,TimesFM-2.5,pooled all domains,2.0168650906,1.2124527156
 finance,JPY/EUR,persistence,context only,1.8851742424,1.1332858307
 finance,JPY/EUR,seasonal,context only,2.1077272727,1.2670751591
-finance,SEK/EUR,Chronos-2,context only,0.13350019119,2.1063052957
-finance,SEK/EUR,DLinear,context only,0.16960676048,2.6759783233
-finance,SEK/EUR,Moirai-2,context only,0.13551891218,2.1381557572
-finance,SEK/EUR,PatchTST,context only,0.14094235369,2.2237243506
+finance,SEK/EUR,Chronos-2,pooled all domains,0.13350019119,2.1063052957
+finance,SEK/EUR,DLinear,pooled all domains,0.16960676048,2.6759783233
+finance,SEK/EUR,Moirai-2,pooled all domains,0.13551891218,2.1381557572
+finance,SEK/EUR,PatchTST,pooled all domains,0.14094235369,2.2237243506
 finance,SEK/EUR,Small_v25_LODO,target excluded,0.15104974031,2.3831940995
 finance,SEK/EUR,TSF_v25_LODO,target excluded,0.13032994148,2.0562865378
-finance,SEK/EUR,TimesFM-2.5,context only,0.13198298825,2.0823675577
+finance,SEK/EUR,TimesFM-2.5,pooled all domains,0.13198298825,2.0823675577
 finance,SEK/EUR,persistence,context only,0.13031689394,2.0560806795
 finance,SEK/EUR,seasonal,context only,0.14195909091,2.239765968
-finance,USD/EUR,Chronos-2,context only,0.014751470841,1.0536130562
-finance,USD/EUR,DLinear,context only,0.020312357531,1.4507953361
-finance,USD/EUR,Moirai-2,context only,0.014360403976,1.0256813903
-finance,USD/EUR,PatchTST,context only,0.016596181896,1.1853701992
+finance,USD/EUR,Chronos-2,pooled all domains,0.014751470841,1.0536130562
+finance,USD/EUR,DLinear,pooled all domains,0.020312357531,1.4507953361
+finance,USD/EUR,Moirai-2,pooled all domains,0.014360403976,1.0256813903
+finance,USD/EUR,PatchTST,pooled all domains,0.016596181896,1.1853701992
 finance,USD/EUR,Small_v25_LODO,target excluded,0.015129837128,1.0806375925
 finance,USD/EUR,TSF_v25_LODO,target excluded,0.014170674643,1.012130111
-finance,USD/EUR,TimesFM-2.5,context only,0.015190922573,1.0850005759
+finance,USD/EUR,TimesFM-2.5,pooled all domains,0.015190922573,1.0850005759
 finance,USD/EUR,persistence,context only,0.014160454545,1.0114001479
 finance,USD/EUR,seasonal,context only,0.014865757576,1.0617759029
-industrial,A,Chronos-2,context only,1.2341360292,0.76185010695
-industrial,A,DLinear,context only,1.5737154097,0.97147739381
-industrial,A,Moirai-2,context only,1.3304885229,0.82132990164
-industrial,A,PatchTST,context only,1.543940178,0.95309671049
+industrial,A,Chronos-2,pooled all domains,1.2341360292,0.76185010695
+industrial,A,DLinear,pooled all domains,1.5737154097,0.97147739381
+industrial,A,Moirai-2,pooled all domains,1.3304885229,0.82132990164
+industrial,A,PatchTST,pooled all domains,1.543940178,0.95309671049
 industrial,A,Small_v25_LODO,target excluded,1.3183992133,0.81386699517
 industrial,A,TSF_v25_LODO,target excluded,1.2626867252,0.77947486656
-industrial,A,TimesFM-2.5,context only,1.2889101096,0.79566294286
+industrial,A,TimesFM-2.5,pooled all domains,1.2889101096,0.79566294286
 industrial,A,persistence,context only,1.8806164283,1.1609318529
 industrial,A,seasonal,context only,1.7730515257,1.0945304752
-industrial,bar,Chronos-2,context only,0.69739006902,0.75833604708
-industrial,bar,DLinear,context only,0.94446449611,1.0023981427
-industrial,bar,Moirai-2,context only,0.71988973448,0.78178185794
-industrial,bar,PatchTST,context only,0.93148958551,0.98529672775
+industrial,bar,Chronos-2,pooled all domains,0.69739006902,0.75833604708
+industrial,bar,DLinear,pooled all domains,0.94446449611,1.0023981427
+industrial,bar,Moirai-2,pooled all domains,0.71988973448,0.78178185794
+industrial,bar,PatchTST,pooled all domains,0.93148958551,0.98529672775
 industrial,bar,Small_v25_LODO,target excluded,0.81073499456,0.86241316663
 industrial,bar,TSF_v25_LODO,target excluded,0.7859092854,0.83152642664
-industrial,bar,TimesFM-2.5,context only,0.84984151017,0.89208957626
+industrial,bar,TimesFM-2.5,pooled all domains,0.84984151017,0.89208957626
 industrial,bar,persistence,context only,1.0502396958,1.1442146144
 industrial,bar,seasonal,context only,1.0199228416,1.1104023589
-industrial,degC,Chronos-2,context only,2.1986989842,0.65902392717
-industrial,degC,DLinear,context only,2.7685330229,0.829822326
-industrial,degC,Moirai-2,context only,2.3211598612,0.69572956476
-industrial,degC,PatchTST,context only,2.6999359254,0.80926147208
+industrial,degC,Chronos-2,pooled all domains,2.1986989842,0.65902392717
+industrial,degC,DLinear,pooled all domains,2.7685330229,0.829822326
+industrial,degC,Moirai-2,pooled all domains,2.3211598612,0.69572956476
+industrial,degC,PatchTST,pooled all domains,2.6999359254,0.80926147208
 industrial,degC,Small_v25_LODO,target excluded,2.3705246007,0.71052583504
 industrial,degC,TSF_v25_LODO,target excluded,2.2895466607,0.68625402684
-industrial,degC,TimesFM-2.5,context only,2.3020160789,0.68999153026
+industrial,degC,TimesFM-2.5,pooled all domains,2.3020160789,0.68999153026
 industrial,degC,persistence,context only,3.3463416219,1.0030109684
 industrial,degC,seasonal,context only,3.2683156576,0.97962396641
-mobility,rentals/hour,Chronos-2,context only,59.846030723,1.1708048755
-mobility,rentals/hour,DLinear,context only,127.61357623,2.4965832392
-mobility,rentals/hour,Moirai-2,context only,60.87887722,1.1910110896
-mobility,rentals/hour,PatchTST,context only,120.82680871,2.3638095127
+mobility,rentals/hour,Chronos-2,pooled all domains,59.846030723,1.1708048755
+mobility,rentals/hour,DLinear,pooled all domains,127.61357623,2.4965832392
+mobility,rentals/hour,Moirai-2,pooled all domains,60.87887722,1.1910110896
+mobility,rentals/hour,PatchTST,pooled all domains,120.82680871,2.3638095127
 mobility,rentals/hour,Small_v25_LODO,target excluded,119.66223308,2.3410262002
 mobility,rentals/hour,TSF_v25_LODO,target excluded,109.82927373,2.1486579411
-mobility,rentals/hour,TimesFM-2.5,context only,69.392607529,1.357570456
+mobility,rentals/hour,TimesFM-2.5,pooled all domains,69.392607529,1.357570456
 mobility,rentals/hour,persistence,context only,346.7411152,6.7835106739
 mobility,rentals/hour,seasonal,context only,79.459252451,1.5545104504
-retail,gross recorded units/day,Chronos-2,context only,5.0592204938,0.63979703573
-retail,gross recorded units/day,DLinear,context only,7.5840750506,0.97279456703
-retail,gross recorded units/day,Moirai-2,context only,5.1182887075,0.64716680845
-retail,gross recorded units/day,PatchTST,context only,7.6676729639,0.97388496075
+retail,gross recorded units/day,Chronos-2,pooled all domains,5.0592204938,0.63979703573
+retail,gross recorded units/day,DLinear,pooled all domains,7.5840750506,0.97279456703
+retail,gross recorded units/day,Moirai-2,pooled all domains,5.1182887075,0.64716680845
+retail,gross recorded units/day,PatchTST,pooled all domains,7.6676729639,0.97388496075
 retail,gross recorded units/day,Small_v25_LODO,target excluded,5.2540209683,0.65781425765
 retail,gross recorded units/day,TSF_v25_LODO,target excluded,5.2697115847,0.65977659467
-retail,gross recorded units/day,TimesFM-2.5,context only,6.3073632751,0.82280803254
+retail,gross recorded units/day,TimesFM-2.5,pooled all domains,6.3073632751,0.82280803254
 retail,gross recorded units/day,persistence,context only,7.2696759259,1.0048185461
 retail,gross recorded units/day,seasonal,context only,7.1886574074,0.86376289024

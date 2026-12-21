@@ -1,4 +1,4 @@
-"""Evaluate the selected Llama-based Time-LLM implementation on history-only inputs."""
+"""Evaluate the selected language-backbone Time-LLM implementation on history-only inputs."""
 from pathlib import Path
 import argparse,sys,json,numpy as np,torch,hashlib,time
 

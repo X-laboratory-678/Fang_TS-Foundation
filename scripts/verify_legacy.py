@@ -2,8 +2,8 @@
 """Independent CPU verification suite for the TS-Foundation reproducibility release.
 
 Usage (from the repository root):
-    python3 -I -B scripts/verify_reproducibility.py
-    python3 -I -B scripts/verify_reproducibility.py --plot   # optional figure generation
+    python3 -I -B scripts/verify_reproducibility.py --legacy
+    python3 -I -B scripts/verify_reproducibility.py --legacy --plot   # historical figures
 """
 import argparse
 import gzip

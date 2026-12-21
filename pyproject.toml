@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tsfoundation"
 version = "2.0.0"
-description = "TS-Foundation: Semantic spectral basis-gated LLM forecasting with causal phase-shift consistency and inner-guarded adaptation"
+description = "Historical TS-Foundation forecasting package. The current numerical study runs from v8/work in the repository."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 authors = [
   { name = "TS-Foundation Authors", email = "fangx6531@gmail.com" },
 ]
-keywords = ["time-series", "forecasting", "foundation-models", "llm", "spectral-gating", "preference-optimization"]
+keywords = ["time-series", "forecasting", "foundation-models", "llm"]
 classifiers = [
   "Intended Audience :: Science/Research",
   "License :: OSI Approved :: Apache Software License",
@@ -55,4 +55,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 addopts = "-q"

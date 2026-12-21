@@ -1,4 +1,4 @@
-"""Pure-mathematical Stage-0 multi-regime synthetic prior v2.5 (zero external real data).
+"""Pure-mathematical Stage-0 multi-regime synthetic prior (zero external real data).
 
 Enriches v2's 8 universal mathematical families with Harvey State-Space Local-Level + Seasonal dynamics
 (stochastic Brownian/OU drifting level + smooth diurnal/sub-hourly/weekly waves) while preserving full

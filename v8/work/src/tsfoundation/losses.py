@@ -24,7 +24,7 @@ def quantile_trajectory_loss(
         z_last: Last observed normalized value of shape (B, 1).
         delta_weight: Weight on first-difference trajectory error.
         pref_negatives: Optional list of negative reference trajectories of shape (B, H).
-        pref_weight: Weight on pairwise softplus margin term (used in Stage-2 IG-ATPA).
+        pref_weight: Weight on pairwise softplus margin term (used in Stage-2 preference-augmented output calibration).
     """
     y_c = torch.clamp(y_norm, -20.0, 20.0)
     qs = torch.tensor(QUANTILES, device=q_pred.device, dtype=q_pred.dtype).view(1, 1, -1)

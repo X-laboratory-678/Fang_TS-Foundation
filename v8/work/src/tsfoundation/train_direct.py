@@ -1,4 +1,4 @@
-"""Llama-3 NF4 loading and RNG setup used for the numerical models."""
+"""4-bit NormalFloat language-backbone loading and RNG setup used for the numerical models."""
 import random
 from pathlib import Path
 import numpy as np

@@ -11,3 +11,13 @@ v8/work/figures/
 fitted/
 training_inputs/
 recomputed/
+# Local study supplements, review archives, fitted states and derived exports
+Data_S1.zip
+Data_S1/
+TS-Foundation_Analysis.zip
+TS-Foundation_Trained_Parameters.zip
+TS-Foundation_Control_Parameters.zip
+/analysis/
+/parameters/
+/controls/
+/paper_run/

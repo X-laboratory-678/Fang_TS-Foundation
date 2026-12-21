@@ -334,13 +334,13 @@ def build(out):
         'by_unit',
     )
 
-    # Overall with macro6, noBike5, and eq42
+    # Overall with six-domain, five-domain excluding rentals, and equal-series averages
     mac6 = by_dom.groupby(['h', 'method'], as_index=False)[['mase', 'mase1', 'inside_mase']].mean()
     nb5 = by_dom[by_dom.d != 'mobility'].groupby(['h', 'method'], as_index=False)['mase'].mean().rename(columns={'mase': 'mase_nobike5'})
     eq42 = ss.groupby(['h', 'method'], as_index=False)['mase'].mean().rename(columns={'mase': 'eq42_mase'})
     overall_df = save_csv(mac6.merge(nb5, on=['h', 'method']).merge(eq42, on=['h', 'method']), 'overall')
 
-    # 2. Paired bootstrap (single-run mean & 3-run ensemble, macro6 AND noBike5)
+    # 2. Paired bootstrap (single-run mean & 3-run ensemble, six-domain and five-domain excluding rentals)
     nb5_doms = [d for d in DOMS if d != 'mobility']
     for ref_col, fname, peers_cmp in [
         ('direct', 'paired_series', ('Chronos-2', 'Moirai-2', 'TimesFM-2.5', 'small', 'full50', 'shared', 'PatchTST', 'Time-LLM')),
@@ -396,7 +396,7 @@ def build(out):
         ref = series_df[(series_df.h==24) & series_df.method.isin(
             ['Chronos-2','Moirai-2','TimesFM-2.5','PatchTST','DLinear','seasonal','persistence'])]
         rows = [dict(d=a.d, sid=a.sid, unit=a.unit, method=a.method, mae=a.mae, mase=a.mase,
-                     training='context only', cov80=np.nan) for a in ref.itertuples()]
+                     training='context only' if a.method in ('seasonal','persistence') else 'pooled all domains', cov80=np.nan) for a in ref.itertuples()]
         cov = {}
         for r in folds:
             d = r.exclude_domain

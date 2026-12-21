@@ -17,6 +17,7 @@ WORK = Path(__file__).resolve().parent
 sys.path.insert(0, str(WORK))
 from rescore import build, ARCHIVES, REF
 from protocol import RUNS
+from paper_checks import rebuild as rebuild_paper
 
 
 def sha256(path):
@@ -85,6 +86,7 @@ def verify(rebuilt, frozen):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',type=Path,help='Retain recomputed tables in a new directory')
+    parser.add_argument('--supplement-work', type=Path, help='Compare with the work directory from Data S1')
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit('Run without -O so that assertions are enabled.')
@@ -121,6 +123,7 @@ def main():
         print(read('lodo_v25_paired')[['subset','tsf','small','wins','n_series']].round(6).to_string(index=False))
         print('H=24 ablations, seed scores averaged within each comparison:')
         print(read('paired_ablation').query("metric=='main_m6'")[['variant','n','mean','mean_difference']].round(6).to_string(index=False))
+        rebuild_paper(out, args.supplement_work)
         print('PASS. Selection criteria, split identities, test scores, sensitivity analyses, calibration and external summaries match.')
 
 

@@ -1,4 +1,4 @@
-"""Render the graphical abstract, six main figures and three supplementary figures from the saved score tables."""
+"""Render the archived score plots. For the article use Data S1's work/figures.py."""
 from pathlib import Path
 import json, sys, argparse
 sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -548,6 +548,8 @@ if __name__=='__main__':
     parser.add_argument('--only',nargs='+',choices=list(funcs))
     parser.add_argument('--out',type=Path, help='Optional separate output directory')
     args=parser.parse_args()
+    print("Drawing archived plots. For the article, use scripts/verify_reproducibility.py "
+          "--data-s1 /path/to/Data_S1.zip --plot from the repository root.", flush=True)
     if args.out:
         G=args.out.resolve()
         G.mkdir(parents=True,exist_ok=True)

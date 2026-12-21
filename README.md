@@ -1,38 +1,54 @@
 # TS-Foundation
 
-**A shared numerical forecaster for heterogeneous time series**
+**A unified framework for heterogeneous time-series forecasting and target-domain specialization**
 
-A language model reads the task description and numerical features of the last 96 observations. Its hidden states determine how much weight to give each of twelve candidate trajectories at every forecast step. A numerical head returns a median and four additional quantiles in the original measurement units.
+TS-Foundation combines a task description with the latest 96 observations. At each forecast step the model weights 12 trajectories derived from that history, corrects the median and predicts four quantile spacings. It returns 3 or 24 steps in the original units.
 
 ![Numerical pathway from the history and instruction to a forecast](docs/assets/tsfoundation_architecture.svg)
 
-## Reproduce the analysis
+On familiar domains, validation determines whether to calibrate the output of the shared model. For the seven external tasks, a separate copy updates the low-rank adapters and numerical layers on earlier target windows. The pretrained backbone stays frozen.
 
-Use a clean checkout with Python 3.11, NumPy and pandas. Verification runs offline on CPU. Matplotlib is only needed to regenerate graphics.
+## Reproduce the primary scores
+
+Run these commands from a clean checkout with Python 3.11. Once the dependencies are installed, verification runs offline on CPU using the stored forecasts.
 
 ```bash
 python3 -m pip install -r v8/requirements-cpu.txt
 python3 -I -B scripts/verify_reproducibility.py --out recomputed
 ```
 
-The verifier checks the repository manifest and each input digest. It reconstructs the forecast averages, comparison tables, accuracy intervals, calibration choices and transfer results. To draw the figures locally, run `python3 -I -B v8/work/figures.py --out generated_figures`.
+Open `recomputed/paper/table_1.csv`. The `forecast` column gives six-domain seasonal MASE. TS-Foundation scores **0.5158 at 3 steps** and **0.8030 at 24 steps**. The forecast ensemble averages predictions before scoring. The separate `run_mean` column averages the individual fits' scores.
 
-## Code and data
+The public records cover TS-Foundation and 13 references. The verifier also rebuilds the paired intervals in Table 1, the public comparisons in Table S6B, the forecast bands in Figure 1B and the 1,078 paired error records in Figure 2B.
 
-| Purpose | Start here |
+## Use the article supplement
+
+With the original `Data_S1.zip` from the article, run the following command in the same checkout. Choose a fresh output directory for each run.
+
+```bash
+python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip --out paper_run --plot
+```
+
+The verifier checks the ZIP checksum and compares the reconstructed quantities with the plotting inputs. It adds the **Chronos-2 (4,000)** and **Compact + text** rows from the supplied summaries. The `source` column in `paper_run/paper/table_1.csv` identifies the origin of every row. Recomputing these two controls from their forecasts requires the complete analysis archive.
+
+Find Figures 1–6 and S1–S3 in `paper_run/paper/figures/`. The [reproduction guide](v8/README.md) covers fonts, print sizing and access to the additional analyses. Running `--plot` alone reproduces the archived graphics from the initial scoring release.
+
+## Code and records
+
+| Goal | Where to start |
 | --- | --- |
-| Rebuild the forecasts or repeat an evaluation | [Reproduction guide](v8/README.md) |
-| Match an analysis to its inputs and outputs | [Evidence index](docs/REVIEWER_REPRODUCTION_MAP.md) |
-| Inspect the numerical predictor and training code | [Model](v8/work/tsfoundation_v25) · [Training schedules](v8/work/protocol.py) |
+| Trace a figure or table to its inputs | [Evidence index](docs/REVIEWER_REPRODUCTION_MAP.md) · [Article checks](v8/work/paper_checks.py) |
+| Inspect the predictor and training schedule | [Model](v8/work/tsfoundation_v25) · [Schedules](v8/work/protocol.py) |
 | Reconstruct the six source datasets | [Source recipe](archives/TSF_source_recipe.zip) · [Window builder](v8/work/prepare_inputs.py) |
-| Inspect the additional controls | [Comparison code](v8/work/extension) · [Tables](v8/work/scores) |
+| Inspect the comparison protocols | [Comparison code](v8/work/extension) · [Reference tables](v8/work/scores) |
 
-The primary comparison scores an average of three neural forecasts. Separate tables report the average of three independently computed errors. The 42 primary series come from six domains represented during pooled training. Domain exclusion and target-specific updating have separate evaluations.
+The article cites [`9d17cb9`](https://github.com/X-laboratory-678/Fang_TS-Foundation/tree/9d17cb9e1bf9413e04f2939985f4d39a94291805) for the original primary scoring records. The current branch adds the article checks and corrects the training labels for pooled references in the domain-exclusion files. Forecasts and numerical scores are unchanged.
 
-The scored artifacts permit independent computation from stored forecasts and error arrays. New fitting requires provider data, compatible GPUs and separately obtained pretrained models. This repository contains no trained weights for the current predictor. See the [license](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md).
+Fitting requires provider data, suitable GPUs and access to the relevant pretrained models. The complete analysis and trained-state archives are available through the lead contact under the terms described in the paper. See the [license](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md).
 
 <details>
 <summary>Earlier implementations</summary>
 
-The root `src`, `examples`, `results` and the older archives document earlier models. For those analyses, use `python3 -I -B scripts/verify_reproducibility.py --legacy`. The current analysis imports its own modules from `v8/work`. The historical package has different prediction mechanisms and score definitions. Use the [evidence index](docs/REVIEWER_REPRODUCTION_MAP.md) to identify the correct tables.
+The root `src` package, `examples`, `results` and older archives describe earlier models. Run `python3 -I -B scripts/verify_reproducibility.py --legacy` for those checks. The numerical study uses `v8/work` directly.
+
 </details>

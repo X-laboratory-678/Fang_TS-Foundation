@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Optional figure generator reading solely from results/*.csv (zero hardcoded paths)."""
+"""Generate historical plots from results/*.csv. Use Data S1 for the article figures."""
 import os
 from pathlib import Path
 import numpy as np

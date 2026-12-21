@@ -1,7 +1,7 @@
 """Repeat the selected Time-LLM configuration with an explicit training budget.
 
 Requires the original author-side implementation with its frozen data, a local
-Llama license and the Time-LLM code. This program never requests test outcomes.
+pretrained language-backbone license and the Time-LLM code. This program never requests test outcomes.
 For public score replay none of these inputs is required.
 """
 import argparse, os, sys, hashlib, json, time, random
