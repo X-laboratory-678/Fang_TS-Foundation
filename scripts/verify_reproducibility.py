@@ -13,7 +13,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "v8" / "work"
 # The optional plotting entry point executes code from this exact supplement.
-DATA_S1_SHA256 = "acadb62f45d68628d4d240dc4b0f938b45b19dc59e70de4a1e032ba03b0f554b"
+DATA_S1_SHA256 = "a034755cecd1b00f33e5661ea73fdbe6fdc7658e7f3aa00ebddcd8eeb3f93693"
 
 
 def check_files():

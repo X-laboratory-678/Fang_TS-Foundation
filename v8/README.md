@@ -1,6 +1,6 @@
 # Reproducing TS-Foundation
 
-Use a clean checkout and run the repository commands from its root. The paper cites [the original scoring revision](https://github.com/X-laboratory-678/Fang_TS-Foundation/tree/9d17cb9e1bf9413e04f2939985f4d39a94291805). The commands below use the current branch. The `v8` and `v25` path components keep existing configurations and archived forecasts readable.
+Use a clean checkout and run the repository commands from its root. The `v8` and `v25` path components keep existing configurations and archived forecasts readable.
 
 ## 1. Verify scores and figures
 
@@ -29,7 +29,7 @@ The article uses 30,000 paired draws. Each draw resamples 14-origin circular blo
 
 ### With Data S1
 
-Use the original ZIP distributed with the article. The verifier checks the archive against SHA-256 `acadb62f45d68628d4d240dc4b0f938b45b19dc59e70de4a1e032ba03b0f554b` before extracting it to a temporary directory.
+Use the original `Data_S1.zip` distributed with the article. The [verifier](../scripts/verify_reproducibility.py) compares the ZIP's SHA-256 checksum with `DATA_S1_SHA256` before extracting any files. Repacking the ZIP changes the checksum.
 
 ```bash
 python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip --out paper_run --plot

@@ -42,8 +42,6 @@ Find Figures 1–6 and S1–S3 in `paper_run/paper/figures/`. The [reproduction 
 | Reconstruct the six source datasets | [Source recipe](archives/TSF_source_recipe.zip) · [Window builder](v8/work/prepare_inputs.py) |
 | Inspect the comparison protocols | [Comparison code](v8/work/extension) · [Reference tables](v8/work/scores) |
 
-The article cites [`9d17cb9`](https://github.com/X-laboratory-678/Fang_TS-Foundation/tree/9d17cb9e1bf9413e04f2939985f4d39a94291805) for the original primary scoring records. The current branch adds the article checks and corrects the training labels for pooled references in the domain-exclusion files. Forecasts and numerical scores are unchanged.
-
 Fitting requires provider data, suitable GPUs and access to the relevant pretrained models. The complete analysis and trained-state archives are available through the lead contact under the terms described in the paper. See the [license](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md).
 
 <details>
