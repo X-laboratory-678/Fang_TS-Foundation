@@ -6,7 +6,7 @@
 
 TS-Foundation combines a task description with the latest 96 observations. At each forecast step the model weights 12 trajectories derived from that history, corrects the median and predicts four quantile spacings. It returns 3 or 24 steps in the original units.
 
-![Numerical pathway from the history and instruction to a forecast](docs/assets/tsfoundation_architecture.svg)
+![TS-Foundation learns across domains, adapts to local data and weights historical patterns to produce a median forecast and prediction intervals.](docs/assets/tsfoundation_architecture.svg)
 
 On familiar domains, validation determines whether to calibrate the output of the shared model. For the seven external tasks, a separate copy updates the low-rank adapters and numerical layers on earlier target windows. The pretrained backbone stays frozen.
 
