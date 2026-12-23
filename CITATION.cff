@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the forecast records or scoring scripts."
+type: software
+title: "TS-Foundation: Primary forecast records and scoring software"
+authors:
+  - name: "TS-Foundation Authors"
+repository-code: "https://github.com/X-laboratory-678/Fang_TS-Foundation"
+url: "https://github.com/X-laboratory-678/Fang_TS-Foundation"
+license: Apache-2.0
+abstract: >-
+  TS-Foundation uses a shared forecasting model for heterogeneous time series.
+  This archive contains numerical forecasting code, primary forecast records,
+  and scripts to recompute errors and paired intervals across six domains.
+  The public records support 14 predictor configurations. The optional Data S1
+  supplement supplies summary values for two additional controls. The complete
+  analysis and trained parameters are distributed separately. Third-party
+  datasets and pretrained models retain their respective terms of use.
+keywords:
+  - time-series forecasting
+  - probabilistic forecasting
+  - model evaluation
+  - reproducible research
