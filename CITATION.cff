@@ -1,11 +1,15 @@
 cff-version: 1.2.0
-message: "Please cite this software when using the forecast records or scoring scripts."
+message: "Please cite the archived release when using the forecast records or scoring scripts."
 type: software
 title: "TS-Foundation: Primary forecast records and scoring software"
 authors:
   - name: "TS-Foundation Authors"
+doi: "10.5281/zenodo.25562051"
+version: "2026.12.23"
+date-released: "2026-12-23"
+commit: "0d54e1cdf2d026eeb471610f05eb8638e19b5ac5"
 repository-code: "https://github.com/X-laboratory-678/Fang_TS-Foundation"
-url: "https://github.com/X-laboratory-678/Fang_TS-Foundation"
+url: "https://doi.org/10.5281/zenodo.25562051"
 license: Apache-2.0
 abstract: >-
   TS-Foundation uses a shared forecasting model for heterogeneous time series.

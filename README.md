@@ -1,5 +1,7 @@
 # TS-Foundation
 
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25562051.svg)](https://doi.org/10.5281/zenodo.25562051)
+
 **A unified framework for heterogeneous time-series forecasting and target-domain specialization**
 
 TS-Foundation combines a task description with the latest 96 observations. At each forecast step the model weights 12 trajectories derived from that history, corrects the median and predicts four quantile spacings. It returns 3 or 24 steps in the original units.
@@ -32,6 +34,12 @@ python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip -
 The verifier checks the ZIP checksum and compares the reconstructed quantities with the plotting inputs. It adds the **Chronos-2 (4,000)** and **Compact + text** rows from the supplied summaries. The `source` column in `paper_run/paper/table_1.csv` identifies the origin of every row. Recomputing these two controls from their forecasts requires the complete analysis archive.
 
 Find Figures 1–6 and S1–S3 in `paper_run/paper/figures/`. The [reproduction guide](v8/README.md) covers fonts, print sizing and access to the additional analyses. Running `--plot` alone reproduces the archived graphics from the initial scoring release.
+
+## Cite the software
+
+TS-Foundation Authors (2026). *TS-Foundation: Primary forecast records and scoring software*. Zenodo. [https://doi.org/10.5281/zenodo.25562051](https://doi.org/10.5281/zenodo.25562051)
+
+The DOI identifies the [GitHub release](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/tag/2026.12.23) used for the article. Its source archive contains the primary forecasts and the CPU verification scripts.
 
 ## Code and records
 
