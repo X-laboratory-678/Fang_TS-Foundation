@@ -29,10 +29,12 @@ The article uses 30,000 paired draws. Each draw resamples 14-origin circular blo
 
 ### With Data S1
 
-Use the original `Data_S1.zip` distributed with the article. The [verifier](../scripts/verify_reproducibility.py) compares the ZIP's SHA-256 checksum with `DATA_S1_SHA256` before extracting any files. Repacking the ZIP changes the checksum.
+Download [Data_S1.zip](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/download/2026.12.28/Data_S1.zip) or use the original ZIP supplied with the article. Save it in the repository root. The [verifier](../scripts/verify_reproducibility.py) checks the ZIP's SHA-256 checksum before extracting any files. Repacking the ZIP changes the checksum.
+
+**SHA-256** `a034755cecd1b00f33e5661ea73fdbe6fdc7658e7f3aa00ebddcd8eeb3f93693`
 
 ```bash
-python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip --out paper_run --plot
+python3 -I -B scripts/verify_reproducibility.py --data-s1 Data_S1.zip --out paper_run --plot
 ```
 
 Omit `--plot` to check the data and export the 16 predictors in Table 1 without rendering graphics. The reported scores and intervals for `nmae_4000` and `Prompt` come from `controlled_primary.csv` and `controlled_intervals.csv` in Data S1. Their original forecast arrays are in the separate analysis archive.
@@ -72,7 +74,7 @@ From the repository root, install pytest and run the tests against the same publ
 ```bash
 python3 -m pip install "pytest>=7.4"
 python3 -m pytest tests/test_reproducibility.py
-TSF_DATA_S1=/path/to/Data_S1.zip python3 -m pytest tests/test_reproducibility.py
+TSF_DATA_S1=Data_S1.zip python3 -m pytest tests/test_reproducibility.py
 ```
 
 ## 2. Rebuild historical inputs

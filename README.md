@@ -1,6 +1,6 @@
 # TS-Foundation
 
-[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692071.svg)](https://doi.org/10.5281/zenodo.25692071)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692071.svg)](https://doi.org/10.5281/zenodo.25692071) · [Download Data S1 (ZIP, 1.19 MiB)](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/download/2026.12.28/Data_S1.zip)
 
 **A unified framework for heterogeneous time-series forecasting and target-domain specialization**
 
@@ -25,10 +25,10 @@ The public records cover TS-Foundation and 13 references. The verifier also rebu
 
 ## Use the article supplement
 
-With the original `Data_S1.zip` from the article, run the following command in the same checkout. Choose a fresh output directory for each run.
+Download [Data_S1.zip](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/download/2026.12.28/Data_S1.zip) from the [GitHub release](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/tag/2026.12.28). This article supplement is a separate file from the source archive on Zenodo. Save the ZIP in the repository root and leave it compressed. After installing the dependencies above, run the following command with a fresh output directory.
 
 ```bash
-python3 -I -B scripts/verify_reproducibility.py --data-s1 /path/to/Data_S1.zip --out paper_run --plot
+python3 -I -B scripts/verify_reproducibility.py --data-s1 Data_S1.zip --out paper_run --plot
 ```
 
 The verifier checks the ZIP checksum and compares the reconstructed quantities with the plotting inputs. It adds the **Chronos-2 (4,000)** and **Compact + text** rows from the supplied summaries. The `source` column in `paper_run/paper/table_1.csv` identifies the origin of every row. Recomputing these two controls from their forecasts requires the complete analysis archive.
