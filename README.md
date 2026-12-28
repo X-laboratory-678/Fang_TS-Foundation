@@ -1,6 +1,6 @@
 # TS-Foundation
 
-[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25562051.svg)](https://doi.org/10.5281/zenodo.25562051)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25692071.svg)](https://doi.org/10.5281/zenodo.25692071)
 
 **A unified framework for heterogeneous time-series forecasting and target-domain specialization**
 
@@ -37,9 +37,9 @@ Find Figures 1–6 and S1–S3 in `paper_run/paper/figures/`. The [reproduction 
 
 ## Cite the software
 
-TS-Foundation Authors (2026). *TS-Foundation: Primary forecast records and scoring software*. Zenodo. [https://doi.org/10.5281/zenodo.25562051](https://doi.org/10.5281/zenodo.25562051)
+TS-Foundation Authors (2026). *TS-Foundation: Primary forecast records and scoring software*. Zenodo. [https://doi.org/10.5281/zenodo.25692071](https://doi.org/10.5281/zenodo.25692071)
 
-The DOI identifies the [GitHub release](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/tag/2026.12.23) used for the article. Its source archive contains the primary forecasts and the CPU verification scripts.
+The DOI identifies the [GitHub release](https://github.com/X-laboratory-678/Fang_TS-Foundation/releases/tag/2026.12.28) used for the article. Its source archive contains the primary forecasts and the CPU verification scripts.
 
 ## Code and records
 
